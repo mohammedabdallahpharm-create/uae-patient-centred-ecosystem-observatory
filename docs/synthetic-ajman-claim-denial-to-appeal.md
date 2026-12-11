@@ -40,7 +40,7 @@ Ask the provider and payer for:
 - Whether the decision is final, pended for information, or eligible for reconsideration.
 - The identity of the insurer that issued the policy and the administrator that processed the claim.
 
-**Current legal anchor:** Article 101 of Federal Decree-Law No. 48 of 2023 states that where an insurance claim is rejected wholly or partly, the insurance company must state its reasons in writing. Identify the legal insurer and do not attribute a TPA processing action to the insurer without evidence.
+**Current legal anchor:** Article 148 of Federal Decree-Law No. 6 of 2025 states that where an insurance claim is rejected wholly or partly, the insurance company must state its reasons in writing. Identify the legal insurer and do not attribute a TPA processing action to the insurer without evidence.
 
 Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
 
@@ -142,7 +142,7 @@ Source: https://www.mohap.gov.ae/documents/20117/454960/552d8385-1eed-4c0c-b042-
 
 ## Research findings and open questions
 
-1. The current federal legal reference is Article 101 of Federal Decree-Law No. 48 of 2023, not the older Article 110 page that is marked repealed in the CBUAE Rulebook.
+1. The current federal legal reference is Article 148 of Federal Decree-Law No. 6 of 2025. Federal Decree-Law No. 48 of 2023, including its Article 101, is marked repealed in the CBUAE Rulebook.
 2. Sanadak's public eligibility page and FAQ currently show different waiting-period guidance (15 vs 30 calendar days). The correct route-specific condition needs clarification.
 3. The exact insurer(s) and complaint route for the Northern Emirates Basic scheme must be identified from current policy/insurance documents.
 4. WHI Basic network identity remains unresolved; no real Ajman facility or service is validated by this synthetic case.
