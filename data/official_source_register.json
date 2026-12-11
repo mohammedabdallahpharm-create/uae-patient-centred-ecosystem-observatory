@@ -1,0 +1,140 @@
+{
+  "last_reviewed": "2026-12-11",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence.",
+  "sources": [
+    {
+      "source_id": "UAE-GOV-PATIENT-RIGHTS",
+      "publisher": "UAE Government",
+      "title": "Patients’ rights and responsibilities",
+      "url": "https://uaesupremecouncil.org/en/information-and-services/health-and-fitness/patients-rights-and-responsibilities.html",
+      "source_type": "official_government_guidance",
+      "geography": "UAE; complaint routes may be authority-specific",
+      "supports": [
+        "patient_rights",
+        "patient_responsibilities",
+        "medical_complaint_channels"
+      ],
+      "limitations": [
+        "Must inspect charter and underlying resolution for exact rights, scope and exceptions."
+      ]
+    },
+    {
+      "source_id": "UAE-GOV-HEALTH-FAQ",
+      "publisher": "UAE Government",
+      "title": "Health and Fitness FAQs",
+      "url": "https://u.ae/en/Help/FAQs/health-and-fitness",
+      "source_type": "official_government_faq",
+      "geography": "UAE; includes emirate distinctions",
+      "supports": [
+        "healthcare_facility_discovery",
+        "telemedicine_services",
+        "emergency_access_information",
+        "health_insurance_geography",
+        "health_authority_roles"
+      ],
+      "limitations": [
+        "FAQ is a navigation aid; verify current law and regulator publications for legal conclusions."
+      ]
+    },
+    {
+      "source_id": "UAE-GOV-HEALTH-LAWS",
+      "publisher": "UAE Government",
+      "title": "Health strategies, policies and laws",
+      "url": "https://u.ae/en/information-and-services/health-and-fitness/healthy-policy-and-laws",
+      "source_type": "official_government_policy_and_law_index",
+      "geography": "Federal and emirate-level references",
+      "supports": [
+        "health_regulatory_framework",
+        "patient_rights_charter_reference",
+        "health_data_and_ict_law_reference"
+      ],
+      "limitations": [
+        "Index page; open each law or policy and check amendments and effective dates."
+      ]
+    },
+    {
+      "source_id": "MOHAP-RIAYATI",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Riayati — National Unified Medical Record",
+      "url": "https://mohap.gov.ae/en/riayati",
+      "source_type": "official_platform_description",
+      "geography": "National programme; actual facility participation and data scope require validation",
+      "supports": [
+        "national_health_record_programme",
+        "health_information_exchange",
+        "patient_record_access_and_continuity"
+      ],
+      "limitations": [
+        "Platform description does not establish universal coverage, completeness, or outcome impact."
+      ]
+    },
+    {
+      "source_id": "MOHAP-RIAYATI-POSTOFFICE",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "MoHAP launches Riayati Post Office service to govern health insurance procedures",
+      "url": "https://mohap.gov.ae/en/w/mohap-launches-riayati-post-office-service-to-govern-health-insurance-procedures-and-improve-patient-experience",
+      "source_type": "official_press_release",
+      "publication_date": "2022-06-22",
+      "geography": "UAE national platform initiative",
+      "supports": [
+        "health_insurance_operations_context",
+        "e_claims_post_office_context",
+        "health_information_system_integration_ambition"
+      ],
+      "limitations": [
+        "Announcement is dated; confirm current operational scope, participating entities and functionality."
+      ]
+    },
+    {
+      "source_id": "DOH-MALAFFI",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Malaffi",
+      "url": "https://www.doh.gov.ae/en/featured/malaffi",
+      "source_type": "official_platform_description",
+      "geography": "Abu Dhabi; integration with national programme described by DoH",
+      "supports": [
+        "abu_dhabi_health_information_exchange",
+        "patient_record_access",
+        "facility_connectivity_claims_as_published"
+      ],
+      "limitations": [
+        "Facility counts and platform features are dynamic; date-stamp and independently verify before quantitative use."
+      ]
+    },
+    {
+      "source_id": "DUBAI-HEALTH-INSURANCE-LAW-11-2013",
+      "publisher": "Dubai Legislation Portal",
+      "title": "Law No. (11) of 2013 Concerning Health Insurance in the Emirate of Dubai",
+      "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Law%20No.%20%2811%29%20of%202013.html",
+      "source_type": "official_emirate_legislation",
+      "publication_date": "2013",
+      "geography": "Dubai only",
+      "supports": [
+        "insurer_obligations",
+        "provider_obligations",
+        "health_benefit_policy_content",
+        "network_and_claims_process",
+        "emergency_service_obligations"
+      ],
+      "limitations": [
+        "Check amendments, implementing decisions and current applicability; do not generalise to other emirates."
+      ]
+    },
+    {
+      "source_id": "UAE-GOV-DIGITAL-HEALTH-ICT",
+      "publisher": "UAE Government",
+      "title": "ICT in the health sector — legislations and policies",
+      "url": "https://u.ae/en/about-the-uae/digital-uae/whole-of-government-approach/digital-health/ict-in-the-health-sector",
+      "source_type": "official_government_policy_summary",
+      "geography": "UAE; references federal legislation and emirate policies",
+      "supports": [
+        "health_data_privacy_and_security",
+        "health_information_technology_governance",
+        "digital_health_policy_context"
+      ],
+      "limitations": [
+        "Summary page; consult the full text of Federal Law No. 2 of 2019 and applicable regulations."
+      ]
+    }
+  ]
+}
