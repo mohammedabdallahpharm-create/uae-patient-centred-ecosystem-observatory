@@ -3,7 +3,7 @@
     "title": "UAE Patient-Centred Ecosystem Observatory — Entity Relationship Register",
     "schema_version": "1.0.0",
     "last_reviewed": "2026-12-11",
-    "relationship_count": 11,
+    "relationship_count": 10,
     "purpose": "Source-linked assertions about relationships between canonical entities. Every edge has its own evidence status and limitations.",
     "scope": "Initial curated relationship set from existing repository evidence; not an exhaustive map of UAE healthcare relationships.",
     "warning": "An edge documents only the stated relationship and scope. Entity identity status does not transfer to an edge. No relationship implies a live technical integration, contract, patient entitlement or operational performance unless explicitly evidenced."
@@ -215,26 +215,25 @@
         "A plan document reference does not alone establish all current contractual responsibilities, claims delegation or risk-bearing arrangements."
       ],
       "validation_question": "What current policy schedule and agreement establish the insurer, TPA, network administrator and claims decision authority?"
-    },
+    }
+  ],
+  "boundary_notes": [
     {
-      "relationship_id": "erl_0011",
-      "from_entity_id": "ent_doh_abu_dhabi",
-      "to_entity_id": "ent_sanadak",
-      "relationship_type": "no_direct_relationship_asserted",
-      "claim": "No direct relationship is asserted between DoH Abu Dhabi and Sanadak; their complaint routes concern different regulatory and subject-matter scopes.",
-      "geography": [
-        "Abu Dhabi",
-        "UAE"
+      "note_id": "bnd_0001",
+      "entities_in_scope": [
+        "ent_doh_abu_dhabi",
+        "ent_sanadak"
       ],
-      "evidence_status": "unknown",
+      "statement": "DoH Abu Dhabi and Sanadak complaint routes have different regulatory and subject-matter scopes. Do not infer that one substitutes for the other, or assert a direct institutional relationship from this comparison.",
       "source_ids": [
         "DOH-INSURANCE-COMPLAINT",
         "SANADAK-ELIGIBILITY"
       ],
+      "evidence_status": "documented_scope_distinction",
       "limitations": [
-        "This is a boundary note to prevent complaint-route conflation, not a claim that the bodies have no institutional interaction."
+        "This is a route-comparison note, not an entity relationship edge."
       ],
-      "validation_question": "For a particular complaint, which authority or redress body has jurisdiction based on insurer, scheme, issue and emirate?"
+      "validation_question": "For an individual complaint, identify the responsible scheme, insurer, issue type and competent route."
     }
   ]
 }
