@@ -2,6 +2,10 @@
 
 An evidence-led research project mapping the patient journey across the industries, institutions, services, and infrastructure that affect access to care and health outcomes in the United Arab Emirates.
 
+## Live explorer
+
+[Open the Interactive Ecosystem Relationship Explorer](https://uae-patient-centred-ecos-obser.vercel.app) — browse the current source-linked entity relationship register, filter by geography and evidence status, and inspect each relationship's limitations and validation question.
+
 ## Strategic direction
 
 The Observatory is a **systems-thinking portfolio powered by ecosystem intelligence**. It demonstrates how industries, institutions, technologies and infrastructure interact across the patient journey, with the human experience at the centre.
