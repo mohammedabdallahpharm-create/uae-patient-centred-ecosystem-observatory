@@ -49,7 +49,7 @@ The DoH Research & Innovation portal describes an authorisation process for faci
 
 Required confirmations:
 
-1. Named principal investigator and authorised facility affiliation.
+1. Named principal investigator and authorised facility affiliation. Verify whether the proposed site appears on DoH's current authorised human-subject research facility register; if it does not, obtain a documented, acceptable affiliation/site arrangement through an authorised facility before proceeding. The primary-care provider list is not the research-authorisation register.
 2. Facility research office / REC / IRB review and written decision.
 3. DoH REC/IRB or ADHRTC determination/approval where applicable.
 4. Written provider participation and site permission.
