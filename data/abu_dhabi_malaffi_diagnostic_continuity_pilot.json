@@ -1,0 +1,354 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "pilot_id": "AUH-MALAFFI-DIAGNOSTIC-CONTINUITY-01",
+  "title": "Abu Dhabi Deep-dive Pilot 01 — Malaffi-Informed Diagnostic Continuity",
+  "emirate": "Abu Dhabi",
+  "last_reviewed": "2026-12-11",
+  "status": "design_ready_fieldwork_not_started",
+  "evidence_status": "official_policy_and_platform_sources_reviewed_no_operational_case_data",
+  "research_question": "How reliably is relevant prior clinical information found and considered through Malaffi before a clinician requests a laboratory or radiology examination, and what happens when relevant information is unavailable, incomplete or unsuitable?",
+  "scope": {
+    "included": [
+      "one DoH-licensed Abu Dhabi primary-care or outpatient provider branch",
+      "one laboratory and/or radiology ordering pathway",
+      "eligible outpatient encounters where clinician considers a test",
+      "Malaffi access, prior-data availability, clinical consideration, order decision, result and follow-up"
+    ],
+    "excluded": [
+      "emergency care in initial pilot unless separately approved",
+      "claims adjudication and payment",
+      "insurance coverage and pre-authorisation",
+      "cost-saving estimation",
+      "clinical appropriateness judgments without qualified clinical review",
+      "all-emirate or national generalisation"
+    ],
+    "provider_selection": "Not selected. Confirm current licence, branch, service, Malaffi participation, provider permission and governance approval before selection.",
+    "sample_size": "Not set; agree after provider volume, approvals, data access and operational burden are assessed.",
+    "observation_window": "Prospective and explicitly dated after approvals; not yet scheduled."
+  },
+  "policy_triggers": [
+    {
+      "id": "DOH-CIRC-2026-30",
+      "date": "2026-02-19",
+      "title": "Mandatory Use of Health Information Exchange (HIE) Malaffi by all Clinicians prior to Providing Healthcare",
+      "url": "https://www.doh.gov.ae/-/media/04C7CDE980824E4C8AAB804F07823AE3.ashx",
+      "evidence_status": "official_circular_reviewed",
+      "scope_note": "Requires clinicians including doctors and nurses to use Malaffi before requesting laboratory or radiology examinations."
+    },
+    {
+      "id": "DOH-HIE-STANDARDS-2026",
+      "title": "Health Information Exchange standards",
+      "url": "https://www.doh.gov.ae/en/resources/HIE",
+      "evidence_status": "official_living_standards_page_reviewed",
+      "scope_note": "Page describes 2026 data standards and minimum dataset; record exact applicable version/effective date before fieldwork."
+    }
+  ],
+  "official_sources": [
+    {
+      "source_id": "DOH-CIRC-2026-30",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Circular No. 2026/30 — Mandatory Use of HIE Malaffi by all Clinicians",
+      "url": "https://www.doh.gov.ae/-/media/04C7CDE980824E4C8AAB804F07823AE3.ashx",
+      "source_date": "2026-02-19",
+      "evidence_status": "official_circular_reviewed",
+      "limitation": "Policy requirement does not establish facility-level compliance."
+    },
+    {
+      "source_id": "DOH-HIE-STANDARDS-2026",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Health Information Exchange standards",
+      "url": "https://www.doh.gov.ae/en/resources/HIE",
+      "source_date": "2026",
+      "evidence_status": "official_living_standards_page_reviewed",
+      "limitation": "Living page; capture applicable version and effective date."
+    },
+    {
+      "source_id": "MALAFFI-FAQ-END-USER",
+      "publisher": "Malaffi",
+      "title": "Frequently Asked Questions — End Users",
+      "url": "https://www.malaffi.ae/faq-end-users/general/",
+      "source_date": "2025-12",
+      "evidence_status": "platform_operator_faq_reviewed",
+      "limitation": "Platform operator FAQ; phased dataset availability; not an independent completeness audit."
+    },
+    {
+      "source_id": "DOH-PUBLIC-FACILITY-MAP",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Public Health Facility Map",
+      "url": "https://stem.doh.gov.ae/publicmap/",
+      "evidence_status": "official_facility_discovery_tool",
+      "limitation": "Discovery tool; verify exact licence, active status and service with DoH/provider."
+    },
+    {
+      "source_id": "DOH-PRIMARY-CARE-LIST",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Primary Care Providers",
+      "url": "https://www.doh.gov.ae/en/programs-initiatives/Primary-Care",
+      "evidence_status": "official_provider_list",
+      "limitation": "Provider list does not replace branch-level licence and participation confirmation."
+    },
+    {
+      "source_id": "DOH-INSURANCE-COMPLAINT",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Request for Submitting Health Insurance Complaint",
+      "url": "https://www.doh.gov.ae/en/request-for-submitting-health-insurance-complaint",
+      "evidence_status": "official_service_page_reviewed",
+      "limitation": "Only relevant if separate health insurance complaint arises; not the clinical data continuity complaint route."
+    }
+  ],
+  "journey": [
+    {
+      "step": 1,
+      "name": "Appointment and arrival",
+      "patient_question": "Does the care team understand my reason for visit and previous care?",
+      "evidence": [
+        "encounter token",
+        "patient-reported prior care context"
+      ],
+      "unknowns": [
+        "history completeness"
+      ]
+    },
+    {
+      "step": 2,
+      "name": "Clinical assessment",
+      "patient_question": "Did the clinician review relevant prior information?",
+      "evidence": [
+        "approved Malaffi audit event",
+        "clinical note"
+      ],
+      "unknowns": [
+        "access event alone does not prove consideration"
+      ]
+    },
+    {
+      "step": 3,
+      "name": "Test decision",
+      "patient_question": "Was the new test needed?",
+      "evidence": [
+        "test order",
+        "clinical rationale",
+        "prior result date and source"
+      ],
+      "unknowns": [
+        "appropriateness requires qualified clinical review"
+      ]
+    },
+    {
+      "step": 4,
+      "name": "Missing-data exception",
+      "patient_question": "What happens if information cannot be found?",
+      "evidence": [
+        "exception log",
+        "escalation",
+        "external-record workflow",
+        "patient communication"
+      ],
+      "unknowns": [
+        "safe fallback effectiveness"
+      ]
+    },
+    {
+      "step": 5,
+      "name": "Test delivery",
+      "patient_question": "Was the test completed and result returned?",
+      "evidence": [
+        "order and result timestamps",
+        "status"
+      ],
+      "unknowns": [
+        "technical and operational delay causes"
+      ]
+    },
+    {
+      "step": 6,
+      "name": "Follow-up",
+      "patient_question": "Was the result reviewed and explained?",
+      "evidence": [
+        "review status",
+        "follow-up note",
+        "patient communication"
+      ],
+      "unknowns": [
+        "patient understanding and continuity"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Relevant prior data is available and reviewed before new test order.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H2",
+      "statement": "Relevant data exists but is not easily discoverable or surfaced in workflow.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H3",
+      "statement": "Relevant data is unavailable due to phased capture, source delay or another documented cause.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H4",
+      "statement": "A repeat test is clinically justified due to age, quality, changed condition or context.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H5",
+      "statement": "A potentially repeat test is ordered without documented rationale.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H6",
+      "statement": "Cross-emirate encounter data is not visible in the same way as in-emirate data.",
+      "status": "untested_hypothesis"
+    },
+    {
+      "id": "H7",
+      "statement": "Patient is asked to repeat/retrieve information because the record cannot be found or matched.",
+      "status": "untested_hypothesis"
+    }
+  ],
+  "minimum_event_fields": [
+    "pseudonymous_encounter_token",
+    "provider_branch",
+    "service",
+    "event_timestamp_timezone",
+    "Malaffi_access_before_decision",
+    "data_category_sought",
+    "relevant_prior_data_available",
+    "clinician_consideration_documented",
+    "test_decision",
+    "documented_reason_category",
+    "exception_escalation",
+    "test_completion_result_status",
+    "follow_up_review",
+    "patient_communication"
+  ],
+  "candidate_metrics": [
+    {
+      "id": "pre_decision_access_rate",
+      "numerator": "eligible encounters with recorded Malaffi access before test decision",
+      "denominator": "all eligible sampled encounters",
+      "guardrail": "access event does not prove meaningful review"
+    },
+    {
+      "id": "relevant_prior_data_availability",
+      "numerator": "encounters where relevant prior data was available",
+      "denominator": "encounters where relevant prior data was sought or expected",
+      "guardrail": "clinical reviewers define relevance"
+    },
+    {
+      "id": "documented_consideration_rate",
+      "numerator": "encounters with evidence prior data was considered",
+      "denominator": "encounters where relevant prior data was available",
+      "guardrail": "documentation may under-record actual thought"
+    },
+    {
+      "id": "repeat_test_rationale_rate",
+      "numerator": "repeat orders with recorded reason",
+      "denominator": "all repeat orders in sample",
+      "guardrail": "documented reason does not prove appropriateness"
+    },
+    {
+      "id": "missing_data_exception_closure",
+      "numerator": "missing-data cases with documented safe resolution",
+      "denominator": "all missing-data cases",
+      "guardrail": "safe resolution must be defined by clinical governance"
+    },
+    {
+      "id": "result_follow_up_completion",
+      "numerator": "completed tests with documented review and patient communication",
+      "denominator": "tests requiring follow-up in observation window",
+      "guardrail": "allow clinically appropriate follow-up interval"
+    }
+  ],
+  "actors": [
+    {
+      "actor": "Patient/member",
+      "responsibility": "Provides history, raises concerns, receives explanation and follow-up; not responsible for system reconciliation."
+    },
+    {
+      "actor": "Treating clinician",
+      "responsibility": "Clinical decision and documentation of relevant consideration and rationale."
+    },
+    {
+      "actor": "Provider organisation",
+      "responsibility": "Workflow, staff training, EMR configuration, escalation, clinical governance and audit trail."
+    },
+    {
+      "actor": "Laboratory/radiology service",
+      "responsibility": "Test execution, result integrity and transmission."
+    },
+    {
+      "actor": "Malaffi operator ADHDS",
+      "responsibility": "HIE platform operation; incident ownership and service-level obligations require contract confirmation."
+    },
+    {
+      "actor": "DoH",
+      "responsibility": "Emirate regulator and policy owner for applicable standards and circulars."
+    },
+    {
+      "actor": "Privacy/data governance",
+      "responsibility": "Lawful access, minimisation, retention, de-identification and approved research use."
+    }
+  ],
+  "control_tests": [
+    "Correct patient record matched",
+    "Malaffi accessed before relevant test request",
+    "Prior result date/source/context identifiable",
+    "Safe workflow exists when data unavailable",
+    "Repeat-test rationale clinically reasoned and documented",
+    "Result transmission and clinician review traceable",
+    "Patient receives understandable communication and follow-up",
+    "Access rights and audit/privacy safeguards operate as approved"
+  ],
+  "approvals_required": [
+    "provider written participation approval",
+    "facility licence and DoH scope confirmation",
+    "clinical governance approval",
+    "privacy/data governance approval",
+    "ethics review determination where applicable",
+    "data minimisation and pseudonymisation plan",
+    "lawful use of Malaffi audit events confirmed",
+    "current HIE standards version confirmed",
+    "qualified clinical reviewer and adjudication rules",
+    "patient communication and escalation safeguards"
+  ],
+  "readiness_gates": {
+    "design_ready": true,
+    "fieldwork_ready": false,
+    "operationally_validated": false,
+    "reasons_not_fieldwork_ready": [
+      "provider not selected or contracted",
+      "no written approvals",
+      "no sample/data dictionary agreement",
+      "no operational data obtained"
+    ]
+  },
+  "privacy": {
+    "public_repository_must_not_contain": [
+      "patient names",
+      "Emirates IDs",
+      "full dates of birth",
+      "medical record numbers",
+      "raw clinical notes",
+      "radiology images",
+      "credentials",
+      "access tokens",
+      "identifiable patient records"
+    ],
+    "linkage_key_location": "Provider-controlled environment only",
+    "access_rule": "No access to Malaffi or provider systems without explicit authorisation."
+  },
+  "limitations": [
+    "No provider agreement or patient-level evidence",
+    "No compliance finding",
+    "Connectivity does not prove each dataset is available",
+    "Prior result does not make repeat testing inappropriate",
+    "Cross-emirate access must be tested for actual encounter and user context",
+    "No insurance coverage, claims payment or savings conclusions"
+  ]
+}
