@@ -42,7 +42,7 @@ Ask the provider and payer for:
 
 **Current legal anchor:** Article 148 of Federal Decree-Law No. 6 of 2025 states that where an insurance claim is rejected wholly or partly, the insurance company must state its reasons in writing. Identify the legal insurer and do not attribute a TPA processing action to the insurer without evidence.
 
-Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
+Source: https://rulebook.centralbank.ae/en/rulebook/article-148-protection-customers-licensed-financial-institutions
 
 ### 2. Reconstruct the authorisation handoff
 
