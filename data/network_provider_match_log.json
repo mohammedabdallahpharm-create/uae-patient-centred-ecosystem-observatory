@@ -71,6 +71,35 @@
         "OP/IP eligibility markers may be ambiguous in extracted text",
         "This N5 list is relevant to Enhanced-plan discovery only; it must not be applied to Basic CARE."
       ]
+    },
+    {
+      "source_id": "DUBAICARE-MEMBER-PROVIDER-FAQ",
+      "type": "official_member_app_support_faq",
+      "url": "https://mydubaicarebeta.dubins.ae/faq",
+      "finding": "The DubaiCare app Find a Provider flow requires member login, location permission or manual location entry, and returns nearby provider results.",
+      "limitations": [
+        "No public named CARE list supplied.",
+        "Location results do not by themselves prove plan-specific service eligibility."
+      ]
+    },
+    {
+      "source_id": "DUBAICARE-MOBILE-APP-GUIDE",
+      "type": "official_member_app_user_guide",
+      "url": "https://whi.ae/pdf/Dubai_Care_Mobile_App_User_Guide_V02.pdf",
+      "finding": "The DubaiCare app includes a Find a Provider function alongside e-card, claims, authorizations and policy information.",
+      "limitations": [
+        "Guide documents functionality, not a named CARE provider roster or exact network acceptance."
+      ]
+    },
+    {
+      "source_id": "WHI-USER-MANUAL-EN",
+      "type": "official_scheme_portal_manual",
+      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf",
+      "finding": "Basic CARE / Northern Emirates (100 providers in manual); Enhanced N5 NE Restricted (384 providers in manual); establishment portal access uses account and OTP.",
+      "limitations": [
+        "No current named CARE provider list in reviewed manual content.",
+        "Counts are manual-stated, not verified live totals."
+      ]
     }
   ],
   "matches": [
@@ -145,5 +174,19 @@
     "Discovery_only is not verified_primary or corroborated coverage.",
     "not_found_in_source applies only to the named secondary copy reviewed.",
     "Confirm exact product, member eligibility, branch, service category and effective date before care."
-  ]
+  ],
+  "access_finding": {
+    "last_reviewed": "2026-12-11",
+    "finding": "The public research path did not expose a dated named CARE Northern Emirates roster. Official DubaiCare support documents a member-authenticated app provider search; the WHI portal manual documents an establishment login/OTP flow.",
+    "interpretation": "Access barrier / list not retrieved; not evidence that any pilot facility is out of network.",
+    "required_capture": [
+      "member plan and network label",
+      "search date",
+      "emirate and location",
+      "provider category",
+      "exact branch name and address",
+      "service eligibility and effective date",
+      "confirmation channel"
+    ]
+  }
 }
