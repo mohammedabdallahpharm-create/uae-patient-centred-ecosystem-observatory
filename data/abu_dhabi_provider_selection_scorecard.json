@@ -4,6 +4,7 @@
   "status": "proposed_scoring_model_not_scored",
   "rule": "All hard gates must pass before weighted scoring. A failed or unknown hard gate means candidate is not eligible for selection.",
   "hard_gates": [
+    "site_is_DoH_authorised_human_subject_research_facility_or_formal_affiliation_path_documented",
     "current_exact_branch_DoH_licence_and_scope_verified",
     "relevant_clinical_and_diagnostic_pathway_verified",
     "branch_specific_Malaffi_connection_and_data_scope_verified",
