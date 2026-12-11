@@ -27,7 +27,7 @@ MOHRE's published summary says the scheme started on 1 January 2025 for private-
 | Aster al suwaihat medical center | Sharjah | Not checked | Not checked |
 An undated secondary copy of a DubaiCare N5 NE Restricted provider list was reviewed. It contains an exact entry for **ASTER AL SUWAIHAT MEDICAL CENTER - SHARJAH (DM HEALTHCARE)**, provider code C6136, listed as a clinic in Halwan. This is **discovery_only**, not primary confirmation: the copy is user-uploaded, its effective date is not established, and the extracted OP/IP eligibility marker requires confirmation. The other five names were not found in that specific copy; that is not proof of out-of-network status. Source copy: https://www.scribd.com/document/1016813307/All-Service-Providers-N5-NE-RESTRICTED-Network-List-for-Members
 
-The Basic CARE network status remains not checked for all six because a current named CARE Northern Emirates provider list was not retrieved. The N5 secondary list applies to Enhanced-plan research only. Crystal Family Dental remains an edge case because the Basic Table of Benefits excludes dental; a provider listing alone would not make dental a covered service.
+The Basic CARE network status remains not checked for all six because a current named CARE Northern Emirates provider list was not retrieved. The official DubaiCare member FAQ describes a logged-in app workflow: sign in, open Find a Provider, allow location access or enter a location manually, then review nearby provider results. The DubaiCare app guide confirms the Find a Provider function, but neither document supplies a public, dated CARE branch roster. The WHI user manual also depicts an authenticated establishment portal with OTP. This is an access barrier, not evidence of out-of-network status. App results must still be recorded against the exact member network and confirmed for service eligibility. The N5 secondary list applies to Enhanced-plan research only. Crystal Family Dental remains an edge case because the Basic Table of Benefits excludes dental; a provider listing alone would not make dental a covered service.
 The Crystal Family Dental entry is an edge case because MOHRE's scheme summary says dental care is not covered under the Basic package. That does not establish how any separate commercial dental plan treats this provider.
 
 ## Source strategy
@@ -50,12 +50,13 @@ Capture member eligibility and policy dates; insurer, network administrator, exa
 - **unknown:** evidence unavailable or ambiguous.
 
 ## Next execution sequence
-1. Obtain the official dated CARE Network Northern Emirates list for the Basic Plan; do not substitute the portal-linked N5 workbook.
+1. Obtain a current dated CARE Network Northern Emirates branch list from WHI/DubaiCare, or capture member-app results for the exact member policy and facility branch; do not substitute the portal-linked N5 workbook.
 2. Obtain the official dated N5 NE Restricted list for the Enhanced Plan and capture its effective date and OP/IP columns.
 3. Verify Aster Al Suwaihat provider code C6136, exact branch and service eligibility with DubaiCare and the facility.
 4. Re-run exact and alias searches for all six pilot facilities against the correct plan-specific lists.
 5. Match each facility by legal name, branch, emirate and service category; then confirm referral, pre-approval and patient cost-sharing.
 6. Request WHI correction or written explanation for the landing-page N5 label shown under Basic.
+7. For any app-based match, record the member's network label, search date, emirate, provider category, exact branch/address and confirmation route; do not treat nearby-provider output as a public exhaustive list.
 
 ## Limitations
-This is a foundation and pilot register, not a statement that any facility currently accepts a specific member policy. One Aster branch has a secondary N5 listing lead for Enhanced-plan investigation only. The plan-specific Basic TOB identifies CARE; the WHI landing page displays N5 for both plans, and the official linked N5 workbook could not be retrieved. A current named CARE provider list remains outstanding. Dynamic network files require dated rechecking.
+This is a foundation and pilot register, not a statement that any facility currently accepts a specific member policy. One Aster branch has a secondary N5 listing lead for Enhanced-plan investigation only. The plan-specific Basic TOB identifies CARE; the WHI landing page displays N5 for both plans, and the official linked N5 workbook could not be retrieved. A current named CARE provider list remains outstanding. The member-app search route and establishment portal access controls are documented, but neither yields a public named CARE roster in the material reviewed. Dynamic network files require dated rechecking.
