@@ -2,6 +2,32 @@
 
 An evidence-led research project mapping the patient journey across the industries, institutions, services, and infrastructure that affect access to care and health outcomes in the United Arab Emirates.
 
+## Strategic direction
+
+The Observatory is a **systems-thinking portfolio powered by ecosystem intelligence**. It demonstrates how industries, institutions, technologies and infrastructure interact across the patient journey, with the human experience at the centre.
+
+**Primary purpose:** make systems thinking visible through evidence-led research, connected analysis and clear communication.  
+**Audience:** recruiters and hiring managers, healthcare and insurance leaders, researchers and strategic thinkers.  
+**Practical outcomes:** professional visibility, meaningful relationships, collaboration and career opportunities.
+
+- [Observatory strategy](docs/observatory-strategy.md)
+- [Intelligence data model](docs/intelligence-data-model.md)
+- [Signature case-study roadmap](docs/signature-case-study-roadmap.md)
+
+The research architecture has six layers: human experience; industries and ecosystems; entities and relationships; infrastructure and technology; signals and change; intelligence and implications. Existing repository work is being aligned to this architecture incrementally.
+
+**Research principle:** We do not predict the future. We document the signals from which it may emerge.
+
+**Evidence boundary:** The current Observatory is primarily desk research and method design. It does not claim private-system access, completed fieldwork, institutional endorsement, patient-level evidence or operational validation where these have not been obtained.
+
+## How to read this repository
+
+- **Research framework:** how questions are framed and evidence is assessed.
+- **Data registers:** structured industries, relationships, journeys, signals and sources.
+- **Case studies:** bounded analyses, with synthetic cases labelled clearly.
+- **Emirate modules:** jurisdiction-specific research; maturity and evidence depth vary.
+- **Portfolio outputs:** concise insights and visual explanations derived from the research.
+
 ## Core question
 
 How do industries, institutions, technologies, and infrastructure interact throughout the patient journey — and where do dependencies, friction, risks, and opportunities emerge?
