@@ -165,3 +165,12 @@ The first candidate is **Access Clinic Ajman**. MOHAP's facility directory searc
 - [Structured provider evidence record](data/ajman_provider_validation_access_clinic.json)
 
 **Status:** Official directory listing and secondary branch/network discovery captured. Current licence details, Basic CARE participation, service eligibility and patient cost remain unverified. This is a validation candidate, not a coverage recommendation.
+
+
+## WHI Basic Network — conflict and evidence-retrieval gap
+
+A current review found a material inconsistency: the WHI public landing page displays N5 NE Restricted under both Basic and Enhanced, while the Basic Plan TOB and WHI User Manual identify Basic as CARE Northern Emirates and Enhanced as N5. The portal's linked network workbook could not be retrieved, so its plan applicability and effective date remain unknown.
+
+- [WHI Basic network conflict and retrieval-gap report](docs/whi-basic-network-evidence-conflict.md)
+
+**Status:** Basic network identity requires written clarification from WHI / DubaiCare. The clarification email is drafted in the report but has not been sent. No Ajman pilot provider is promoted to verified Basic in-network status until the network identity, dated roster, exact branch and service eligibility are confirmed.
