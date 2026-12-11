@@ -233,8 +233,9 @@
       "route": "Sanadak",
       "applies_to": "Complaints against CBUAE-licensed insurance companies where Sanadak eligibility criteria are met.",
       "preconditions": [
-        "Formal complaint first submitted to insurer",
-        "15 calendar days elapsed without response or response is unsatisfactory",
+        "Formal complaint first submitted to the licensed insurer",
+        "The current Sanadak eligibility page states 15 calendar days; its FAQ states 30 calendar days in the section for licensed financial institutions and insurance companies",
+        "Obtain route-specific clarification before calculating an escalation date",
         "Other eligibility criteria satisfied"
       ],
       "does_not_establish": [
@@ -246,7 +247,7 @@
         "SANADAK-SUBMISSION",
         "SANADAK-WHAT-TO-EXPECT"
       ],
-      "status": "official_public_guidance"
+      "status": "official_public_guidance_conflict_waiting_period_15_vs_30_days"
     },
     {
       "jurisdiction": "Dubai",
@@ -332,5 +333,35 @@
     "No exact Ajman branch/service eligibility or patient cost verified for the synthetic Basic scheme case.",
     "Full complaint route for every insurer participating in the Northern Emirates Basic scheme not yet mapped.",
     "No real patient outcomes, denial rates, appeal outcomes or claims turnaround statistics collected."
+  ],
+  "legal_anchors": [
+    {
+      "source_id": "CBUAE-FDL-48-2023-ARTICLE-101",
+      "law": "Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities",
+      "article": "101",
+      "rule": "Insurer must state in writing reasons for whole or partial rejection; dispute complaint route is through the Banking and Insurance Dispute Settlement Unit under approved procedures.",
+      "status": "current_official_rulebook_reference"
+    },
+    {
+      "source_id": "CBUAE-ARTICLE-110-HISTORICAL-REPEALED",
+      "article": "110",
+      "rule": "Historical version; Rulebook page marks Federal Law 6/2007 effective 15/2/2007 as repealed.",
+      "status": "historical_do_not_cite_as_current"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "topic": "Sanadak pre-escalation waiting period",
+      "sources": [
+        "SANADAK-ELIGIBILITY",
+        "SANADAK-FAQ"
+      ],
+      "published_values": [
+        "15 calendar days",
+        "30 calendar days"
+      ],
+      "status": "unresolved_official_public_guidance_conflict",
+      "instruction": "Do not calculate an escalation date until the current insurance-complaint eligibility flow or Sanadak confirms the applicable requirement."
+    }
   ]
 }
