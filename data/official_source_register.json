@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -736,6 +736,43 @@
       "limitations": [
         "Plan document is not a named provider list.",
         "Confirm exact member certificate and current provider participation before treatment."
+      ]
+    },
+    {
+      "source_id": "DUBAICARE-MEMBER-PROVIDER-FAQ",
+      "publisher": "DubaiCare / Dubai Insurance",
+      "title": "DubaiCare App FAQ — Find a Provider",
+      "url": "https://mydubaicarebeta.dubins.ae/faq",
+      "source_type": "official_member_app_support_faq",
+      "geography": "DubaiCare members; provider locator scope depends on member policy/network",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "member_app_provider_search_workflow",
+        "location_based_provider_discovery",
+        "member_app_access_requirements"
+      ],
+      "limitations": [
+        "FAQ instructs members to log in to the DubaiCare app before using Find a Provider.",
+        "Location-based results are not a public downloadable master list and do not independently establish current plan eligibility for a service or branch.",
+        "The FAQ is hosted on a DubaiCare beta subdomain; confirm the live production workflow if it changes."
+      ]
+    },
+    {
+      "source_id": "DUBAICARE-MOBILE-APP-GUIDE",
+      "publisher": "Workers Health Insurance / DubaiCare",
+      "title": "DubaiCare Mobile App User Guide",
+      "url": "https://whi.ae/pdf/Dubai_Care_Mobile_App_User_Guide_V02.pdf",
+      "source_type": "official_member_app_user_guide",
+      "geography": "DubaiCare members; exact provider results depend on member policy/network",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Find_a_Provider_app_feature",
+        "member_self_service_provider_discovery",
+        "member_claims_and_authorization_features"
+      ],
+      "limitations": [
+        "Guide documents app functionality, not a named provider roster or network-tier acceptance.",
+        "Member login and policy context are required for reliable use."
       ]
     }
   ]
