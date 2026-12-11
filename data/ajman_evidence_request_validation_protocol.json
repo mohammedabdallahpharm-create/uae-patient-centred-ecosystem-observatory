@@ -1,0 +1,415 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Ajman Pilot — Evidence Request & Validation Protocol",
+  "last_reviewed": "2026-12-11",
+  "case_type": "proposed_authorised_case_review_protocol",
+  "evidence_status": "protocol_design_only_no_real_case_records_reviewed",
+  "scope": {
+    "real_patient_data_in_repository": false,
+    "real_claim_data_in_repository": false,
+    "request_issued": false,
+    "real_case_reviewed": false,
+    "legal_opinion": false,
+    "coverage_determination": false,
+    "fault_assignment": false
+  },
+  "entry_criteria": [
+    "defined case, service and date range",
+    "exact emirate, facility legal entity and branch",
+    "insurer, plan and TPA/network administrator identified",
+    "reviewer authority, lawful basis, purpose, permitted fields, retention and secure transfer confirmed",
+    "clinical urgency categorised by treating professional",
+    "exact authorisation requirement verified or retained as an open question"
+  ],
+  "stop_conditions": [
+    "authority, lawful basis or consent absent/disputed",
+    "secure transfer unavailable or proposed use exceeds approved purpose",
+    "unredacted identifiers appear in public/unauthorised workspace",
+    "evidence integrity cannot be established",
+    "clinical safety concern requires immediate treating-provider action"
+  ],
+  "request_register": [
+    {
+      "id": "E01",
+      "requested_from": "patient_member_via_authorised_route",
+      "evidence": [
+        "policy_schedule",
+        "member_certificate",
+        "relevant_benefit_wording"
+      ],
+      "control_ids": [
+        "C01",
+        "C02"
+      ],
+      "minimum_fields": [
+        "redacted_plan_code",
+        "effective_dates",
+        "emirate",
+        "relevant_clause"
+      ],
+      "validation": "dates cover service date; version and issuer identifiable"
+    },
+    {
+      "id": "E02",
+      "requested_from": "insurer",
+      "evidence": [
+        "written_authorisation_requirement_for_exact_service"
+      ],
+      "control_ids": [
+        "C01",
+        "C10"
+      ],
+      "minimum_fields": [
+        "service_code",
+        "plan",
+        "branch",
+        "service_date",
+        "rule_clause",
+        "decision_authority"
+      ],
+      "validation": "specific to exact plan/service/date; distinguish general guidance from determination"
+    },
+    {
+      "id": "E03",
+      "requested_from": "employer_sponsor_if_eligibility_issue",
+      "evidence": [
+        "enrolment_submission",
+        "correction_record",
+        "effective_date"
+      ],
+      "control_ids": [
+        "C02"
+      ],
+      "minimum_fields": [
+        "random_member_token",
+        "submission_timestamps",
+        "effective_dates",
+        "status"
+      ],
+      "validation": "compare with insurer source-of-truth record"
+    },
+    {
+      "id": "E04",
+      "requested_from": "provider",
+      "evidence": [
+        "clinical_order_or_referral",
+        "request_completeness_checklist"
+      ],
+      "control_ids": [
+        "C03",
+        "C09",
+        "C15"
+      ],
+      "minimum_fields": [
+        "minimised_clinical_category",
+        "service_code",
+        "order_date",
+        "document_checklist"
+      ],
+      "validation": "check completeness and provenance; minimise clinical detail"
+    },
+    {
+      "id": "E05",
+      "requested_from": "provider",
+      "evidence": [
+        "preauthorisation_request",
+        "outbound_transaction_log"
+      ],
+      "control_ids": [
+        "C03",
+        "C04"
+      ],
+      "minimum_fields": [
+        "random_case_token",
+        "transaction_id",
+        "endpoint",
+        "timestamp_timezone",
+        "schema_version",
+        "response"
+      ],
+      "validation": "distinguish outbound attempt from delivery"
+    },
+    {
+      "id": "E06",
+      "requested_from": "integration_operator_if_separate",
+      "evidence": [
+        "gateway_routing",
+        "delivery",
+        "retry_records"
+      ],
+      "control_ids": [
+        "C04",
+        "C05"
+      ],
+      "minimum_fields": [
+        "correlation_id",
+        "endpoint",
+        "timestamps",
+        "acknowledgement_rejection_code",
+        "retry_history"
+      ],
+      "validation": "match IDs across sides; inspect clock offsets"
+    },
+    {
+      "id": "E07",
+      "requested_from": "insurer_or_TPA",
+      "evidence": [
+        "receiving_acknowledgement",
+        "inbound_event",
+        "intake_record"
+      ],
+      "control_ids": [
+        "C05",
+        "C06"
+      ],
+      "minimum_fields": [
+        "correlation_id",
+        "acknowledgement_id",
+        "intake_id",
+        "timestamps",
+        "acceptance_state"
+      ],
+      "validation": "distinguish gateway receipt from business acceptance"
+    },
+    {
+      "id": "E08",
+      "requested_from": "insurer_or_TPA",
+      "evidence": [
+        "member_policy_match_result",
+        "exception_queue_history"
+      ],
+      "control_ids": [
+        "C07",
+        "C08"
+      ],
+      "minimum_fields": [
+        "masked_match_attributes",
+        "rule_version",
+        "error_code",
+        "queue_id",
+        "assignment_resolution_timestamps"
+      ],
+      "validation": "verify matching rule and queue history"
+    },
+    {
+      "id": "E09",
+      "requested_from": "insurer_or_TPA",
+      "evidence": [
+        "review_queries",
+        "submitted_responses"
+      ],
+      "control_ids": [
+        "C09",
+        "C10"
+      ],
+      "minimum_fields": [
+        "query_category",
+        "date",
+        "requested_documents",
+        "response_dates",
+        "reviewer_role"
+      ],
+      "validation": "establish what was requested and whether complete"
+    },
+    {
+      "id": "E10",
+      "requested_from": "insurer_or_TPA",
+      "evidence": [
+        "decision_record",
+        "authority_basis"
+      ],
+      "control_ids": [
+        "C10",
+        "C13"
+      ],
+      "minimum_fields": [
+        "decision_id",
+        "status",
+        "date",
+        "reason",
+        "policy_clause",
+        "authority_reference"
+      ],
+      "validation": "specific written rationale; distinguish pre-auth from claim adjudication"
+    },
+    {
+      "id": "E11",
+      "requested_from": "provider_and_insurer_TPA",
+      "evidence": [
+        "authorisation_to_claim_linkage",
+        "claim_adjudication_trail_if_claim_exists"
+      ],
+      "control_ids": [
+        "C11",
+        "C13"
+      ],
+      "minimum_fields": [
+        "authorisation_id",
+        "claim_id",
+        "service_date_match",
+        "linkage_events",
+        "outcome"
+      ],
+      "validation": "same service/date; identify mismatch or reprocessing"
+    },
+    {
+      "id": "E12",
+      "requested_from": "provider_and_payer_channels",
+      "evidence": [
+        "patient_provider_status_history",
+        "communications"
+      ],
+      "control_ids": [
+        "C12"
+      ],
+      "minimum_fields": [
+        "status_code_text",
+        "timestamp",
+        "channel",
+        "case_reference",
+        "contact_outcome"
+      ],
+      "validation": "compare user-facing state with event log"
+    },
+    {
+      "id": "E13",
+      "requested_from": "insurer_or_regulated_entity",
+      "evidence": [
+        "internal_complaint_record",
+        "written_response_if_raised"
+      ],
+      "control_ids": [
+        "C14"
+      ],
+      "minimum_fields": [
+        "complaint_reference",
+        "receipt_date",
+        "issue",
+        "response_date",
+        "outcome"
+      ],
+      "validation": "verify correct entity and route"
+    },
+    {
+      "id": "E14",
+      "requested_from": "provider_clinical_governance",
+      "evidence": [
+        "continuity_or_safety_net_plan_where_delay_affected_care"
+      ],
+      "control_ids": [
+        "C15"
+      ],
+      "minimum_fields": [
+        "urgency_assessment",
+        "options_explained",
+        "follow_up_plan"
+      ],
+      "validation": "clinical review only by authorised personnel"
+    },
+    {
+      "id": "E15",
+      "requested_from": "each_relevant_organisation",
+      "evidence": [
+        "audit_access_logs",
+        "retention_and_clock_metadata"
+      ],
+      "control_ids": [
+        "C16"
+      ],
+      "minimum_fields": [
+        "system",
+        "extraction_date",
+        "timezone",
+        "event_ids",
+        "retention_limits"
+      ],
+      "validation": "check completeness, provenance and time synchronisation"
+    }
+  ],
+  "validation_tests": [
+    "authenticity_and_provenance",
+    "completeness_and_search_scope",
+    "chronology_and_timezone",
+    "cross_system_correlation",
+    "status_semantics",
+    "decision_authority",
+    "cross_party_reconciliation",
+    "documented_patient_impact"
+  ],
+  "outcome_labels": [
+    "verified",
+    "corroborated",
+    "partially_verified",
+    "contradicted",
+    "not_provided",
+    "not_retained_or_unavailable",
+    "not_applicable",
+    "inconclusive"
+  ],
+  "outcome_label_rule": "Evidence status applies to a specific proposition and evidence item, not to an organisation as a whole. Not provided is not proof that an event did not occur.",
+  "interview_actors": {
+    "provider": [
+      "What exact rule indicated authorisation was required?",
+      "How was the request created, checked and transmitted?",
+      "What evidence confirms delivery?",
+      "What does the portal status mean?",
+      "What was communicated to the patient and what continuity options were discussed?"
+    ],
+    "insurer": [
+      "Which policy rule applied on the service date?",
+      "Which system is authoritative for eligibility and decisions?",
+      "What constitutes receipt, intake, matching and formal decision?",
+      "Who held decision authority under what delegation?",
+      "How are exceptions and complaints tracked?"
+    ],
+    "TPA": [
+      "Which functions were delegated for this plan/service?",
+      "Can the TPA decide or only process/recommend?",
+      "What do acknowledgements and portal statuses mean?",
+      "How are exceptions assigned, aged and escalated?",
+      "Which records are controlled by the insurer?"
+    ],
+    "patient_member": [
+      "What information and instructions were provided, and by whom?",
+      "What status or reason were you told?",
+      "Were you asked to pay, repeat a visit or provide documents?",
+      "Was a next step and contact point explained?",
+      "What happened to the care plan while the issue was unresolved?"
+    ]
+  },
+  "scenario_decision_logic": {
+    "submitted_not_received": {
+      "classification": "transmission_attempted_delivery_unconfirmed",
+      "required_tests": [
+        "provider_outbound_event",
+        "receiver_acknowledgement",
+        "receiver_search_scope",
+        "clock_offset_and_correlation"
+      ],
+      "prohibited_conclusion": "Do not assign provider or payer fault until the transaction boundary is evidenced."
+    },
+    "received_not_linked": {
+      "classification": "received_matching_linkage_unresolved",
+      "required_tests": [
+        "receiver_intake",
+        "matching_rule_and_masked_keys",
+        "source_eligibility_data",
+        "exception_queue"
+      ],
+      "prohibited_conclusion": "Do not equate technical receipt with coverage approval or infer TPA decision authority without delegation evidence."
+    }
+  },
+  "reporting_requirements": [
+    "proposition_and_control_id",
+    "applicable_plan_service_branch_date_jurisdiction",
+    "evidence_reviewed_and_missing",
+    "reconciled_chronology",
+    "outcome_label_and_confidence_rationale",
+    "design_vs_operating_vs_data_vs_communication_gap",
+    "observed_vs_reported_vs_hypothesised_patient_impact",
+    "supported_responsible_entity_only",
+    "corrective_action_owner_due_date_retest_evidence"
+  ],
+  "privacy_rule": "Use a random case token and minimum necessary fields. Identifiable records stay in an authorised secure environment. Public repository receives only safely de-identified summaries and aggregate findings.",
+  "next_stage": "secure_evidence_register_template_and_control_test_workpaper"
+}
