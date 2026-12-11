@@ -17,25 +17,26 @@
         "DoH health insurance complaint route",
         "health insurance legislation material"
       ],
-      "maturity": "synthetic_walkthrough_completed_provider_screen_pending",
+      "maturity": "synthetic_walkthrough_and_pre_fieldwork_pack_completed",
       "deep_dive": true,
       "gaps": [
-        "dedicated full patient journey",
-        "current scheme and benefit validation",
-        "provider/service access validation",
-        "cross-system pathway evidence"
+        "exact branch licence and clinical scope",
+        "branch-specific Malaffi participation and data scope",
+        "formal DoH/facility research ethics route determination",
+        "written site, clinical governance, privacy and data-access approvals",
+        "no operational evidence collected"
       ],
-      "current_status": "synthetic_walkthrough_completed_provider_screen_pending",
+      "current_status": "provider_verification_pack_created_pre_fieldwork_not_started",
       "next_actions": [
-        "Verify exact licence, branch and service scope for shortlisted providers",
-        "Confirm branch-specific Malaffi connection and required data categories",
-        "Contact shortlisted provider only after confirming appropriate official contact channel",
-        "Secure written provider, clinical governance, privacy and ethics approvals as applicable",
-        "Agree prospective sample, minimum data dictionary and event access",
-        "Begin authorised prospective evidence collection and control testing"
+        "Verify exact branch licence, active status and permitted clinical services",
+        "Confirm branch-specific Malaffi connection, data categories and audit feasibility",
+        "Obtain formal DoH/facility research ethics and authorisation determination",
+        "Seek written site, clinical governance, privacy and data-access approvals",
+        "Score only candidates that pass all hard gates",
+        "Begin authorised evidence collection only after approvals"
       ],
       "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md",
-      "pilot_status": "synthetic_walkthrough_completed_provider_screen_pending",
+      "pilot_status": "provider_verification_pack_created_pre_fieldwork_not_started",
       "pilot_file": "docs/abu-dhabi-deep-dive-pilot-malaffi-diagnostic-continuity.md",
       "pilot_data": "data/abu_dhabi_malaffi_diagnostic_continuity_pilot.json"
     },
@@ -195,7 +196,11 @@
     "evidence_request_validation_protocol",
     "transaction_trace",
     "control_testing",
-    "privacy_and_reporting_standard"
+    "privacy_and_reporting_standard",
+    "provider_verification_checklist",
+    "research_governance_gate",
+    "minimum_necessary_data_request",
+    "provider_selection_hard_gate_scorecard"
   ],
   "comparison_rules": [
     "Federal applicability must be explicitly established.",
@@ -204,7 +209,7 @@
     "Directory listing is not proof of current licence, network participation or service coverage.",
     "Synthetic case evidence is not a real operational finding."
   ],
-  "next_priority": "Use the jurisdiction map to complete each emirate's nine-part Deep-dive Pilot evidence pack; keep Ajman as a synthetic method pilot until authorised real evidence is available.",
+  "next_priority": "Complete documentary verification and formal governance determination for the Abu Dhabi pilot; do not begin fieldwork or patient-level data access before all approvals and written permissions.",
   "authority_map": "docs/uae-seven-emirate-jurisdiction-authority-map.md",
   "authority_map_data": "data/uae_seven_emirate_jurisdiction_authority_map.json"
 }
