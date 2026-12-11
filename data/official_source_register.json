@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -792,6 +792,25 @@
         "Secondary directory, not the member's policy contract or a primary insurer/TPA confirmation.",
         "The displayed NAS network labels CN, GN, RN, SRN, VN and WN do not establish DubaiCare CARE Network participation.",
         "Displayed insurer/plan families must be confirmed against current insurer and provider records before any coverage conclusion."
+      ]
+    },
+    {
+      "source_id": "WHI-CURRENT-LANDING-PAGE-NETWORK-DISPLAY",
+      "publisher": "Workers Health Insurance / Dubai Insurance",
+      "title": "Workers Health Insurance — current public landing page",
+      "url": "https://www.whi.ae/",
+      "source_type": "official_scheme_portal_current_public_display",
+      "geography": "Northern Emirates WHI scheme",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "current_public_display_of_plan_network_labels",
+        "public_link_to_NE_RESTRICTED_provider_workbook",
+        "DubaiCare_app_provider_finder_feature"
+      ],
+      "limitations": [
+        "Current page displays N5 NE Restricted under both Basic and Enhanced, conflicting with the Basic Plan TOB and WHI User Manual.",
+        "The page display alone does not establish the legally applicable network for an issued Basic policy.",
+        "The linked XLSX provider workbook could not be retrieved; its contents, plan applicability and effective date remain unverified."
       ]
     }
   ]
