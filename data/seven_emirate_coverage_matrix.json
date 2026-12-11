@@ -17,22 +17,26 @@
         "DoH health insurance complaint route",
         "health insurance legislation material"
       ],
-      "maturity": "foundational_mapping",
-      "deep_dive": false,
+      "maturity": "deep_dive_pilot_design_ready",
+      "deep_dive": true,
       "gaps": [
         "dedicated full patient journey",
         "current scheme and benefit validation",
         "provider/service access validation",
         "cross-system pathway evidence"
       ],
-      "current_status": "foundational_mapping",
+      "current_status": "deep_dive_pilot_design_ready",
       "next_actions": [
-        "Build insurance programme and population eligibility matrix",
-        "Map insurer/TPA delegation and complaint routes",
-        "Validate Malaffi participation at selected providers",
-        "Select bounded provider/service/plan case"
+        "Select one provider branch using current DoH licence, service and Malaffi participation confirmation",
+        "Secure provider, clinical governance, privacy and ethics approvals as applicable",
+        "Agree prospective sample, minimum data dictionary and event access",
+        "Run a synthetic workflow walkthrough before any live data",
+        "Begin authorised prospective evidence collection and control testing"
       ],
-      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md",
+      "pilot_status": "design_ready_fieldwork_not_started",
+      "pilot_file": "docs/abu-dhabi-deep-dive-pilot-malaffi-diagnostic-continuity.md",
+      "pilot_data": "data/abu_dhabi_malaffi_diagnostic_continuity_pilot.json"
     },
     {
       "id": "dubai",
