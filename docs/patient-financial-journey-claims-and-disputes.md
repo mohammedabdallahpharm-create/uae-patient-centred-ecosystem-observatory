@@ -25,18 +25,22 @@ At each point where a patient needs care, how do eligibility, benefit interpreta
 
 ### Federal insurance conduct and claims decisions
 
-The CBUAE Rulebook states that an insurance company must decide claims in accordance with applicable legislation and policy terms. Where a claim is fully or partially denied, the company must explain its reasons in writing. It also describes a written complaint to the Authority and referral to the relevant dispute committee where the complainant objects to the company's clarification. This is a federal insurance-conduct anchor; confirm current law, the responsible entity and the applicable dispute route before applying it to an individual case.
+The current federal reference is Article 101 of Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities. It requires an insurance company to state in writing the reasons when a claim is rejected wholly or partly, and provides for complaint escalation to the Banking and Insurance Dispute Settlement Unit under the applicable procedures. The older Article 110 page is marked repealed and must not be used as the current legal citation.
 
-Source: https://rulebook.centralbank.ae/en/entiresection/6089
+Current source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
+Historical page (repealed): https://rulebook.centralbank.ae/en/rulebook/article-110
 
 ### Sanadak — consumer complaints against licensed insurers
 
-Sanadak's published eligibility criteria require the consumer first to complain formally to the insurer and wait 15 calendar days without a response, or be dissatisfied with the response, subject to the other eligibility conditions. Sanadak identifies complaints involving licensed insurance companies and explains its review and escalation process. This is not proof that every TPA or provider dispute falls within Sanadak's remit; identify the licensed insurer and the actual subject of complaint first.
+Sanadak's current public pages are inconsistent on the waiting period: its Complaint Eligibility page says 15 calendar days, while its FAQ says 30 calendar days in the section for complaints against licensed financial institutions and insurance companies. Do not state one universal deadline. Check the current insurance-complaint eligibility flow or obtain written route-specific clarification. Sanadak identifies health insurance complaints against CBUAE-licensed insurers as within its subject matter, subject to eligibility. This is not proof that every standalone TPA or provider dispute falls within its remit; identify the licensed insurer and legal subject of complaint first.
 
 Sources:
 - https://www.sanadak.gov.ae/en/make-a-complaint/complaint-eligibility
 - https://www.sanadak.gov.ae/en/make-a-complaint/complaint-submission-process
 - https://www.sanadak.gov.ae/en/what-to-expect/
+- https://www.sanadak.gov.ae/en/faqs/
+
+**Open source conflict:** the eligibility page and FAQ publish different waiting periods (15 vs 30 calendar days). This remains unresolved; no escalation date should be calculated without route-specific confirmation.
 
 ### Dubai — DHIC / DHA health insurance complaints
 
@@ -64,6 +68,12 @@ Source: https://mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceut
 - **Federal insurance complaint route:** Sanadak is relevant to complaints against CBUAE-licensed insurance companies when its eligibility criteria are met. Verify the insurer and complaint subject. Do not assume a standalone TPA or healthcare provider is automatically within the same route.
 - **Clinical appeal vs administrative grievance:** record the payer's stated reason and the patient's actual concern. Do not assume all denials are clinical or all denials are administrative.
 - **Continuity:** an insurance complaint process does not itself guarantee urgent care, payment suspension, reinstatement of authorisation or uninterrupted treatment. These must be separately verified.
+
+### Current federal legal citation — correction
+
+The prior reference to Article 110 is historical: the CBUAE Rulebook marks that article as repealed. Use Article 101 of Federal Decree-Law No. 48 of 2023 for the current written-reasons requirement and dispute-settlement provision.
+
+Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
 
 ## Patient-centred evidence packet
 
