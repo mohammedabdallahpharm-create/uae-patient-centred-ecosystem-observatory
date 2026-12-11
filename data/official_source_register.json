@@ -135,6 +135,125 @@
       "limitations": [
         "Summary page; consult the full text of Federal Law No. 2 of 2019 and applicable regulations."
       ]
+    },
+    {
+      "source_id": "DOH-MALAFFI-CURRENT",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Malaffi — official platform page",
+      "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx",
+      "source_type": "official_platform_description",
+      "geography": "Abu Dhabi",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Abu_Dhabi_HIE",
+        "patient_record_access",
+        "DoH-stated_integration_with_Riayati_and_NABIDH"
+      ],
+      "limitations": [
+        "Facility count is dynamic; verify current participation and data domains for each patient pathway."
+      ]
+    },
+    {
+      "source_id": "DOH-INSURANCE-COMPLAINT",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Request for Submitting Health Insurance Complaint",
+      "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+      "source_type": "official_service_page",
+      "geography": "Abu Dhabi",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "patient_insurance_complaint_route",
+        "named_programme_scope",
+        "published_service_steps_and_timeline"
+      ],
+      "limitations": [
+        "Published timeline is an estimate, not a guarantee; service applies to named programmes and eligibility criteria."
+      ]
+    },
+    {
+      "source_id": "DHA-INSURANCE-PERMIT",
+      "publisher": "Dubai Health Authority",
+      "title": "Health Insurance Permit Services",
+      "url": "https://dha.gov.ae/en/healthInsurance/healthInsurancePermitServices",
+      "source_type": "official_regulatory_service_page",
+      "geography": "Dubai",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Dubai_health_insurance_permits",
+        "insurers_brokers_TPAs_and_providers"
+      ],
+      "limitations": [
+        "Permit listing does not establish an individual patient's coverage or benefits."
+      ]
+    },
+    {
+      "source_id": "DHA-NABIDH",
+      "publisher": "Dubai Health Authority",
+      "title": "NABIDH — Dubai Health Information Exchange",
+      "url": "https://nabidh.dha.gov.ae/",
+      "source_type": "official_platform_description",
+      "geography": "Dubai",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Dubai_HIE",
+        "provider_record_exchange"
+      ],
+      "limitations": [
+        "Platform description does not prove every facility or data domain is available for every case."
+      ]
+    },
+    {
+      "source_id": "DHA-NABIDH-EMR-2025",
+      "publisher": "Dubai Health Authority",
+      "title": "Circular CIR-2025-00000101 — EMR systems compliant with NABIDH integration requirements",
+      "url": "https://services.dha.gov.ae/sheryan/wps/portal/home/circular-details?circularRefNo=CIR-2025-00000101&fromHome=true&isPublicCircular=true",
+      "source_type": "official_regulatory_circular",
+      "publication_date": "2025-05-26",
+      "geography": "Dubai",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "NABIDH_EMR_integration_requirements",
+        "DHA_circular_and_facility_scope"
+      ],
+      "limitations": [
+        "Read supporting documents for exact facility list and requirements; do not assume all facilities are in the same status."
+      ]
+    },
+    {
+      "source_id": "DHA-HEALTH-INFO-SHARING-2024",
+      "publisher": "Dubai Health Authority",
+      "title": "Policy for Health Information Sharing",
+      "url": "https://www.dha.gov.ae/uploads/082024/Policy%20for%20Health%20Information%20Sharing_EN202480306.pdf",
+      "source_type": "official_policy",
+      "publication_date": "2024-08-10",
+      "effective_date": "2024-11-10",
+      "geography": "Dubai",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "patient_consent_for_health_information_sharing",
+        "record_transfer_conditions",
+        "HIE_use_conditions"
+      ],
+      "limitations": [
+        "Apply exact policy clauses and current amendments to the specific purpose and transfer context."
+      ]
+    },
+    {
+      "source_id": "EHS-APPOINTMENT-BOOKING",
+      "publisher": "Emirates Health Services",
+      "title": "Book a Medical Appointment",
+      "url": "https://www.ehs.gov.ae/Handlers/DownloadPDF.ashx?id=29183",
+      "source_type": "official_service_description",
+      "geography": "EHS facilities; facility-specific footprint",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "EHS_primary_care_and_hospital_appointment_booking",
+        "digital_and_assisted_channels",
+        "referral_requirement_for_specialised_clinics"
+      ],
+      "limitations": [
+        "Applies to EHS facilities only; not a universal rule for private or local-government providers."
+      ]
     }
   ]
 }
