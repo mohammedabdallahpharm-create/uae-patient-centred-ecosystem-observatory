@@ -332,21 +332,16 @@
     "WHI Basic network identity remains disputed across current public portal display and plan-specific documents.",
     "No exact Ajman branch/service eligibility or patient cost verified for the synthetic Basic scheme case.",
     "Full complaint route for every insurer participating in the Northern Emirates Basic scheme not yet mapped.",
-    "No real patient outcomes, denial rates, appeal outcomes or claims turnaround statistics collected."
+    "No real patient outcomes, denial rates, appeal outcomes or claims turnaround statistics collected.",
+    "Federal Decree-Law No. 48 of 2023 is repealed; do not cite Article 101 as current law. The current federal customer complaint and written-reasons anchor is Article 148 of Federal Decree-Law No. 6 of 2025."
   ],
   "legal_anchors": [
     {
       "source_id": "CBUAE-FDL-6-2025-ARTICLE-148",
-      "law": "Federal Decree-Law No. 6 of 2025 Regulating Insurance Activities",
-      "article": "101",
-      "rule": "Insurer must state in writing reasons for whole or partial rejection; dispute complaint route is through the Banking and Insurance Dispute Settlement Unit under approved procedures.",
+      "law": "Federal Decree-Law No. 6 of 2025 Regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business",
+      "article": "148(3)-(4)",
+      "rule": "Banks and insurance companies must issue decisions on customer complaints/claims and state reasons in writing for whole or partial rejection; disputes may be escalated under the law and established procedures.",
       "status": "current_official_rulebook_reference"
-    },
-    {
-      "source_id": "CBUAE-ARTICLE-110-HISTORICAL-REPEALED",
-      "article": "110",
-      "rule": "Historical version; Rulebook page marks Federal Law 6/2007 effective 15/2/2007 as repealed.",
-      "status": "historical_do_not_cite_as_current"
     }
   ],
   "source_conflicts": [
