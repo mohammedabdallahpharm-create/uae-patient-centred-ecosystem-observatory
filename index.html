@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101f2d" />
+  <meta name="description" content="Explore source-linked relationships across the UAE patient-centred healthcare ecosystem." />
+  <title>Relationship Explorer | UAE Patient-Centred Ecosystem Observatory</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Observatory home">
+      <span class="brand-mark">O</span>
+      <span><strong>UAE PATIENT-CENTRED</strong><small>ECOSYSTEM OBSERVATORY</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span> RESEARCH INTERFACE <span class="meta-divider">/</span> v1.0</div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow">LAYER 03 · ENTITIES & RELATIONSHIPS</div>
+      <h1>Relationship <em>Explorer</em></h1>
+      <p class="lede">Explore how institutions, regulators, platforms and healthcare organisations connect across the UAE ecosystem — with evidence visible at every step.</p>
+      <div class="principle"><span class="principle-line"></span><span>We do not predict the future. We document the signals from which it may emerge.</span></div>
+    </section>
+    <section class="metrics" aria-label="Register summary">
+      <article class="metric"><span class="metric-label">CANONICAL ENTITIES</span><strong id="entityCount">—</strong><small>Curated seed register</small></article>
+      <article class="metric"><span class="metric-label">RELATIONSHIPS</span><strong id="relationshipCount">—</strong><small>Source-linked assertions</small></article>
+      <article class="metric"><span class="metric-label">SOURCE REFERENCES</span><strong id="sourceCount">—</strong><small>Unique register references</small></article>
+      <article class="metric"><span class="metric-label">LAST REVIEWED</span><strong id="reviewedDate">—</strong><small>Register review date</small></article>
+    </section>
+    <section class="workspace">
+      <div class="workspace-head">
+        <div><div class="eyebrow">NETWORK VIEW</div><h2>Explore the connections</h2></div>
+        <div class="view-note"><span class="live-dot"></span> Evidence-led · Not exhaustive</div>
+      </div>
+      <div class="filters" aria-label="Network filters">
+        <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search entities or relationship claims…" /></label>
+        <label><span class="filter-label">EMIRATE</span><select id="emirateFilter"><option value="">All geographies</option></select></label>
+        <label><span class="filter-label">EVIDENCE</span><select id="evidenceFilter"><option value="">All evidence statuses</option></select></label>
+        <label><span class="filter-label">RELATIONSHIP</span><select id="typeFilter"><option value="">All relationship types</option></select></label>
+        <button id="resetFilters" class="reset-button" type="button">Reset</button>
+      </div>
+      <div class="explorer-grid">
+        <div class="graph-panel">
+          <div class="graph-toolbar"><span id="graphSummary">Loading relationship network…</span><span class="graph-hint">Select a node or connection to inspect evidence</span></div>
+          <div id="graph" class="graph-canvas"><div class="loading">Loading the Observatory data…</div></div>
+          <div class="legend" id="legend"></div>
+        </div>
+        <aside class="detail-panel" id="detailPanel" aria-live="polite">
+          <div class="detail-empty"><div class="detail-icon">↗</div><div class="eyebrow">INSPECT THE NETWORK</div><h3>Follow a connection.</h3><p>Select any relationship line or organisation node to see what the evidence actually supports — and what remains unknown.</p></div>
+        </aside>
+      </div>
+    </section>
+    <section class="register-section">
+      <div class="register-head"><div><div class="eyebrow">REGISTER VIEW</div><h2>Relationship records</h2></div><span id="recordCount" class="record-count">0 records</span></div>
+      <div class="table-wrap"><table><thead><tr><th>RELATIONSHIP</th><th>FROM</th><th>TO</th><th>GEOGRAPHY</th><th>EVIDENCE</th></tr></thead><tbody id="relationshipRows"><tr><td colspan="5" class="loading-row">Loading records…</td></tr></tbody></table></div>
+    </section>
+    <footer>
+      <div><strong>UAE PATIENT-CENTRED ECOSYSTEM OBSERVATORY</strong><p>A systems-thinking portfolio powered by ecosystem intelligence.</p></div>
+      <div class="footer-links"><a href="https://github.com/mohammedabdallahpharm-create/uae-patient-centred-ecosystem-observatory" target="_blank" rel="noreferrer">GitHub repository ↗</a><a href="/data/entity_relationships.json" target="_blank">Relationship data ↗</a><a href="/data/entity_registry.json" target="_blank">Entity registry ↗</a></div>
+    </footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
