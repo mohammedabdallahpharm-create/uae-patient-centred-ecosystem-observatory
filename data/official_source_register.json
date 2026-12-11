@@ -632,6 +632,42 @@
       "limitations": [
         "Partner list does not prove every branch accepts every plan or network."
       ]
+    },
+    {
+      "source_id": "WHI-USER-MANUAL-EN",
+      "publisher": "Workers Health Insurance / Insurance Pool",
+      "title": "Workers Health Insurance — User Manual (English)",
+      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf",
+      "source_type": "official_scheme_portal_manual",
+      "geography": "Northern Emirates WHI scheme",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Basic and Enhanced plan names",
+        "CARE and N5 NE network labels",
+        "stated provider counts and outpatient restrictions",
+        "headline annual limits"
+      ],
+      "limitations": [
+        "Portal user manual, not individual policy contract or named provider list.",
+        "Does not confirm any pilot facility as a participating provider; verify current list and issued certificate."
+      ]
+    },
+    {
+      "source_id": "WHI-PORTAL",
+      "publisher": "Workers Health Insurance / Insurance Pool",
+      "title": "Workers Health Insurance portal",
+      "url": "https://whi.ae/",
+      "source_type": "official_scheme_portal",
+      "geography": "Northern Emirates WHI scheme",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "subscription and renewal",
+        "certificates and e-card access",
+        "scheme purchaser portal"
+      ],
+      "limitations": [
+        "Portal access may require authentication; public landing page is not a provider directory."
+      ]
     }
   ]
 }
