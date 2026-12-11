@@ -4,7 +4,7 @@ An evidence-led research project mapping the patient journey across the industri
 
 ## Live explorer
 
-[Open the Interactive Ecosystem Relationship Explorer](https://uae-patient-centred-ecos-obser.vercel.app) — browse the current source-linked entity relationship register, filter by geography and evidence status, and inspect each relationship's limitations and validation question.
+[Open the Interactive Ecosystem Relationship Explorer](https://uae-patient-centred-ecosystem-obser.vercel.app) — browse the current source-linked entity relationship register, filter by geography and evidence status, and inspect each relationship's limitations and validation question.
 
 ## Strategic direction
 
