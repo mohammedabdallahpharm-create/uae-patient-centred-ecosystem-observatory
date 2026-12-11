@@ -1,0 +1,249 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Ajman Pilot — Mock Pre-authorisation Transaction Trace",
+  "last_reviewed": "2026-12-11",
+  "case_type": "fully_synthetic_workflow_simulation",
+  "geography": "Ajman, Northern Emirates, United Arab Emirates",
+  "trigger": "pre-authorisation not found in payer record",
+  "evidence_status": "illustrative_synthetic_events_only_no_real_operational_findings",
+  "scope": {
+    "real_patient_data": false,
+    "real_claim_data": false,
+    "real_provider_or_payer": false,
+    "coverage_determination": false,
+    "fault_assignment": false,
+    "synthetic_timestamps": true,
+    "privacy_rule": "Do not store names, Emirates IDs, real policy/member numbers, medical records, unredacted payloads, credentials or other identifiable patient data in this public repository."
+  },
+  "shared_case": {
+    "case_id": "AJM-MOCK-PA-001",
+    "service": "non-emergency outpatient diagnostic service",
+    "policy_token": "BASIC-MOCK-001",
+    "member_token": "MEM-7F31",
+    "provider_token": "PRV-AJM-04",
+    "payer_endpoint": "PAYER-TPA-MOCK",
+    "service_code": "SVC-DIAG-042",
+    "urgency": "routine_non_emergency",
+    "authorisation_requirement": "unknown_pending_exact_policy_service_branch_and_date_check"
+  },
+  "scenarios": [
+    {
+      "id": "submitted_not_received",
+      "title": "Submitted, not received",
+      "provisional_classification": "submitted_not_received_or_receipt_unconfirmed",
+      "events": [
+        {
+          "id": "A1",
+          "timestamp": "2026-12-11T09:00:00+04:00",
+          "actor": "provider_workflow",
+          "event": "request_created",
+          "evidence_ref": "REQ-A-001"
+        },
+        {
+          "id": "A2",
+          "timestamp": "2026-12-11T09:02:10+04:00",
+          "actor": "provider_validation",
+          "event": "local_validation_passed",
+          "evidence_ref": "VAL-A-001"
+        },
+        {
+          "id": "A3",
+          "timestamp": "2026-12-11T09:03:00+04:00",
+          "actor": "provider_gateway",
+          "event": "outbound_transmission_attempted",
+          "evidence_ref": "TX-A-771"
+        },
+        {
+          "id": "A4",
+          "timestamp": "2026-12-11T09:03:30+04:00",
+          "actor": "provider_gateway",
+          "event": "timeout_acknowledgement_absent",
+          "evidence_ref": "LOG-A-003"
+        },
+        {
+          "id": "A5",
+          "timestamp": "2026-12-11T09:05:00+04:00",
+          "actor": "payer_tpa_intake",
+          "event": "no_matching_inbound_event_in_queried_window",
+          "evidence_ref": "IN-A-EMPTY"
+        },
+        {
+          "id": "A6",
+          "timestamp": "2026-12-11T09:20:00+04:00",
+          "actor": "provider_billing",
+          "event": "status_displays_not_found",
+          "evidence_ref": "STAT-A-001"
+        }
+      ],
+      "interpretation": "Provider-side transmission attempt is recorded, but receiving-side receipt is unconfirmed. This does not establish payer loss or provider fault.",
+      "required_evidence": [
+        "raw provider outbound event",
+        "destination endpoint",
+        "gateway delivery receipt and retry history",
+        "payer/TPA inbound and rejected-message logs",
+        "shared correlation ID",
+        "routing configuration effective on event date"
+      ],
+      "unresolved_questions": [
+        "Was the message delivered?",
+        "Was the endpoint correct and active?",
+        "Did the receiver reject the message before intake logging?"
+      ],
+      "next_investigation": "reconcile transport, endpoint, acknowledgement and inbound logs",
+      "fault_assignment": "none"
+    },
+    {
+      "id": "received_not_linked",
+      "title": "Received, not linked",
+      "provisional_classification": "received_but_not_linked_to_expected_member_or_policy",
+      "events": [
+        {
+          "id": "B1",
+          "timestamp": "2026-12-11T10:00:00+04:00",
+          "actor": "provider_workflow",
+          "event": "request_created",
+          "evidence_ref": "REQ-B-001"
+        },
+        {
+          "id": "B2",
+          "timestamp": "2026-12-11T10:02:00+04:00",
+          "actor": "provider_gateway",
+          "event": "request_transmitted",
+          "evidence_ref": "TX-B-884"
+        },
+        {
+          "id": "B3",
+          "timestamp": "2026-12-11T10:02:04+04:00",
+          "actor": "payer_tpa_gateway",
+          "event": "payload_accepted_receipt_acknowledged",
+          "evidence_ref": "ACK-B-884"
+        },
+        {
+          "id": "B4",
+          "timestamp": "2026-12-11T10:02:06+04:00",
+          "actor": "payer_tpa_intake",
+          "event": "intake_record_created",
+          "evidence_ref": "IN-B-551"
+        },
+        {
+          "id": "B5",
+          "timestamp": "2026-12-11T10:02:08+04:00",
+          "actor": "matching_service",
+          "event": "member_policy_match_failed",
+          "evidence_ref": "MATCH-B-ERR"
+        },
+        {
+          "id": "B6",
+          "timestamp": "2026-12-11T10:02:09+04:00",
+          "actor": "payer_tpa_workflow",
+          "event": "request_moved_to_exception_queue",
+          "evidence_ref": "EXQ-B-019"
+        },
+        {
+          "id": "B7",
+          "timestamp": "2026-12-11T10:20:00+04:00",
+          "actor": "provider_member_portal",
+          "event": "status_displays_not_found",
+          "evidence_ref": "STAT-B-EMPTY"
+        }
+      ],
+      "interpretation": "Receipt and intake are evidenced; the request failed to link to the expected member/policy record. Root cause and responsible party remain unknown.",
+      "required_evidence": [
+        "inbound payload and acknowledgement",
+        "masked matching keys",
+        "matching-rule version and error definition",
+        "exception queue history and correction audit",
+        "authoritative enrolment and policy effective-date record"
+      ],
+      "unresolved_questions": [
+        "Was the submitted identifier wrong?",
+        "Was payer-side enrolment data stale or incorrect?",
+        "Did mapping logic or a matching-rule change cause the exception?"
+      ],
+      "next_investigation": "reconcile identifiers, authoritative enrolment data, matching rules and exception handling",
+      "fault_assignment": "none"
+    }
+  ],
+  "diagnostic_comparison": {
+    "distinguishing_evidence": [
+      "receiving_gateway_acknowledgement",
+      "payer_tpa_intake_record",
+      "matching_result",
+      "exception_queue_record"
+    ],
+    "scenario_a_expected": "no confirmed receiving-side acknowledgement or intake record",
+    "scenario_b_expected": "acknowledgement and intake record exist; match failure and exception evidence exist"
+  },
+  "minimum_event_schema": [
+    "case_token",
+    "transaction_id",
+    "correlation_id",
+    "event_timestamp",
+    "event_actor",
+    "system_name",
+    "event_type",
+    "destination_endpoint",
+    "policy_token",
+    "member_token",
+    "provider_token",
+    "service_code",
+    "service_date",
+    "acknowledgement_status",
+    "matching_status",
+    "exception_code",
+    "decision_status",
+    "evidence_reference"
+  ],
+  "metrics_to_test": [
+    {
+      "id": "receipt_confirmation_rate",
+      "definition": "requests with receiving-side acknowledgement / provider transmission attempts",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "unmatched_intake_rate",
+      "definition": "received requests not linked within a defined observation window / all received requests",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "exception_ageing",
+      "definition": "time from exception creation to resolution; report median and upper percentiles",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "decision_latency",
+      "definition": "time from complete request receipt to decision; segment incomplete requests separately",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "duplicate_submission_rate",
+      "definition": "repeated transactions for the same member/service/date window under documented deduplication rules",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "patient_visible_status_gap",
+      "definition": "back-office receipt/status exists while member/provider-facing status remains not found",
+      "status": "not_calculated_no_real_data"
+    }
+  ],
+  "potential_patient_impacts": {
+    "status": "hypotheses_not_observed_outcomes",
+    "items": [
+      "avoidable care delay",
+      "repeat calls visits or document requests",
+      "uncertainty about care proceeding",
+      "unexpected out_of_pocket exposure",
+      "trust loss from inconsistent status",
+      "follow-up interruption"
+    ]
+  },
+  "controls_and_guardrails": [
+    "Verify whether authorisation is required for exact policy, service, branch and date before tracing a presumed failure.",
+    "Join provider and payer/TPA logs using transaction/correlation ID and timezone-aware timestamps.",
+    "Do not assign fault until both sides' evidence and authoritative enrolment data are reconciled.",
+    "Do not treat a portal status alone as the final legal decision.",
+    "Use insurer written reasons for whole or partial claim rejection under current applicable law.",
+    "Keep all patient identifiers and sensitive operational payloads out of the public repository."
+  ],
+  "next_decision": "build_actor_control_matrix_for_submission_receipt_matching_exception_handling_patient_communication_and_continuity"
+}
