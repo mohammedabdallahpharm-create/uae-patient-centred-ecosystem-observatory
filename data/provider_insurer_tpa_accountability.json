@@ -64,7 +64,7 @@
     {
       "id": "insurer",
       "role": "Insurance company / risk carrier",
-      "accountability": "Issues/underwrites the policy, bears insured risk, and processes insurance claims under the policy and applicable law; federal Article 101 requires written reasons for whole/partial rejection.",
+      "accountability": "Issues/underwrites the policy, bears insured risk, and processes insurance claims under the policy and applicable law; Article 148 of Federal Decree-Law No. 6 of 2025 is the current federal customer-protection anchor for complaint/claim decisions and written reasons for whole or partial rejection.",
       "evidence_to_request": [
         "policy wording and schedule",
         "benefit/coverage clause",
