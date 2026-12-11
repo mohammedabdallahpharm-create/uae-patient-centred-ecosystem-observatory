@@ -131,7 +131,7 @@ Operational workflow statuses such as `not_checked`, `not_provided` and `not_fou
 
 ## Current implementation boundary
 
-The repository includes an initial curated canonical entity registry at `data/entity_registry.json` and a source-linked entity relationship register at `data/entity_relationships.json`, documented in `docs/canonical-entity-registry.md` and `docs/entity-relationship-intelligence.md`. The entity seed contains 22 named organisations, authorities, platforms, programmes and facility candidates; the relationship register contains 11 bounded records. Neither is exhaustive. A claim-level evidence ledger and unified impact register remain future extensions. Existing files should be migrated incrementally, not rewritten wholesale before their content and provenance are reviewed.
+The repository includes an initial curated canonical entity registry at `data/entity_registry.json` and a source-linked entity relationship register at `data/entity_relationships.json`, documented in `docs/canonical-entity-registry.md` and `docs/entity-relationship-intelligence.md`. The entity seed contains 22 named organisations, authorities, platforms, programmes and facility candidates; the relationship register contains 10 bounded records. Neither is exhaustive. A claim-level evidence ledger and unified impact register remain future extensions. Existing files should be migrated incrementally, not rewritten wholesale before their content and provenance are reviewed.
 
 ## Minimum quality checks for future records
 
