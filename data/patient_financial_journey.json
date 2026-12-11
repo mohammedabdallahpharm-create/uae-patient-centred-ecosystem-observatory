@@ -1,0 +1,336 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Patient Financial Journey — Coverage, Claims, Denials and Redress",
+  "last_reviewed": "2026-12-11",
+  "status": "evidence_led_framework_with_jurisdiction_specific_sources",
+  "scope": "UAE; emirate-specific and insurer-specific validation required",
+  "organising_principle": "Patient access, affordability, agency and continuity",
+  "stages": [
+    {
+      "id": "policy_eligibility",
+      "order": 1,
+      "name": "Policy and eligibility",
+      "patient_question": "Is my policy active and am I covered today?",
+      "handoff": [
+        "employer_or_sponsor",
+        "insurer_or_scheme_administrator",
+        "member"
+      ],
+      "evidence": [
+        "policy_schedule",
+        "member_certificate",
+        "policy_dates",
+        "member_identity",
+        "residence_or_work_emirate",
+        "plan"
+      ],
+      "risk_to_validate": [
+        "inactive_or_expired_cover",
+        "member_data_mismatch",
+        "unclear_policy_effective_date"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "benefit_network",
+      "order": 2,
+      "name": "Benefit and network discovery",
+      "patient_question": "Is this exact branch and service covered?",
+      "handoff": [
+        "member",
+        "provider",
+        "insurer_or_tpa",
+        "network_administrator"
+      ],
+      "evidence": [
+        "exact_plan",
+        "network_code",
+        "facility_legal_name",
+        "branch",
+        "service_category",
+        "effective_date",
+        "table_of_benefits"
+      ],
+      "risk_to_validate": [
+        "brand_level_match_mistaken_for_eligibility",
+        "branch_mismatch",
+        "service_exclusion_or_restriction"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "referral_authorisation",
+      "order": 3,
+      "name": "Referral and pre-authorisation",
+      "patient_question": "Do I need a referral or approval before care?",
+      "handoff": [
+        "clinician",
+        "provider",
+        "insurer_or_delegated_administrator"
+      ],
+      "evidence": [
+        "clinical_indication",
+        "referral",
+        "requested_service",
+        "submission_timestamp",
+        "decision",
+        "decision_rationale"
+      ],
+      "risk_to_validate": [
+        "unclear_requirements",
+        "approval_delay",
+        "care_scheduled_before_approval"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "care_billing",
+      "order": 4,
+      "name": "Care and billing",
+      "patient_question": "What care was delivered and what should I pay?",
+      "handoff": [
+        "provider",
+        "patient"
+      ],
+      "evidence": [
+        "clinical_record_if_authorised",
+        "itemised_bill",
+        "tariff",
+        "copayment",
+        "exclusions",
+        "receipt"
+      ],
+      "risk_to_validate": [
+        "unexplained_patient_liability",
+        "estimate_to_final_bill_variance"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "claim_submission",
+      "order": 5,
+      "name": "Claim submission",
+      "patient_question": "Has the provider submitted the claim correctly?",
+      "handoff": [
+        "provider_billing",
+        "insurer",
+        "tpa"
+      ],
+      "evidence": [
+        "claim_identifier",
+        "submission_date",
+        "coded_services",
+        "attachments",
+        "claim_status"
+      ],
+      "risk_to_validate": [
+        "claim_visibility_gap",
+        "missing_or_inconsistent_documentation"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "adjudication",
+      "order": 6,
+      "name": "Claims adjudication",
+      "patient_question": "Was the claim paid, reduced, pended or denied — and why?",
+      "handoff": [
+        "insurer",
+        "delegated_tpa",
+        "provider",
+        "member"
+      ],
+      "evidence": [
+        "decision_date",
+        "claim_status",
+        "denial_or_reduction_reason",
+        "policy_clause",
+        "missing_information",
+        "approved_amount"
+      ],
+      "risk_to_validate": [
+        "opaque_decision",
+        "unexplained_reduction",
+        "clinical_administrative_misclassification"
+      ],
+      "status": "regulatory_anchor_exists_operational_metrics_unknown"
+    },
+    {
+      "id": "patient_liability",
+      "order": 7,
+      "name": "Patient liability and settlement",
+      "patient_question": "What remains payable, and why?",
+      "handoff": [
+        "payer_decision",
+        "provider_account",
+        "patient"
+      ],
+      "evidence": [
+        "eob_or_remittance_if_available",
+        "final_bill",
+        "copayment",
+        "deductible",
+        "noncovered_item",
+        "receipt"
+      ],
+      "risk_to_validate": [
+        "unexpected_out_of_pocket_cost",
+        "unreconciled_bill"
+      ],
+      "status": "framework"
+    },
+    {
+      "id": "internal_review",
+      "order": 8,
+      "name": "Internal review and appeal",
+      "patient_question": "Can the decision be reconsidered?",
+      "handoff": [
+        "member_or_provider",
+        "insurer_or_administrator"
+      ],
+      "evidence": [
+        "written_complaint",
+        "case_reference",
+        "denial_letter",
+        "supporting_clinical_and_billing_documents",
+        "response"
+      ],
+      "risk_to_validate": [
+        "missed_process",
+        "no_written_reason",
+        "incomplete_evidence"
+      ],
+      "status": "jurisdiction_specific_rules_documented"
+    },
+    {
+      "id": "external_redress",
+      "order": 9,
+      "name": "External redress and continuity",
+      "patient_question": "Which authority can review this issue, and how do I continue care?",
+      "handoff": [
+        "insurer",
+        "regulator_or_ombudsman",
+        "patient_and_provider"
+      ],
+      "evidence": [
+        "internal_complaint_outcome",
+        "insurer_licence",
+        "jurisdiction",
+        "external_case_reference",
+        "care_continuity_plan"
+      ],
+      "risk_to_validate": [
+        "wrong_complaint_channel",
+        "repeated_handoffs",
+        "care_interruption"
+      ],
+      "status": "jurisdiction_specific_routes_documented_but_case_scope_must_be_checked"
+    }
+  ],
+  "jurisdiction_rules": [
+    {
+      "jurisdiction": "Federal insurance consumer complaint route",
+      "route": "Sanadak",
+      "applies_to": "Complaints against CBUAE-licensed insurance companies where Sanadak eligibility criteria are met.",
+      "preconditions": [
+        "Formal complaint first submitted to insurer",
+        "15 calendar days elapsed without response or response is unsatisfactory",
+        "Other eligibility criteria satisfied"
+      ],
+      "does_not_establish": [
+        "Automatic jurisdiction over every TPA or healthcare provider",
+        "Automatic approval of a disputed claim"
+      ],
+      "source_ids": [
+        "SANADAK-ELIGIBILITY",
+        "SANADAK-SUBMISSION",
+        "SANADAK-WHAT-TO-EXPECT"
+      ],
+      "status": "official_public_guidance"
+    },
+    {
+      "jurisdiction": "Dubai",
+      "route": "Dubai Health Insurance Corporation / DHA",
+      "applies_to": "Health services covered under Dubai health insurance system or authorised Dubai health insurance policy.",
+      "preconditions": [
+        "Complainant submits complaint directly",
+        "Clear description and supporting evidence",
+        "Applicable Dubai scope"
+      ],
+      "does_not_establish": [
+        "Route for Northern Emirates or Abu Dhabi policies"
+      ],
+      "source_ids": [
+        "DHA-DUBAI-INSURANCE-COMPLAINTS-2025"
+      ],
+      "status": "official_regulatory_guideline"
+    },
+    {
+      "jurisdiction": "Abu Dhabi",
+      "route": "Department of Health Abu Dhabi",
+      "applies_to": "Specified Abu Dhabi health insurance programmes and DoH-approved policies.",
+      "preconditions": [
+        "Required documents including rejection letter, Emirates ID, Abu Dhabi-issued residency visa and valid DoH-approved card"
+      ],
+      "does_not_establish": [
+        "Route for Northern Emirates Basic scheme policies"
+      ],
+      "source_ids": [
+        "DOH-ABU-DHABI-HEALTH-INSURANCE-COMPLAINT"
+      ],
+      "status": "official_service_page"
+    },
+    {
+      "jurisdiction": "Northern Emirates medical complaints",
+      "route": "MOHAP medical complaint service",
+      "applies_to": "Medical complaints against MOHAP-licensed private facilities in the Northern Emirates.",
+      "preconditions": [
+        "Complaint concerns medical practice/facility within MOHAP scope"
+      ],
+      "does_not_establish": [
+        "Insurance coverage, claim payment or financial dispute resolution"
+      ],
+      "source_ids": [
+        "MOHAP-MEDICAL-COMPLAINTS"
+      ],
+      "status": "official_service_page"
+    }
+  ],
+  "evidence_labels": [
+    "documented",
+    "corroborated",
+    "inference",
+    "hypothesis",
+    "unknown",
+    "disputed"
+  ],
+  "hypotheses_to_test": [
+    "Patients may mistake an insurer brand or provider directory result for exact branch and service eligibility.",
+    "Patients may not receive a clear explanation of referral or pre-authorisation requirements before care.",
+    "A claim decision may not be communicated to the patient in a usable form.",
+    "Patients may be unable to reconcile the itemised bill with payer adjudication and final liability.",
+    "Patients may be directed to a medical complaint route for a financial or insurance dispute."
+  ],
+  "metrics_to_test": [
+    "eligibility_verification_turnaround",
+    "provider_network_service_match_confirmation_rate",
+    "pre_authorisation_turnaround_by_service",
+    "claim_first_pass_acceptance_rate",
+    "claim_resubmission_rate",
+    "denial_rate_by_reason_service_and_payer",
+    "written_denial_reason_completeness",
+    "appeal_overturn_rate_by_reason_type",
+    "estimate_to_final_bill_variance",
+    "patient_out_of_pocket_amount",
+    "complaint_handoff_count",
+    "time_to_first_meaningful_response",
+    "care_delay_or_interruption_associated_with_unresolved_coverage"
+  ],
+  "limitations": [
+    "No member-level WHI Basic policy, claim, denial or appeal record reviewed.",
+    "WHI Basic network identity remains disputed across current public portal display and plan-specific documents.",
+    "No exact Ajman branch/service eligibility or patient cost verified for the synthetic Basic scheme case.",
+    "Full complaint route for every insurer participating in the Northern Emirates Basic scheme not yet mapped.",
+    "No real patient outcomes, denial rates, appeal outcomes or claims turnaround statistics collected."
+  ]
+}
