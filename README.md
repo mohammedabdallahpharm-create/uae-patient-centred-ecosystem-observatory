@@ -262,3 +262,16 @@ The Observatory's geographic scope is the entire United Arab Emirates: Abu Dhabi
 - [Seven-emirate research coverage matrix](data/seven_emirate_coverage_matrix.json)
 
 The national layer maps federal structures and cross-emirate dependencies. Seven emirate modules document local authorities, schemes, provider access, digital infrastructure, patient journeys and redress. Case studies sit beneath these layers. Research maturity differs by emirate and is explicitly disclosed; no emirate is presented as fully researched.
+
+
+## Seven-Emirate Deep-dive Pilot Programme
+
+The target is to bring **all seven emirates** to a comparable Deep-dive Pilot stage. Ajman remains the first synthetic method pilot; it is not a proxy for the rest of the UAE.
+
+- [Seven-emirate jurisdiction and authority map](docs/uae-seven-emirate-jurisdiction-authority-map.md)
+- [Structured seven-emirate authority register](data/uae_seven_emirate_jurisdiction_authority_map.json)
+- [Seven-emirate coverage and readiness matrix](data/seven_emirate_coverage_matrix.json)
+
+Each emirate must independently complete nine evidence areas: authority/jurisdiction, population and financing, provider access, digital/data infrastructure, local patient journey, issue-specific redress, bounded case, operational evidence plan, and local controls/metrics. A synthetic workflow qualifies as method testing only; it does not establish real operational performance.
+
+Delivery is organised in parallel national, emirate-module and operational-pilot workstreams. All seven emirates are equal coverage objectives; wave sequencing is for execution only.
