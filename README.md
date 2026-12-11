@@ -142,6 +142,6 @@ The official WHI portal manual distinguishes the Basic Plan's DubaiCare CARE Net
 
 ### WHI provider-list reconciliation — first match pass
 
-A source conflict was identified: the current WHI portal displays N5 NE Restricted for the Basic Plan, while the Basic Table of Benefits and WHI manual identify CARE Network — Northern Emirates. The portal-linked N5 workbook was identified but not retrievable in this pass. An undated secondary copy of an N5 NE Restricted list contains Aster Al Suwaihat Medical Center, Sharjah (provider code C6136) as a discovery lead only; five other pilot names were not found in that copy. No Basic Plan facility acceptance is confirmed.
+The plan-specific WHI Tables of Benefits identify Basic = CARE Network — Northern Emirates and Enhanced = N5 NE Restricted. The public landing page displays N5 under both plans, so it is flagged as a website display inconsistency. The official linked N5 workbook could not be retrieved; a current named CARE provider list is still needed. An undated secondary N5 list contains Aster Al Suwaihat Medical Center, Sharjah (provider code C6136) as an Enhanced-plan discovery lead only; five other pilot names were not found in that copy. No exact Basic Plan facility acceptance is confirmed.
 
 - [WHI six-facility provider match log](data/network_provider_match_log.json)
