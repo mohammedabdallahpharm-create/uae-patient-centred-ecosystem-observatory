@@ -138,3 +138,10 @@ This phase separates insurer, TPA/network administrator, exact network tier, ben
 ### Basic Scheme network clarification
 
 The official WHI portal manual distinguishes the Basic Plan's DubaiCare CARE Network — Northern Emirates (100 medical service providers; outpatient restricted to clinics) from the Enhanced Plan's DubaiCare N5 NE Restricted network (384 medical service providers; outpatient restricted to clinics). These counts are not the same as MOHRE's separate category-level 15 hospitals / 100 clinics and medical centres / 250 pharmacies summary. The six facility matches remain not_checked pending the current named provider lists and exact branch confirmation.
+
+
+### WHI provider-list reconciliation — first match pass
+
+A source conflict was identified: the current WHI portal displays N5 NE Restricted for the Basic Plan, while the Basic Table of Benefits and WHI manual identify CARE Network — Northern Emirates. The portal-linked N5 workbook was identified but not retrievable in this pass. An undated secondary copy of an N5 NE Restricted list contains Aster Al Suwaihat Medical Center, Sharjah (provider code C6136) as a discovery lead only; five other pilot names were not found in that copy. No Basic Plan facility acceptance is confirmed.
+
+- [WHI six-facility provider match log](data/network_provider_match_log.json)
