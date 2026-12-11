@@ -58,3 +58,10 @@ For every mapped handoff, record: the sending actor, receiving actor, patient ne
 ## Example pathway (illustrative only)
 
 A patient travelling to the UAE for a planned procedure may interact with a medical-travel facilitator, provider, clinician, insurer or self-pay channel, diagnostics provider, payment service, accommodation, transport, pharmacy, and follow-up provider. This is an illustrative pathway, not a claim that all actors are involved or that a particular integration exists.
+
+
+## Patient-first mapping extension
+
+The detailed patient-centred version is maintained in [patient-centred-journey-map.md](patient-centred-journey-map.md), with a structured dataset at [data/patient_journey.json](../data/patient_journey.json). It expands each stage into patient goals, actors, handoffs, friction questions, and candidate measures. These are research prompts, not findings.
+
+Initial UAE official-source anchors are recorded in [official_source_register.json](../data/official_source_register.json). Each source must be checked for current status, geography, scope, and amendments before being used to support a detailed claim.
