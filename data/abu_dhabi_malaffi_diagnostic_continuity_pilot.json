@@ -4,8 +4,8 @@
   "title": "Abu Dhabi Deep-dive Pilot 01 — Malaffi-Informed Diagnostic Continuity",
   "emirate": "Abu Dhabi",
   "last_reviewed": "2026-12-11",
-  "status": "synthetic_walkthrough_completed_provider_screen_pending",
-  "evidence_status": "official_policy_and_discovery_sources_reviewed_synthetic_walkthrough_only_no_operational_case_data",
+  "status": "provider_verification_pack_created_pre_fieldwork_not_started",
+  "evidence_status": "official_policy_and_discovery_sources_reviewed_synthetic_walkthrough_and_pre_fieldwork_pack_only_no_provider_contact_or_operational_data",
   "research_question": "How reliably is relevant prior clinical information found and considered through Malaffi before a clinician requests a laboratory or radiology examination, and what happens when relevant information is unavailable, incomplete or unsuitable?",
   "scope": {
     "included": [
@@ -22,14 +22,18 @@
       "clinical appropriateness judgments without qualified clinical review",
       "all-emirate or national generalisation"
     ],
-    "provider_selection": "Not selected. Confirm current licence, branch, service, Malaffi participation, provider permission and governance approval before selection.",
+    "provider_selection": "Not selected. Both candidates remain discovery leads; complete branch-level verification and governance gates first.",
     "sample_size": "Not set; agree after provider volume, approvals, data access and operational burden are assessed.",
     "observation_window": "Prospective and explicitly dated after approvals; not yet scheduled.",
     "provider_selection_status": "desk_screen_only_no_provider_selected",
     "provider_screening_file": "docs/abu-dhabi-provider-screening-register.md",
     "provider_screening_data": "data/abu_dhabi_provider_screening_register.json",
     "synthetic_walkthrough_file": "docs/abu-dhabi-synthetic-transaction-walkthrough.md",
-    "synthetic_walkthrough_data": "data/abu_dhabi_synthetic_transaction_walkthrough.json"
+    "synthetic_walkthrough_data": "data/abu_dhabi_synthetic_transaction_walkthrough.json",
+    "provider_verification_pack": "docs/abu-dhabi-provider-verification-and-engagement-pack.md",
+    "provider_verification_checklist": "data/abu_dhabi_provider_verification_checklist.json",
+    "provider_engagement_letter": "docs/abu-dhabi-provider-engagement-letter.md",
+    "provider_selection_scorecard": "data/abu_dhabi_provider_selection_scorecard.json"
   },
   "policy_triggers": [
     {
@@ -99,6 +103,15 @@
       "url": "https://www.doh.gov.ae/en/request-for-submitting-health-insurance-complaint",
       "evidence_status": "official_service_page_reviewed",
       "limitation": "Only relevant if separate health insurance complaint arises; not the clinical data continuity complaint route."
+    },
+    {
+      "source_id": "DOH-RESEARCH-INNOVATION-HUMAN-SUBJECTS",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Research & Innovation — Human Subject Research Authorisation and Ethics Review",
+      "url": "https://www.doh.gov.ae/en/research/landing-page",
+      "source_date": "accessed 2026-12-11",
+      "evidence_status": "official_current_research_governance_portal_reviewed",
+      "limitation": "Obtain formal DoH/facility determination for this specific study; portal summary does not itself approve this project."
     }
   ],
   "journey": [
@@ -320,17 +333,22 @@
     "lawful use of Malaffi audit events confirmed",
     "current HIE standards version confirmed",
     "qualified clinical reviewer and adjudication rules",
-    "patient communication and escalation safeguards"
+    "patient communication and escalation safeguards",
+    "DoH / facility research ethics route determination before any human-subject activity",
+    "authorised facility affiliation and applicable DoH research authorisation",
+    "written site participation permission",
+    "data access agreement and approved minimum-necessary data dictionary"
   ],
   "readiness_gates": {
     "design_ready": true,
     "fieldwork_ready": false,
     "operationally_validated": false,
     "reasons_not_fieldwork_ready": [
-      "provider not selected or contacted",
-      "branch licence and service scope not verified",
-      "branch-specific Malaffi participation and data transmission not confirmed",
-      "no written approvals",
+      "no provider contacted, selected or approved",
+      "exact branch licence and clinical scope not verified",
+      "branch-specific Malaffi participation and data categories not verified",
+      "DoH/facility research ethics and authorisation route not formally determined",
+      "no written site, clinical governance, privacy or data-access approvals",
       "no operational data obtained"
     ],
     "synthetic_walkthrough_completed": true
@@ -357,6 +375,7 @@
     "Prior result does not make repeat testing inappropriate",
     "Cross-emirate access must be tested for actual encounter and user context",
     "No insurance coverage, claims payment or savings conclusions",
-    "Provider shortlist is desk-screen only; no named facility has been contacted or selected."
+    "Provider shortlist is desk-screen only; no named facility has been contacted or selected.",
+    "Provider verification and engagement materials are drafts only; no provider contact, approval or selection has occurred."
   ]
 }
