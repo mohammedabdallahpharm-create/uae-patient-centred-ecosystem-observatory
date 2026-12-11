@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA. Legal citation quality-control update (11 Dec 2026): Federal Decree-Law No. 48 of 2023, including Article 101, is marked repealed in the CBUAE Rulebook. Current federal customer complaint and written-reasons anchor: Article 148 of Federal Decree-Law No. 6 of 2025. Historical Article 101 source retained only for traceability. Also recorded an unresolved conflict between Sanadak's Complaint Eligibility page (15 calendar days) and FAQ (30 calendar days in its LFI/insurance-company section). A synthetic Ajman claim-denial-to-appeal case has been added; no real claim or coverage finding is represented. Provider–Insurer–TPA accountability module added: Federal Decree-Law No. 6 of 2025 Article 148 customer complaint and written-reasons rule; CBUAE-hosted TPA instructions; Abu Dhabi-specific joint liability under DoH Book 2 Articles 14–15; Dubai TPA administrative-scope definition in DHA 2025/2026 guidelines (manual effective 1 January 2027); MOHRE employer Basic scheme guidance. Jurisdiction-specific liability is not generalised across the UAE. Seven-emirate jurisdiction and authority map added. Official authority anchors include UAE Government health FAQ; DoH Abu Dhabi insurance complaint service and Malaffi; Dubai health insurance legislation and DHIC dispute bylaw; SHA health regulation and government-insurance customer service; MOHAP facility licensing and medical complaint service; MOHRE Basic Scheme; RAK and Fujairah government facility directories. MOHAP medical complaint pages contain differing geographic descriptions in public FAQ/service content; the facility's actual licensing authority and complaint eligibility must be confirmed. MOHAP medical complaints exclude insurance and financial disputes.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA. Legal citation quality-control update (11 Dec 2026): Federal Decree-Law No. 48 of 2023, including Article 101, is marked repealed in the CBUAE Rulebook. Current federal customer complaint and written-reasons anchor: Article 148 of Federal Decree-Law No. 6 of 2025. Historical Article 101 source retained only for traceability. Also recorded an unresolved conflict between Sanadak's Complaint Eligibility page (15 calendar days) and FAQ (30 calendar days in its LFI/insurance-company section). A synthetic Ajman claim-denial-to-appeal case has been added; no real claim or coverage finding is represented. Provider–Insurer–TPA accountability module added: Federal Decree-Law No. 6 of 2025 Article 148 customer complaint and written-reasons rule; CBUAE-hosted TPA instructions; Abu Dhabi-specific joint liability under DoH Book 2 Articles 14–15; Dubai TPA administrative-scope definition in DHA 2025/2026 guidelines (manual effective 1 January 2027); MOHRE employer Basic scheme guidance. Jurisdiction-specific liability is not generalised across the UAE. Seven-emirate jurisdiction and authority map added. Official authority anchors include UAE Government health FAQ; DoH Abu Dhabi insurance complaint service and Malaffi; Dubai health insurance legislation and DHIC dispute bylaw; SHA health regulation and government-insurance customer service; MOHAP facility licensing and medical complaint service; MOHRE Basic Scheme; RAK and Fujairah government facility directories. MOHAP medical complaint pages contain differing geographic descriptions in public FAQ/service content; the facility's actual licensing authority and complaint eligibility must be confirmed. MOHAP medical complaints exclude insurance and financial disputes. Abu Dhabi Deep-dive Pilot 01 added: Malaffi-informed diagnostic continuity. DoH Circular 2026/30 (19 Feb 2026) mandates clinician use of Malaffi before laboratory/radiology requests; DoH HIE Standards page describes 2026 standards and minimum data set; Malaffi FAQ states all in-scope Abu Dhabi facilities are connected while dataset capture is phased. These sources support a pilot design, not a facility-level compliance finding. Added DoH public facility map, primary-care provider list and insurance complaint service as discovery/route sources.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -1233,6 +1233,86 @@
       ],
       "limitations": [
         "Directory listing is not current licence, operating status, insurance acceptance or service-level proof."
+      ]
+    },
+    {
+      "source_id": "DOH-CIRC-2026-30",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Circular 2026/30 — Mandatory Use of HIE Malaffi by all Clinicians prior to Providing Healthcare",
+      "url": "https://www.doh.gov.ae/-/media/04C7CDE980824E4C8AAB804F07823AE3.ashx",
+      "source_type": "official_regulatory_circular",
+      "geography": "Abu Dhabi",
+      "source_date": "2026-02-19",
+      "supports": [
+        "mandatory_malaffi_use",
+        "laboratory_and_radiology_ordering",
+        "clinical_information_review"
+      ],
+      "limitations": [
+        "Circular establishes a requirement; it does not prove compliance at any individual facility."
+      ]
+    },
+    {
+      "source_id": "DOH-HIE-STANDARDS-2026",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Health Information Exchange standards",
+      "url": "https://www.doh.gov.ae/en/resources/HIE",
+      "source_type": "official_living_standards_page",
+      "geography": "Abu Dhabi",
+      "source_date": "2026",
+      "supports": [
+        "HIE_data_standards",
+        "minimum_data_set",
+        "EMR_and_reference_LIS_data"
+      ],
+      "limitations": [
+        "Living standards page; capture the exact applicable version and effective date before fieldwork."
+      ]
+    },
+    {
+      "source_id": "MALAFFI-FAQ-END-USER",
+      "publisher": "Malaffi",
+      "title": "Frequently Asked Questions — End Users",
+      "url": "https://www.malaffi.ae/faq-end-users/general/",
+      "source_type": "platform_operator_faq",
+      "geography": "Abu Dhabi; cross-emirate integrations have separate scope",
+      "source_date": "2025-12",
+      "supports": [
+        "dataset_availability",
+        "in_scope_facility_connectivity",
+        "Riayati_and_Nabidh_scope_distinction"
+      ],
+      "limitations": [
+        "Operator FAQ; datasets are captured in phases and not all may be immediately available; not an independent completeness audit."
+      ]
+    },
+    {
+      "source_id": "DOH-PUBLIC-FACILITY-MAP",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Public Health Facility Map",
+      "url": "https://stem.doh.gov.ae/publicmap/",
+      "source_type": "official_facility_discovery_tool",
+      "geography": "Abu Dhabi",
+      "supports": [
+        "facility_discovery",
+        "service_and_location_discovery"
+      ],
+      "limitations": [
+        "Discovery tool; verify exact current licence, active status and service with DoH/provider."
+      ]
+    },
+    {
+      "source_id": "DOH-PRIMARY-CARE-LIST",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Primary Care Providers",
+      "url": "https://www.doh.gov.ae/en/programs-initiatives/Primary-Care",
+      "source_type": "official_provider_list",
+      "geography": "Abu Dhabi, Al Ain, Al Dhafra",
+      "supports": [
+        "primary_care_provider_discovery"
+      ],
+      "limitations": [
+        "Provider list does not replace branch-level licence, active service and Malaffi participation confirmation."
       ]
     }
   ]
