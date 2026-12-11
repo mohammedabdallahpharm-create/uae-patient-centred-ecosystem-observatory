@@ -1,0 +1,82 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "pilot_id": "AUH-MALAFFI-DIAGNOSTIC-CONTINUITY-01",
+  "status": "proposed_scoring_model_not_scored",
+  "rule": "All hard gates must pass before weighted scoring. A failed or unknown hard gate means candidate is not eligible for selection.",
+  "hard_gates": [
+    "current_exact_branch_DoH_licence_and_scope_verified",
+    "relevant_clinical_and_diagnostic_pathway_verified",
+    "branch_specific_Malaffi_connection_and_data_scope_verified",
+    "clinical_governance_and_research_ethics_route_confirmed",
+    "privacy_and_information_security_approval_path_confirmed",
+    "written_site_permission_obtained",
+    "minimum_necessary_data_feasible_lawfully"
+  ],
+  "weighted_criteria": [
+    {
+      "id": "pathway_fit",
+      "weight": 25,
+      "scoring_guide": "Direct fit to outpatient diagnostic continuity question; clear laboratory/radiology pathway."
+    },
+    {
+      "id": "data_traceability",
+      "weight": 20,
+      "scoring_guide": "Ability to document timestamps, access, data availability, decisions, results and follow-up."
+    },
+    {
+      "id": "clinical_governance",
+      "weight": 15,
+      "scoring_guide": "Named clinical owner, safe exception pathway and qualified review."
+    },
+    {
+      "id": "operational_feasibility",
+      "weight": 15,
+      "scoring_guide": "Manageable workflow, staff burden, sample feasibility and observation window."
+    },
+    {
+      "id": "patient_centred_follow_up",
+      "weight": 10,
+      "scoring_guide": "Evidence of understandable patient communication, result review and continuity."
+    },
+    {
+      "id": "data_minimisation_readiness",
+      "weight": 10,
+      "scoring_guide": "Pseudonymised/minimum dataset can be produced under approved controls."
+    },
+    {
+      "id": "cross_actor_handoff_visibility",
+      "weight": 5,
+      "scoring_guide": "Visibility of relevant referral, lab/radiology and result-return handoffs."
+    }
+  ],
+  "scoring_scale": {
+    "0": "not demonstrated",
+    "1": "weak",
+    "2": "partial",
+    "3": "adequate",
+    "4": "strong",
+    "5": "excellent"
+  },
+  "calculation": "For each criterion: (score / 5) * weight. Sum to 100 only after every hard gate passes.",
+  "selection_rule": "Select only a candidate that passes every hard gate and has the strongest evidence-backed weighted score. Record rationale, evidence references, limitations and conflicts.",
+  "current_candidates": [
+    {
+      "candidate_id": "AUH-CAND-01",
+      "hard_gate_status": "not_assessed",
+      "weighted_score": null,
+      "selection_status": "not_selected"
+    },
+    {
+      "candidate_id": "AUH-CAND-02",
+      "hard_gate_status": "not_assessed",
+      "weighted_score": null,
+      "selection_status": "not_selected"
+    }
+  ],
+  "prohibited_interpretations": [
+    "A high weighted score cannot override a failed hard gate.",
+    "Unknown is not a pass.",
+    "A directory listing is not proof of licence or active Malaffi data exchange.",
+    "No provider endorsement or compliance conclusion is implied."
+  ]
+}
