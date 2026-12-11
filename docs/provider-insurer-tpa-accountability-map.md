@@ -21,7 +21,7 @@ The map separates four concepts:
 | Patient / member | Supply accurate membership information where required; request written decisions; retain evidence and use complaint rights. | Policy/card, estimate, itemised bill, claim/pre-authorisation reference, written decision, complaint reference. | Do not shift payer-provider back-office reconciliation entirely onto the patient. |
 | Employer / sponsor | Arrange and fund cover where required; provide accurate enrolment/member data. | Enrolment proof, policy dates, member data submitted, premium confirmation. | Not automatically the clinical or claim adjudicator. Obligations vary by scheme. |
 | Healthcare provider | Deliver and document care; submit accurate claims; communicate known network/approval requirements; support correction and appeal evidence. | Clinical record, referral/order, authorisation request and timestamp, claim submission, bill and coding. | Network presence alone does not prove every service is covered. |
-| Insurer | Issue/underwrite policy, carry insured risk, process claims under policy and law, provide written reasons for whole/partial rejection under federal Article 101. | Policy wording, benefit clause, written decision, denial rationale, internal complaint outcome. | Operational tasks may be delegated; do not assume statutory duties disappear. |
+| Insurer | Issue/underwrite policy, carry insured risk, process claims under policy and law, provide written reasons for whole/partial rejection under federal Article 148 of Federal Decree-Law No. 6 of 2025. | Policy wording, benefit clause, written decision, denial rationale, internal complaint outcome. | Operational tasks may be delegated; do not assume statutory duties disappear. |
 | TPA | Perform functions within licence, regulatory scope and agreement; potentially claims administration/settlement, network functions and payment on insurer's behalf. | Licence/permit, delegation scope, workflow, decision authority, audit trail, payment evidence. | Not automatically the risk carrier or policy issuer; final authority depends on delegation. |
 | Network administrator | Maintain provider directory, network tier, branch and effective-date data where separately assigned. | Dated roster, contracting entity, branch identifier, tier, service restrictions. | May be the TPA, insurer or another entity; do not invent a separate actor without evidence. |
 | Regulator | License/supervise entities and enforce rules within its jurisdiction. | Entity licence, applicable rule/version, scope and official process. | Federal and emirate-specific roles coexist. |
@@ -45,7 +45,7 @@ This is an analytical responsibility map, not a universal RACI assignment. A rea
 
 ### Federal insurance claims rule
 
-Federal Decree-Law No. 48 of 2023, Article 101 says the **Company** processes insurance claims and must state in writing the reasons for whole or partial rejection. It also identifies the Banking and Insurance Dispute Settlement Unit route under its approved procedures.
+Federal Decree-Law No. 6 of 2025, Article 148 of Federal Decree-Law No. 6 of 2025 says the **Company** processes insurance claims and must state in writing the reasons for whole or partial rejection. It also identifies the Banking and Insurance Dispute Settlement Unit route under its approved procedures.
 
 Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
 
