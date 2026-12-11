@@ -155,3 +155,13 @@ The first end-to-end cross-industry test uses a **synthetic** Ajman patient scen
 - [Structured Ajman case data](data/patient_journey_case_ajman_basic_scheme.json)
 
 **Status:** Journey walkthrough created. Current named CARE provider roster, exact Ajman branch acceptance and service-level eligibility remain unverified. This case is a method test, not a real patient outcome or coverage determination.
+
+
+## Ajman Provider-Level Validation — first candidate
+
+The first candidate is **Access Clinic Ajman**. MOHAP's facility directory search result lists it as a General Medicine Clinic in Ajman. eSanad separately identifies an Industrial Area branch and displays six NAS network labels across four insurers. Those labels are not the DubaiCare CARE Northern Emirates network, so Basic-plan acceptance remains **not checked**.
+
+- [Ajman provider-level validation report](docs/ajman-provider-validation-access-clinic.md)
+- [Structured provider evidence record](data/ajman_provider_validation_access_clinic.json)
+
+**Status:** Official directory listing and secondary branch/network discovery captured. Current licence details, Basic CARE participation, service eligibility and patient cost remain unverified. This is a validation candidate, not a coverage recommendation.
