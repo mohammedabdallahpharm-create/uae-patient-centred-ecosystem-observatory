@@ -1,0 +1,317 @@
+{
+  "title": "Insurance Network & Patient Financial Access — Foundation and Pilot",
+  "last_reviewed": "2026-12-11",
+  "scope": "Evidence model linking member policy and exact network tier to named facility branch, covered service, referral/pre-approval rules and out-of-pocket cost. Facility acceptance is unconfirmed until exact plan/network/branch evidence is obtained.",
+  "concepts": {
+    "insurer": "Entity underwriting or issuing the policy.",
+    "tpa_or_network_administrator": "Entity administering claims and/or maintaining provider networks; verify role for the specific product.",
+    "network_tier": "Named provider list or category attached to the member plan.",
+    "plan_and_benefits": "Contractual product and benefit schedule defining covered services, limits, co-payments, exclusions and authorization conditions.",
+    "facility_branch": "Exact licensed provider location; brand-level matches are insufficient."
+  },
+  "federal_basic_scheme": {
+    "source_id": "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+    "start_date": "2025-01-01",
+    "target_groups": "Private-sector employees and domestic workers in Sharjah, Ajman, Fujairah, Ras Al Khaimah and Umm Al Quwain, subject to eligibility and residency-permit conditions.",
+    "stated_annual_premium_aed": 320,
+    "benefits": {
+      "inpatient": "20% co-payment capped at AED 500 per visit and AED 1,000 per year.",
+      "outpatient": "25% co-payment capped at AED 100 per visit; no co-payment for follow-up scheduled within seven days of initial visit.",
+      "medicines": "30% annual co-payment capped at AED 1,500.",
+      "chronic_and_preexisting": "Covered without waiting period, as described by MOHRE."
+    },
+    "stated_network_capacity": {
+      "hospitals": 15,
+      "clinics_and_medical_centres": 100,
+      "pharmacies": 250
+    },
+    "published_exclusions": [
+      "Pregnancy",
+      "Childbirth",
+      "Dental care"
+    ],
+    "approved_supplier_route": "DubaiCare Network or other approved suppliers; confirm current supplier and product terms.",
+    "evidence_status": "official_policy_summary_captured",
+    "limitations": [
+      "Summary is not a policy contract or individual eligibility decision.",
+      "Network counts do not identify participating facilities or prove any pilot facility participates.",
+      "Issued policy, member category, approved provider list and Table of Benefits govern individual coverage."
+    ]
+  },
+  "authority_and_market_sources": [
+    {
+      "source_id": "DHA-PARTICIPATING-INSURERS",
+      "name": "DHA Participating Insurers Results",
+      "type": "official_regulatory_listing",
+      "role": "Dubai insurer discovery",
+      "url": "https://www.isahd.ae/Home/DHAPIResults",
+      "limitations": [
+        "Not a provider network directory; no plan-tier or branch acceptance proof."
+      ]
+    },
+    {
+      "source_id": "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+      "name": "The Basic Health Insurance Scheme",
+      "type": "official_scheme_summary",
+      "role": "Northern Emirates federal basic scheme",
+      "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+      "limitations": [
+        "Summary only; does not name the six pilot facilities as participating providers."
+      ]
+    },
+    {
+      "source_id": "ISAHAD-INSURANCE-COMPLAINTS-2025",
+      "name": "Dubai Health Insurance Complaints Management Guidelines PD-04-2025",
+      "type": "official_regulatory_guideline",
+      "role": "Dubai beneficiary complaint routes",
+      "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+      "limitations": [
+        "Dubai-specific; do not generalize to other emirates."
+      ]
+    },
+    {
+      "source_id": "ESANAD-NETWORK-DIRECTORY",
+      "name": "eSanad Health Insurance Network Directory",
+      "type": "secondary_network_discovery_index",
+      "role": "Cross-check and discovery",
+      "url": "https://www.esanad.com/health-insurance/network-directory",
+      "limitations": [
+        "Broker directory, not regulator or policy contract; verify with insurer/TPA/provider."
+      ]
+    },
+    {
+      "source_id": "MEDIFINDER-NETWORK-FINDER",
+      "name": "Medifinder Network Finder",
+      "type": "secondary_network_discovery_index",
+      "role": "TPA and network name discovery",
+      "url": "https://www.medifinder.ae/medical/network-finder/start",
+      "limitations": [
+        "Secondary discovery only; not proof of contractual coverage or live acceptance."
+      ]
+    },
+    {
+      "source_id": "UNION-INSURANCE-MEDICAL-NETWORK",
+      "name": "Union Insurance Medical Network",
+      "type": "insurer_published_network_portal",
+      "role": "Example insurer-hosted provider lookup",
+      "url": "https://www.unioninsurance.ae/en-us/medical-network/",
+      "limitations": [
+        "Applies only to selected product/network; list needs dated capture."
+      ]
+    },
+    {
+      "source_id": "NMC-INSURANCE-PARTNERS",
+      "name": "NMC Healthcare Insurance Partners",
+      "type": "provider_published_partner_list",
+      "role": "Provider-side insurer/TPA discovery",
+      "url": "https://nmc.ae/en/insurance-partners",
+      "limitations": [
+        "Partner logos do not prove branch-level or plan-level participation."
+      ]
+    }
+  ],
+  "facility_pilot": [
+    {
+      "facility_id": "EHS-PHC-071",
+      "facility": "Al Bidya / Al bidya health center",
+      "emirate": "Fujairah",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    },
+    {
+      "facility_id": "EHS-PHC-074",
+      "facility": "Al Faseel / Al faseel family health",
+      "emirate": "Fujairah",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    },
+    {
+      "facility_id": "EHS-PHC-062",
+      "facility": "Al Halah / Al halah health center",
+      "emirate": "Fujairah",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    },
+    {
+      "facility_id": null,
+      "facility": "Care for you medical centre",
+      "emirate": "Umm Al Quwain",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    },
+    {
+      "facility_id": null,
+      "facility": "Crystal family dental care llc",
+      "emirate": "Umm Al Quwain",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    },
+    {
+      "facility_id": null,
+      "facility": "Aster al suwaihat medical center",
+      "emirate": "Sharjah",
+      "riayati_status": "confirmed_connected_in_previous_pilot",
+      "basic_scheme_network_status": "not_checked",
+      "commercial_network_status": "not_checked",
+      "insurer": "unknown",
+      "network_administrator": "unknown",
+      "plan_name": "unknown",
+      "network_tier": "unknown",
+      "branch_level_acceptance": "unknown",
+      "service_category": "unknown",
+      "referral_requirement": "unknown",
+      "preapproval_requirement": "unknown",
+      "patient_copayment": "unknown",
+      "deductible_and_limits": "unknown",
+      "exclusions": "unknown",
+      "out_of_network_terms": "unknown",
+      "effective_date": "unknown",
+      "evidence_required": [
+        "Exact facility branch in current approved provider list",
+        "Exact insurer/TPA network tier and effective date",
+        "Provider confirmation for exact member product",
+        "Table of Benefits and policy wording"
+      ]
+    }
+  ],
+  "evidence_status_definitions": {
+    "verified_primary": "Exact facility branch and exact plan/network matched to current insurer, TPA, regulator or provider source.",
+    "corroborated": "Secondary and provider/insurer sources agree, but contractual confirmation remains outstanding.",
+    "discovery_only": "Brand-level or secondary listing; cannot support a coverage claim.",
+    "not_checked": "No facility-specific network check performed.",
+    "not_found_in_source": "No exact match in named source after documented search; does not prove out-of-network status.",
+    "unknown": "Evidence unavailable or ambiguous."
+  },
+  "required_patient_access_fields": [
+    "member_eligibility",
+    "insurer",
+    "network_administrator",
+    "plan_name",
+    "network_tier",
+    "facility_legal_name",
+    "facility_branch",
+    "service_category",
+    "in_network_status",
+    "referral_required",
+    "preapproval_required",
+    "co_payment",
+    "deductible",
+    "annual_limit",
+    "sub_limits",
+    "exclusions",
+    "out_of_network_reimbursement",
+    "effective_date",
+    "source_url",
+    "last_checked",
+    "patient_confirmation_route"
+  ],
+  "methodology": [
+    "Never infer coverage from insurer brand alone.",
+    "Never infer coverage from TPA brand alone.",
+    "Exact network tier, branch and effective date must match.",
+    "Capture service category: outpatient, inpatient, dental, pharmacy, diagnostics, etc.",
+    "Network list is not the full benefit contract; capture Table of Benefits and policy wording.",
+    "Confirm provider acceptance before planned care because networks change.",
+    "A directory match is not an eligibility decision for an individual member."
+  ]
+}
