@@ -36,7 +36,40 @@
       "Summary is not a policy contract or individual eligibility decision.",
       "Network counts do not identify participating facilities or prove any pilot facility participates.",
       "Issued policy, member category, approved provider list and Table of Benefits govern individual coverage."
-    ]
+    ],
+    "product_detail": {
+      "official_portal": "https://whi.ae/",
+      "plan_name": "Basic Plan",
+      "network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "stated_provider_count": 100,
+      "outpatient_scope": "Restricted to clinics",
+      "geographic_scope": [
+        "Sharjah",
+        "Ajman",
+        "Fujairah",
+        "Ras Al Khaimah",
+        "Umm Al Quwain"
+      ],
+      "annual_limits_aed": {
+        "inpatient": 50000,
+        "outpatient": 10000
+      },
+      "telehealth_provider": "Novitas Healthcare",
+      "evidence_source_id": "WHI-USER-MANUAL-EN",
+      "evidence_status": "official_portal_manual_describes_plan_and_network",
+      "caution": "The manual identifies the network and headline limits but does not provide a named, branch-level provider list in the captured pages. Do not infer any pilot facility is included."
+    },
+    "enhanced_plan_reference": {
+      "plan_name": "Enhanced Plan",
+      "network_name": "DubaiCare N5 NE Restricted",
+      "stated_provider_count": 384,
+      "outpatient_scope": "Restricted to clinics",
+      "annual_aggregate_limit_aed": 100000,
+      "telehealth_provider": "ISON Healthcare",
+      "evidence_source_id": "WHI-USER-MANUAL-EN",
+      "caution": "Captured as a comparison product in the WHI manual; do not conflate with the AED 320 Basic Plan."
+    },
+    "reconciliation_note": "MOHRE's scheme page reports category-level network capacity (15 hospitals, 100 clinics/medical centres, 250 pharmacies). The WHI portal manual separately labels the Basic Plan network as DubaiCare CARE Network - Northern Emirates, 100 Medical Service Providers, outpatient restricted to clinics, and the Enhanced Plan as DubaiCare N5 NE Restricted, 384 Medical Service Providers. These are different descriptions/scopes and must not be combined into one provider count. Use the member's issued plan and current network list for coverage decisions."
   },
   "authority_and_market_sources": [
     {
@@ -108,6 +141,28 @@
       "limitations": [
         "Partner logos do not prove branch-level or plan-level participation."
       ]
+    },
+    {
+      "source_id": "WHI-USER-MANUAL-EN",
+      "name": "Workers Health Insurance — User Manual (English)",
+      "type": "official_scheme_portal_manual",
+      "role": "Basic and Enhanced plan names, network labels, stated network size, geographic scope and benefit-limit comparison",
+      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf",
+      "limitations": [
+        "Portal user manual, not an individual policy contract or named provider list.",
+        "The manual's plan/network descriptions should be reconciled against the member's issued certificate and current downloadable provider list.",
+        "It does not confirm any of the six pilot facilities as participating providers."
+      ]
+    },
+    {
+      "source_id": "WHI-PORTAL",
+      "name": "Workers Health Insurance portal",
+      "type": "official_scheme_portal",
+      "role": "Subscription, renewal, certificates and e-card access for WHI scheme purchasers",
+      "url": "https://whi.ae/",
+      "limitations": [
+        "Employer/purchaser portal; access may require authenticated account. Public landing page is not a provider directory."
+      ]
     }
   ],
   "facility_pilot": [
@@ -136,7 +191,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     },
     {
       "facility_id": "EHS-PHC-074",
@@ -163,7 +222,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     },
     {
       "facility_id": "EHS-PHC-062",
@@ -190,7 +253,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     },
     {
       "facility_id": null,
@@ -217,7 +284,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     },
     {
       "facility_id": null,
@@ -244,7 +315,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     },
     {
       "facility_id": null,
@@ -271,7 +346,11 @@
         "Exact insurer/TPA network tier and effective date",
         "Provider confirmation for exact member product",
         "Table of Benefits and policy wording"
-      ]
+      ],
+      "basic_scheme_network_name": "DubaiCare - CARE Network - Northern Emirates",
+      "basic_scheme_network_evidence": "No public named-provider list or exact branch match captured in this research pass.",
+      "enhanced_plan_network_name": "DubaiCare N5 NE Restricted",
+      "enhanced_plan_network_status": "not_checked"
     }
   ],
   "evidence_status_definitions": {
@@ -313,5 +392,12 @@
     "Network list is not the full benefit contract; capture Table of Benefits and policy wording.",
     "Confirm provider acceptance before planned care because networks change.",
     "A directory match is not an eligibility decision for an individual member."
+  ],
+  "next_actions": [
+    "Obtain the current dated Basic Plan CARE Network Northern Emirates provider list from WHI/DubaiCare or scheme administrator.",
+    "Obtain the current dated Enhanced Plan N5 NE Restricted provider list separately.",
+    "Match each facility by legal name, branch, emirate and outpatient/inpatient service category.",
+    "Confirm referral and prior-approval rules from the current Table of Benefits and policy wording.",
+    "Only then mark a facility verified in-network; absence from an inaccessible or partial list remains unknown."
   ]
 }
