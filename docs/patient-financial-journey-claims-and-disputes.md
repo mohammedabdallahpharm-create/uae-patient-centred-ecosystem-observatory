@@ -25,9 +25,9 @@ At each point where a patient needs care, how do eligibility, benefit interpreta
 
 ### Federal insurance conduct and claims decisions
 
-The current federal reference is Article 101 of Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities. It requires an insurance company to state in writing the reasons when a claim is rejected wholly or partly, and provides for complaint escalation to the Banking and Insurance Dispute Settlement Unit under the applicable procedures. The older Article 110 page is marked repealed and must not be used as the current legal citation.
+The current federal customer complaint and written-reasons reference is Article 148(3)–(4) of Federal Decree-Law No. 6 of 2025 Regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business. It requires banks and insurance companies to decide customer complaints/claims and state reasons in writing for whole or partial rejection, with dispute escalation under the law and established procedures. Federal Decree-Law No. 48 of 2023, including its Article 101, is marked repealed in the CBUAE Rulebook.
 
-Current source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
+Current source: https://rulebook.centralbank.ae/en/rulebook/article-148-protection-customers-licensed-financial-institutions
 Historical page (repealed): https://rulebook.centralbank.ae/en/rulebook/article-110
 
 ### Sanadak — consumer complaints against licensed insurers
@@ -71,7 +71,7 @@ Source: https://mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceut
 
 ### Current federal legal citation — correction
 
-The prior reference to Article 110 is historical: the CBUAE Rulebook marks that article as repealed. Use Article 101 of Federal Decree-Law No. 48 of 2023 for the current written-reasons requirement and dispute-settlement provision.
+Historical legal-reference correction: Federal Decree-Law No. 48 of 2023 and its Article 101 are no longer current. Use Article 148 of Federal Decree-Law No. 6 of 2025 as the current federal customer complaint and written-reasons anchor; verify the current procedures and eligibility for the exact complaint route.
 
 Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
 
