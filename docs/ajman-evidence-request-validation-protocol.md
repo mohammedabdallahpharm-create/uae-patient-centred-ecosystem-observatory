@@ -178,3 +178,6 @@ Pause or stop if:
 ## 10. Deliverable boundary
 
 This protocol is a reusable review design. It has not been sent to any organisation, and no real case records have been obtained or examined. The current Ajman pilot remains synthetic. A real validation requires an authorised case, access to records controlled by the relevant parties, and jurisdiction-specific legal/contract review.
+
+
+> **Geographic scope note:** This protocol is the Ajman pilot implementation of a national Observatory method. The Observatory covers all seven UAE emirates. This case-specific protocol and any Ajman findings must not be treated as national rules or generalised to other emirates; adapt and revalidate authority, scheme, complaint route, policy, contracts and evidence sources locally.
