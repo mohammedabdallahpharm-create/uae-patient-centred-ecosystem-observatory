@@ -519,6 +519,119 @@
       "limitations": [
         "Dynamic directory; captures six displayed records only and is not a complete export. Recheck exact names, branch and emirate before operational use."
       ]
+    },
+    {
+      "source_id": "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+      "publisher": "Ministry of Human Resources and Emiratisation",
+      "title": "The Basic Health Insurance Scheme",
+      "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+      "source_type": "official_federal_scheme_summary",
+      "geography": "Sharjah, Ajman, Fujairah, Ras Al Khaimah and Umm Al Quwain",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "target_groups_and_start_date",
+        "published_premium_and_copayments",
+        "published_exclusions",
+        "stated_provider_network_capacity"
+      ],
+      "limitations": [
+        "Summary only; not a policy contract or individual eligibility decision. Does not identify pilot facilities as participating providers."
+      ]
+    },
+    {
+      "source_id": "DHA-PARTICIPATING-INSURERS",
+      "publisher": "Dubai Health Authority / ISAHD",
+      "title": "DHA Participating Insurers Results",
+      "url": "https://www.isahd.ae/Home/DHAPIResults",
+      "source_type": "official_dynamic_regulatory_listing",
+      "geography": "Dubai",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "participating_insurer_discovery"
+      ],
+      "limitations": [
+        "Not a provider directory; does not establish exact plan, tier or branch acceptance."
+      ]
+    },
+    {
+      "source_id": "ISAHAD-INSURANCE-COMPLAINTS-2025",
+      "publisher": "Dubai Health Authority / ISAHD",
+      "title": "Dubai Health Insurance Complaints Management Guidelines PD-04-2025",
+      "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+      "source_type": "official_regulatory_guideline",
+      "geography": "Dubai",
+      "publication_date": "2025-09-15",
+      "effective_date": "2025-10-06",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "beneficiary_complaint_channels",
+        "coverage_denial_and_claim_rejection_categories"
+      ],
+      "limitations": [
+        "Dubai-specific; do not generalize to other emirates."
+      ]
+    },
+    {
+      "source_id": "ESANAD-NETWORK-DIRECTORY",
+      "publisher": "eSanad Insurance Brokers",
+      "title": "UAE Health Insurance Network Directory",
+      "url": "https://www.esanad.com/health-insurance/network-directory",
+      "source_type": "secondary_network_discovery_index",
+      "geography": "UAE",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "network_and_facility_discovery",
+        "network_comparison"
+      ],
+      "limitations": [
+        "Not regulator or insurer contract; verify exact tier and branch with insurer/TPA/provider."
+      ]
+    },
+    {
+      "source_id": "MEDIFINDER-NETWORK-FINDER",
+      "publisher": "Medifinder",
+      "title": "Find Your Insurance Network",
+      "url": "https://www.medifinder.ae/medical/network-finder/start",
+      "source_type": "secondary_network_discovery_index",
+      "geography": "UAE",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "TPA_and_network_name_discovery"
+      ],
+      "limitations": [
+        "Secondary discovery only; not proof of contractual coverage or live acceptance."
+      ]
+    },
+    {
+      "source_id": "UNION-INSURANCE-MEDICAL-NETWORK",
+      "publisher": "Union Insurance",
+      "title": "Medical Network",
+      "url": "https://www.unioninsurance.ae/en-us/medical-network/",
+      "source_type": "insurer_published_network_portal",
+      "geography": "UAE; product-specific",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "provider_lookup",
+        "network_list_discovery"
+      ],
+      "limitations": [
+        "Only selected products/networks; downloadable lists need dated capture."
+      ]
+    },
+    {
+      "source_id": "NMC-INSURANCE-PARTNERS",
+      "publisher": "NMC Healthcare",
+      "title": "Insurance Partners",
+      "url": "https://nmc.ae/en/insurance-partners",
+      "source_type": "provider_published_partner_list",
+      "geography": "UAE; provider group",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "insurer_and_TPA_partner_discovery"
+      ],
+      "limitations": [
+        "Partner list does not prove every branch accepts every plan or network."
+      ]
     }
   ]
 }
