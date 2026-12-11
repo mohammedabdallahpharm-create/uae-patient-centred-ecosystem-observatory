@@ -1,0 +1,129 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "pilot_id": "AUH-MALAFFI-DIAGNOSTIC-CONTINUITY-01",
+  "review_date": "2026-12-11",
+  "status": "draft_pre_fieldwork_not_started",
+  "evidence_labels": [
+    "verified_primary",
+    "corroborated",
+    "discovery_only",
+    "not_checked",
+    "not_provided",
+    "unknown"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "AUH-CAND-01",
+      "official_list_name": "All Care Medical Center",
+      "discovery_name": "All Care Medical Center LLC",
+      "branch_lead": "726 Delma Street, Al Nahyan, Abu Dhabi",
+      "status": "not_verified"
+    },
+    {
+      "candidate_id": "AUH-CAND-02",
+      "official_list_name": "Al Kamal Medical Poly Clinics",
+      "discovery_name": "Al Kamal Medical Centre",
+      "branch_lead": "Jernain Mall, Khalidiya, Abu Dhabi",
+      "status": "not_verified"
+    }
+  ],
+  "verification_domains": [
+    {
+      "id": "identity_licence",
+      "hard_gate": true,
+      "items": [
+        "exact_legal_name",
+        "DoH_facility_licence_number",
+        "licence_active_and_expiry",
+        "facility_type_subtype_and_scope",
+        "exact_branch_address",
+        "branch_matches_official_listing"
+      ],
+      "evidence_status": "not_checked"
+    },
+    {
+      "id": "clinical_pathway",
+      "hard_gate": true,
+      "items": [
+        "primary_care_or_outpatient_scope",
+        "onsite_lab_or_radiology_scope",
+        "external_referral_partner_if_offsite",
+        "order_result_handoff_and_follow_up_owner"
+      ],
+      "evidence_status": "not_checked"
+    },
+    {
+      "id": "malaffi",
+      "hard_gate": true,
+      "items": [
+        "branch_specific_connection_status",
+        "exemption_status_and_basis",
+        "connected_source_systems",
+        "data_categories_sent_and_received",
+        "applicable_HIE_MDS_version_and_effective_date",
+        "audit_event_access_and_exception_workflow"
+      ],
+      "evidence_status": "not_checked"
+    },
+    {
+      "id": "research_governance",
+      "hard_gate": true,
+      "items": [
+        "PI_and_authorised_facility_affiliation",
+        "REC_IRB_and_DoH_review_determination",
+        "ADHRTC_determination_if_applicable",
+        "clinical_governance_approval",
+        "privacy_information_security_approval",
+        "consent_or_approved_waiver_basis",
+        "data_access_agreement",
+        "publication_and_incident_rules"
+      ],
+      "evidence_status": "not_checked"
+    },
+    {
+      "id": "site_permission",
+      "hard_gate": true,
+      "items": [
+        "written_site_participation_permission",
+        "named_site_sponsor_or_authorised_contact",
+        "approved_staff_interview_permission",
+        "approved_system_or_log_access_scope"
+      ],
+      "evidence_status": "not_checked"
+    },
+    {
+      "id": "data_feasibility",
+      "hard_gate": true,
+      "items": [
+        "minimum_data_dictionary_approved",
+        "pseudonymisation_method_provider_controlled",
+        "sample_and_observation_window_feasible",
+        "retention_deletion_and_access_controls",
+        "no_direct_identifiers_in_public_repo"
+      ],
+      "evidence_status": "not_checked"
+    }
+  ],
+  "stop_conditions": [
+    "licence_or_scope_unconfirmed",
+    "no_clinical_owner",
+    "branch_Malaffi_scope_unproven",
+    "unauthorised_system_access_required",
+    "governance_or_ethics_unclear",
+    "privacy_controls_insufficient",
+    "provider_permission_absent"
+  ],
+  "public_repo_prohibited": [
+    "patient_names",
+    "Emirates_IDs",
+    "MRNs",
+    "full_dates_of_birth",
+    "phone_numbers",
+    "raw_clinical_notes",
+    "radiology_images",
+    "credentials",
+    "access_tokens",
+    "unredacted_payloads"
+  ],
+  "note": "Current candidates remain discovery leads only. No candidate has been contacted, selected, or approved."
+}
