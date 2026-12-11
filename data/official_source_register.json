@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA. Legal citation quality-control update: replaced the prior Article 110 current-law reference with Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Also recorded an unresolved conflict between Sanadak's Complaint Eligibility page (15 calendar days) and FAQ (30 calendar days in its LFI/insurance-company section). A synthetic Ajman claim-denial-to-appeal case has been added; no real claim or coverage finding is represented.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA. Legal citation quality-control update: replaced the prior Article 110 current-law reference with Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Also recorded an unresolved conflict between Sanadak's Complaint Eligibility page (15 calendar days) and FAQ (30 calendar days in its LFI/insurance-company section). A synthetic Ajman claim-denial-to-appeal case has been added; no real claim or coverage finding is represented. Provider–Insurer–TPA accountability module added: federal Article 101 claims-processing and written-reasons rule; CBUAE-hosted TPA instructions; Abu Dhabi-specific joint liability under DoH Book 2 Articles 14–15; Dubai TPA administrative-scope definition in DHA 2025/2026 guidelines (manual effective 1 January 2027); MOHRE employer Basic scheme guidance. Jurisdiction-specific liability is not generalised across the UAE.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -970,6 +970,66 @@
       "limitations": [
         "Current FAQ states 30 days in its LFI/insurance section; published pages conflict, so obtain route-specific clarification."
       ]
+    },
+    {
+      "source_id": "CBUAE-TPA-INSTRUCTIONS-PAGE-2026",
+      "publisher": "Central Bank of the UAE",
+      "title": "Instructions for Licensing Health Insurance Third Party Administrators and Regulation and Control of their Business",
+      "url": "https://centralbank.ae/en/rulebook/insurance/licensing-health-insurance/the-instructions-for-licensing-health-insurance-third-party-administrators-and-regulation-and-control-of-their-business/",
+      "source_type": "official_regulatory_page",
+      "publication_or_update_date": "Last updated 2026-02-24",
+      "jurisdiction": "Federal / UAE; check emirate overlays",
+      "evidence_scope": "Official CBUAE page hosting the TPA instructions. The page's update date is recorded; detailed provision text is cross-referenced to the Rulebook.",
+      "limitations": "The instructions originate in the former Insurance Authority framework. Verify amendments and current applicability before legal reliance.",
+      "status": "official_primary"
+    },
+    {
+      "source_id": "CBUAE-TPA-INSTRUCTIONS-IA-BOD-RES-9-2011",
+      "publisher": "Central Bank of the UAE Rulebook",
+      "title": "IA-BOD-RES 9/2011 — Health Insurance Third Party Administrators",
+      "url": "https://rulebook.centralbank.ae/en/entiresection/1100",
+      "source_type": "official_rulebook",
+      "publication_or_update_date": "Original effective date 2011-12-04; Rulebook provisions marked in force on reviewed pages",
+      "jurisdiction": "Federal / UAE, subject to emirate rules",
+      "evidence_scope": "Defines TPA scope and requirements including claims settlement, payment on behalf of insurer, programme administration, provider agreements, network establishment, professional conduct and records.",
+      "limitations": "Legacy instrument hosted by CBUAE. Check amendments and current application for the specific case.",
+      "status": "official_primary_legacy_instrument"
+    },
+    {
+      "source_id": "DHA-2026-BROKER-GUIDELINES-TPA-DEFINITION",
+      "publisher": "Dubai Health Authority / Dubai Health Insurance Corporation",
+      "title": "GC 05-2026 — Broker Guidelines Manual (includes TPA definition)",
+      "url": "https://www.isahd.ae/content/docs/GC%2005-2026_Broker%20Guidelines%20Circular.pdf",
+      "source_type": "official_regulatory_circular_and_manual",
+      "publication_or_update_date": "Circular 2026-05-20; manual effective 2027-01-01",
+      "jurisdiction": "Dubai",
+      "evidence_scope": "Defines DHA-permitted TPA administrative services including network management, claims management, claims review/adjudication, utilisation review and claims settlement-cycle management on behalf of insurers.",
+      "limitations": "Dubai-specific. The manual's stated effective date is 1 January 2027; do not treat it as already effective on 11 December 2026.",
+      "status": "official_primary_future_effective_manual"
+    },
+    {
+      "source_id": "DOH-ABU-DHABI-HEALTH-INSURANCE-LEGISLATION-BOOK2",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Encyclopedia of Health Legislation, Book 2: Health Insurance Legislation",
+      "url": "https://www.doh.gov.ae/-/media/AFAD86A6E3FF447DA030ED194F31CFB6.ashx",
+      "source_type": "official_legislation_compilation",
+      "publication_or_update_date": "Third issue February 2023",
+      "jurisdiction": "Abu Dhabi",
+      "evidence_scope": "Article 14 states authorised insurer and TPA jointly liable for insurer obligations; Article 15(2) addresses insurer liability for agents/third-party actions; Articles 9–11 describe provider obligations and emergency treatment.",
+      "limitations": "Abu Dhabi-specific compilation. English translation says Arabic prevails in case of discrepancy. Confirm current amendments and exact scheme applicability.",
+      "status": "official_primary_emirate_compilation"
+    },
+    {
+      "source_id": "DHA-HEALTH-INSURANCE-PERMIT-SERVICES",
+      "publisher": "Dubai Health Authority",
+      "title": "Health Insurance Permit Services",
+      "url": "https://dha.gov.ae/en/healthInsurance/healthInsurancePermitServices",
+      "source_type": "official_service_page",
+      "publication_or_update_date": "Reviewed 2026-12-11",
+      "jurisdiction": "Dubai",
+      "evidence_scope": "DHA permit services cover entities including insurers, brokers, TPAs and healthcare providers.",
+      "limitations": "A permit directory/service page does not itself establish a member's policy eligibility or a TPA's delegated authority for a particular claim.",
+      "status": "official_primary"
     }
   ]
 }
