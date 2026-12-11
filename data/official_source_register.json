@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -336,6 +336,139 @@
       ],
       "limitations": [
         "Directory does not establish regulator, operator or current licence status for every facility."
+      ]
+    },
+    {
+      "source_id": "EHS-FACILITY-INVENTORY-2024",
+      "publisher": "Emirates Health Services",
+      "title": "EHS Facilities 2024 — November 2024 inventory",
+      "url": "https://www.ehs.gov.ae/assets/download/e6594478/November%202024_638732119301146692.pdf.aspx",
+      "source_type": "official_facility_inventory_pdf",
+      "publication_date": "2024-11",
+      "geography": "EHS facilities in Dubai and Northern Emirates",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "named_EHS_hospitals",
+        "named_primary_healthcare_centres",
+        "named_specialist_dental_centres"
+      ],
+      "limitations": [
+        "Historical snapshot; current operation must be confirmed. Headline totals have an apparent inconsistency; use named rows and emirate labels."
+      ]
+    },
+    {
+      "source_id": "TMO-MANAGED-FACILITIES",
+      "publisher": "The Medical Office (TMO), a PureHealth subsidiary",
+      "title": "Managed Facilities",
+      "url": "https://tmo.ae/",
+      "source_type": "official_operator_portfolio",
+      "geography": "Northern Emirates and Abu Dhabi",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "named_Sheikh_Khalifa_network_facilities",
+        "TMO_governance_relationship"
+      ],
+      "limitations": [
+        "Establishes managed network relationship, not licensing authority or current service availability."
+      ]
+    },
+    {
+      "source_id": "SKMCA-AJMAN-FACILITIES",
+      "publisher": "Sheikh Khalifa Medical City Ajman",
+      "title": "About SKMCA and its facilities",
+      "url": "https://www.skmca.ae/about-us/",
+      "source_type": "official_provider_information",
+      "geography": "Ajman and Masfoot",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "SKMCA_facility_names",
+        "operator_and_network_context"
+      ],
+      "limitations": [
+        "Provider description is not a regulator licence record."
+      ]
+    },
+    {
+      "source_id": "MOHAP-RIAYATI-CONNECTED-FACILITIES",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Riayati Connected Facilities",
+      "url": "https://mohap.gov.ae/en/riayati/connected-facilities",
+      "source_type": "official_dynamic_facility_directory",
+      "geography": "UAE; emirate filters include all five Northern Emirates",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "facility_level_Riayati_connection_lookup",
+        "facility_type_and_emirate_filtering"
+      ],
+      "limitations": [
+        "Dynamic directory; capture dated facility-specific matches. Displayed total is volatile."
+      ]
+    },
+    {
+      "source_id": "RAK-HEALTH-DIRECTORY",
+      "publisher": "Ras Al Khaimah Government",
+      "title": "Health Directory",
+      "url": "https://www.rak.ae/wps/portal/rak/home/residents/health/health-directory",
+      "source_type": "official_local_government_directory",
+      "geography": "Ras Al Khaimah",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "named_hospitals_and_medical_centres",
+        "named_health_centres",
+        "named_laboratories_and_clinics"
+      ],
+      "limitations": [
+        "Update date unclear; verify operation, ownership and licence status."
+      ]
+    },
+    {
+      "source_id": "AJMAN-AMENITIES-DATA",
+      "publisher": "Department of Digital Ajman",
+      "title": "Amenities dataset — Ajman",
+      "url": "https://data.ajman.ae/explore/dataset/amenities/table/",
+      "source_type": "official_open_data_discovery_dataset",
+      "geography": "Ajman",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "discovery_leads_for_hospitals_and_pharmacies"
+      ],
+      "limitations": [
+        "Page labels dataset as demo data; not a health-facility licence register."
+      ]
+    },
+    {
+      "source_id": "MOHAP-AMR-HOSPITAL-REGISTER-2024",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "National Antimicrobial Resistance Surveillance Report 2024 — participating hospital list",
+      "url": "https://mohap.gov.ae/documents/20117/2530826/National%20AMR%202024.pdf/4223a11f-372f-f2f3-8258-a8626703460f",
+      "source_type": "official_national_surveillance_report",
+      "publication_date": "2024",
+      "geography": "UAE, including Northern Emirates",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "named_hospitals_by_emirate",
+        "public_private_ownership_labels_for_reported_participants"
+      ],
+      "limitations": [
+        "Surveillance participant list, not a complete hospital directory or licensing register."
+      ]
+    },
+    {
+      "source_id": "TMO-SKMCA-AJMAN",
+      "publisher": "The Medical Office / Sheikh Khalifa Medical City Ajman",
+      "title": "SKMCA About and FAQ",
+      "url": "https://www.skmca.ae/about-us/",
+      "source_type": "official_provider_portfolio",
+      "geography": "Ajman and Masfoot",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Ajman_general_hospital",
+        "women_and_children_hospital",
+        "Masfoot_hospital",
+        "Rashid_centre"
+      ],
+      "limitations": [
+        "Provider portfolio does not replace regulator licence verification."
       ]
     }
   ]
