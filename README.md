@@ -297,3 +297,17 @@ The Abu Dhabi pilot now has a desk-screened shortlist (not selected or contacted
 - [Structured synthetic event traces](data/abu_dhabi_synthetic_transaction_walkthrough.json)
 
 The synthetic scenarios distinguish prior data visible and considered, data not visible with an exception route, and access confirmed while specific dataset availability remains unconfirmed. All patient tokens and events are fictional. No live Malaffi access, patient records, provider audit or performance finding is claimed.
+
+
+## Abu Dhabi Pilot — Provider Verification & Engagement Pack
+
+The synthetic walkthrough is now supported by a pre-fieldwork pack covering exact branch licensing, clinical scope, branch-specific Malaffi participation, research governance, minimum-necessary data, stakeholder interviews, provider engagement and a hard-gate selection scorecard.
+
+- [Provider Verification & Engagement Pack](docs/abu-dhabi-provider-verification-and-engagement-pack.md)
+- [Provider Verification Checklist](data/abu_dhabi_provider_verification_checklist.json)
+- [Draft Provider Participation Request](docs/abu-dhabi-provider-engagement-letter.md)
+- [Provider Selection Scorecard](data/abu_dhabi_provider_selection_scorecard.json)
+
+**Governance boundary:** DoH's current research portal describes an authorisation and ethics-review pathway for human-subject research, including facility affiliation and study documentation. The project will obtain a formal determination of the applicable route before any human-subject activity or patient-level data access. No candidate has been contacted, selected or approved. Both shortlist entries remain discovery-only / not verified.
+
+**Next gate:** documentary branch verification and formal research-governance route confirmation. Only candidates passing every hard gate may be scored; no weighted score can compensate for missing licence, clinical, Malaffi, privacy, ethics or written-permission evidence.
