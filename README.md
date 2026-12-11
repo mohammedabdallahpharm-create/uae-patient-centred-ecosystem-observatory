@@ -1,1 +1,63 @@
-# uae-patient-centred-ecosystem-observatory
+# UAE Patient-Centred Ecosystem Observatory
+
+An evidence-led research project mapping the patient journey across the industries, institutions, services, and infrastructure that affect access to care and health outcomes in the United Arab Emirates.
+
+## Core question
+
+How do industries, institutions, technologies, and infrastructure interact throughout the patient journey — and where do dependencies, friction, risks, and opportunities emerge?
+
+## Scope
+
+The observatory studies the wider ecosystem that serves patients, including:
+
+- Healthcare providers and care delivery
+- Health insurance and claims operations
+- Pharmaceuticals and life sciences
+- Medical devices, diagnostics, and laboratories
+- Digital health and health data infrastructure
+- Healthcare financing and payments
+- Medical tourism and cross-border care
+- Transport, travel, and accommodation
+- Logistics and healthcare supply chains
+- Home healthcare, rehabilitation, prevention, and wellbeing
+- Public-sector policy, regulation, and standards
+
+This is a research taxonomy, not a claim that every listed sector is equally connected or that specific integrations already exist.
+
+## Patient journey
+
+The initial journey framework covers prevention and wellbeing, awareness, discovery and navigation, access and coverage, assessment and diagnosis, care planning, treatment, recovery, rehabilitation, follow-up, and long-term outcomes.
+
+## Research architecture
+
+1. Patient Journey Mapping
+2. Industry and Stakeholder Mapping
+3. Cross-Industry Dependencies
+4. Signals, Sources, and Evidence
+5. Technology and AI Transformation
+6. Impact, Friction, and Opportunity Assessment
+
+## Evidence discipline
+
+Every material statement should be classified as documented, corroborated, inference, hypothesis, unknown, or disputed. Official UAE sources and primary documents take priority. A conceptual relationship must never be presented as a live operational integration without evidence.
+
+## Principles
+
+- Evidence first.
+- Patient at the centre.
+- Industries are interconnected.
+- Human accountability always.
+- Distinguish facts from interpretation and hypotheses.
+- Document signals; do not present speculation as prediction.
+
+## Initial deliverables
+
+- Patient journey framework
+- Research methodology and evidence labels
+- Industry taxonomy
+- Relationship hypothesis register
+- Signal register and source records
+
+## Status
+
+Initial research architecture. The taxonomy and relationship candidates require source-backed validation and should not be interpreted as completed findings.
