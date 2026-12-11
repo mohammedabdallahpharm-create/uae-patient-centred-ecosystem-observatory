@@ -74,3 +74,16 @@ The patient is the organising centre of the observatory. The first detailed map 
 The journey map distinguishes patient goals, ecosystem actors, handoffs, friction questions to investigate, and candidate measures. Friction items and measures are research prompts, not established UAE findings. UAE-wide descriptions are not assumed to apply identically across emirates.
 
 **Current status:** foundational map and initial official-source anchors added. Detailed emirate-specific pathway validation and source-by-source review remain in progress.
+
+
+## Emirate-specific patient journeys — first comparison
+
+The first comparison distinguishes Abu Dhabi, Dubai, and the Northern Emirates / federal service footprint. It records official patient-access, health-insurance, complaint and health-information-exchange anchors, while keeping unverified operational questions explicit.
+
+- [Emirate-specific patient journey comparison](docs/emirate-specific-patient-journeys.md)
+- [Structured emirate comparison data](data/emirate_patient_journeys.json)
+- [Expanded official source register](data/official_source_register.json)
+
+The Northern Emirates are grouped for research convenience only. Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah must be validated individually. EHS service rules apply to EHS facilities only; they are not assumed to govern every provider in those emirates.
+
+**Status:** Initial official-source comparison added. Facility-level governance, current payer rules, cross-emirate record access, and patient-specific pathways remain open validation work.
