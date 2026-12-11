@@ -49,7 +49,7 @@ Workflow states such as `not_checked` and `not_provided` should be stored separa
 
 ## Initial curated network
 
-The initial register contains 11 relationship records:
+The initial register contains 10 relationship records:
 - Abu Dhabi DoH / Malaffi: regulatory use requirements and HIE standards.
 - Malaffi / Riayati / NABIDH: cross-platform integration statements published by DoH, with explicit limits on data scope and access.
 - MoHAP / Riayati: national programme relationship.
@@ -57,7 +57,7 @@ The initial register contains 11 relationship records:
 - CBUAE / Sanadak: complaint redress framework for eligible complaints involving regulated institutions.
 - TMO / PureHealth: subsidiary relationship stated by TMO.
 - MOHRE / WHI and WHI / Dubai Insurance: carefully bounded scheme/document connections, with contractual role questions left open.
-- DoH / Sanadak: a boundary record that prevents conflating complaint routes; it is not an assertion of a direct institutional relationship.
+A separate boundary note compares DoH Abu Dhabi and Sanadak complaint-route scopes without creating a false entity-to-entity edge.
 
 ## Important exclusions
 
