@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "UAE patient-centred ecosystem industry taxonomy",
+    "status": "initial_taxonomy",
+    "purpose": "Research categories for mapping; not evidence of market size, maturity, or operational integration.",
+    "last_reviewed": "2026-12-11"
+  },
+  "industries": [
+    {"id":"healthcare_providers","name":"Healthcare providers and care delivery","group":"care_delivery","description":"Hospitals, clinics, day surgery, and other licensed care settings.","validation_status":"taxonomy_seed"},
+    {"id":"health_insurance","name":"Health insurance","group":"financing_and_coverage","description":"Insurers, health coverage products, networks, and policy administration.","validation_status":"taxonomy_seed"},
+    {"id":"third_party_administration","name":"Third-party administration","group":"financing_and_coverage","description":"Claims administration and related payer operations where applicable.","validation_status":"taxonomy_seed"},
+    {"id":"pharmaceuticals_life_sciences","name":"Pharmaceuticals and life sciences","group":"medicines_and_therapeutics","description":"Medicine manufacturers, distributors, and life-sciences organisations.","validation_status":"taxonomy_seed"},
+    {"id":"pharmacies","name":"Pharmacies and medicine dispensing","group":"medicines_and_therapeutics","description":"Community, hospital, and other pharmacy services.","validation_status":"taxonomy_seed"},
+    {"id":"diagnostics_laboratories","name":"Diagnostics and laboratories","group":"diagnostics","description":"Clinical laboratories and diagnostic testing services.","validation_status":"taxonomy_seed"},
+    {"id":"medical_imaging","name":"Medical imaging","group":"diagnostics","description":"Radiology and imaging services.","validation_status":"taxonomy_seed"},
+    {"id":"medical_devices","name":"Medical devices and equipment","group":"medtech","description":"Medical technology, equipment, and device suppliers.","validation_status":"taxonomy_seed"},
+    {"id":"digital_health_data","name":"Digital health and health data","group":"digital_infrastructure","description":"Digital health platforms, records, interoperability, and health information infrastructure.","validation_status":"taxonomy_seed"},
+    {"id":"healthcare_finance_payments","name":"Healthcare finance and payments","group":"financial_services","description":"Payment processing, patient financing, and healthcare-related financial services.","validation_status":"taxonomy_seed"},
+    {"id":"medical_tourism","name":"Medical tourism and cross-border care","group":"patient_mobility","description":"International patient services and cross-border treatment journeys.","validation_status":"taxonomy_seed"},
+    {"id":"transport_travel","name":"Transport and travel","group":"patient_mobility","description":"Transport and travel services that may support access to care.","validation_status":"taxonomy_seed"},
+    {"id":"hospitality_accommodation","name":"Hospitality and accommodation","group":"patient_mobility","description":"Accommodation and hospitality services relevant to patients and caregivers.","validation_status":"taxonomy_seed"},
+    {"id":"logistics_supply_chain","name":"Logistics and healthcare supply chains","group":"enabling_services","description":"Storage, distribution, and delivery of healthcare goods and supplies.","validation_status":"taxonomy_seed"},
+    {"id":"home_health_rehabilitation","name":"Home healthcare and rehabilitation","group":"continuity_and_recovery","description":"Home-based care, rehabilitation, and recovery support.","validation_status":"taxonomy_seed"},
+    {"id":"prevention_wellbeing","name":"Prevention and wellbeing","group":"population_health","description":"Preventive, screening, and wellbeing services.","validation_status":"taxonomy_seed"},
+    {"id":"public_sector_regulation","name":"Public sector, regulation, and standards","group":"governance","description":"Federal and emirate-level authorities, regulators, and standard-setting bodies.","validation_status":"taxonomy_seed"}
+  ]
+}
