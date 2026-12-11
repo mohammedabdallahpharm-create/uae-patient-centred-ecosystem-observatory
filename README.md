@@ -137,7 +137,7 @@ This phase separates insurer, TPA/network administrator, exact network tier, ben
 
 ### Basic Scheme network clarification
 
-The official WHI portal manual distinguishes the Basic Plan's DubaiCare CARE Network — Northern Emirates (100 medical service providers; outpatient restricted to clinics) from the Enhanced Plan's DubaiCare N5 NE Restricted network (384 medical service providers; outpatient restricted to clinics). These counts are not the same as MOHRE's separate category-level 15 hospitals / 100 clinics and medical centres / 250 pharmacies summary. The six facility matches remain not_checked pending the current named provider lists and exact branch confirmation.
+The official WHI portal manual distinguishes the Basic Plan's DubaiCare CARE Network — Northern Emirates (100 medical service providers; outpatient restricted to clinics) from the Enhanced Plan's DubaiCare N5 NE Restricted network (384 medical service providers; outpatient restricted to clinics). These counts are not the same as MOHRE's separate category-level 15 hospitals / 100 clinics and medical centres / 250 pharmacies summary. The six facility matches remain not_checked pending the current named provider lists and exact branch confirmation. DubaiCare's member FAQ documents a login-based Find a Provider workflow; no public dated CARE branch roster was retrieved. App-based results must be captured against the exact member network and confirmed for service eligibility.
 
 
 ### WHI provider-list reconciliation — first match pass
