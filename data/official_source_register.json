@@ -668,6 +668,38 @@
       "limitations": [
         "Portal access may require authentication; public landing page is not a provider directory."
       ]
+    },
+    {
+      "source_id": "WHI-PORTAL-NE-RESTRICTED-XLSX",
+      "publisher": "Workers Health Insurance / Insurance Pool",
+      "title": "NE RESTRICTED Network List (updated March) — portal-linked workbook",
+      "url": "https://whi.ae/exl/NE%20RESTRICTED%20Network%20List%20%28updated%20March%29.xlsx",
+      "source_type": "official_portal_linked_provider_workbook",
+      "geography": "Northern Emirates WHI scheme",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "official portal links to a named network provider workbook"
+      ],
+      "limitations": [
+        "Workbook link identified on WHI portal but file could not be retrieved in this research pass.",
+        "The label does not resolve whether it applies to Basic, Enhanced or both; public WHI materials conflict on Basic network identity.",
+        "'Updated March' does not state a year in the linked filename."
+      ]
+    },
+    {
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "publisher": "Scribd user-uploaded document (document itself labels DubaiCare)",
+      "title": "All Service Providers N5 NE RESTRICTED Network List For Members",
+      "url": "https://www.scribd.com/document/1016813307/All-Service-Providers-N5-NE-RESTRICTED-Network-List-for-Members",
+      "source_type": "secondary_uploaded_network_list_copy",
+      "geography": "Northern Emirates N5 NE Restricted list",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "discovery-only provider name and branch leads, including Aster Al Suwaihat provider code C6136"
+      ],
+      "limitations": [
+        "Not hosted by WHI/DubaiCare; effective date not established; document marked for internal use only; cannot confirm current coverage or exact service eligibility."
+      ]
     }
   ]
 }
