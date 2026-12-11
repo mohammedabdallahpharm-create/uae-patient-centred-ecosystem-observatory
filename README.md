@@ -184,3 +184,13 @@ This module follows the patient-facing financial pathway from policy eligibility
 - [Structured patient financial journey data](data/patient_financial_journey.json)
 
 **Evidence boundary:** regulatory complaint routes are jurisdiction-specific. A medical complaint route is not an insurance dispute route; Sanadak eligibility depends on the insurer, complaint subject and published criteria. No real claim performance, denial rates or patient outcomes have been inferred.
+
+
+## Synthetic case — Ajman claim denial to appeal
+
+A process simulation follows a fictional Basic-policy member through an outpatient claim denial based on a fictional “pre-authorisation not found” reason. It tests the evidence trail across patient, provider, insurer and delegated administrator, and keeps coverage, responsibility and patient liability unknown until supported.
+
+- [Ajman claim denial to appeal — case study](docs/synthetic-ajman-claim-denial-to-appeal.md)
+- [Structured case data](data/synthetic_ajman_claim_denial_to_appeal.json)
+
+**Legal/source quality control:** the current federal claims reference is Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Sanadak's public eligibility page and FAQ currently conflict on a 15 vs 30 calendar-day waiting period, so the case does not assume a universal deadline.
