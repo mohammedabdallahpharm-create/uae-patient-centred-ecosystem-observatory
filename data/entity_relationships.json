@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "title": "UAE Patient-Centred Ecosystem Observatory — Entity Relationship Register",
+    "schema_version": "1.0.0",
+    "last_reviewed": "2026-12-11",
+    "relationship_count": 11,
+    "purpose": "Source-linked assertions about relationships between canonical entities. Every edge has its own evidence status and limitations.",
+    "scope": "Initial curated relationship set from existing repository evidence; not an exhaustive map of UAE healthcare relationships.",
+    "warning": "An edge documents only the stated relationship and scope. Entity identity status does not transfer to an edge. No relationship implies a live technical integration, contract, patient entitlement or operational performance unless explicitly evidenced."
+  },
+  "relationship_status_vocabulary": [
+    "documented_primary",
+    "documented_regulatory_scope",
+    "corroborated",
+    "inference",
+    "hypothesis",
+    "unknown",
+    "disputed"
+  ],
+  "relationships": [
+    {
+      "relationship_id": "erl_0001",
+      "from_entity_id": "ent_doh_abu_dhabi",
+      "to_entity_id": "ent_malaffi",
+      "relationship_type": "regulatory_use_requirement",
+      "claim": "DoH Circular 2026/30 requires clinicians to use Malaffi before requesting laboratory or radiology examinations within the circular's Abu Dhabi scope.",
+      "geography": [
+        "Abu Dhabi"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "DOH-CIRC-2026-30"
+      ],
+      "valid_from": "2026-02-19",
+      "limitations": [
+        "The circular establishes a requirement, not facility-level compliance or actual use in an individual encounter."
+      ],
+      "validation_question": "For a specific facility and encounter, what evidence shows the clinician accessed and considered the relevant record?"
+    },
+    {
+      "relationship_id": "erl_0002",
+      "from_entity_id": "ent_doh_abu_dhabi",
+      "to_entity_id": "ent_malaffi",
+      "relationship_type": "health_information_exchange_standards_governance",
+      "claim": "DoH publishes Health Information Exchange standards relevant to the Abu Dhabi HIE environment.",
+      "geography": [
+        "Abu Dhabi"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "DOH-HIE-STANDARDS-2026"
+      ],
+      "limitations": [
+        "The standards page is living content; confirm the exact version and effective date for any implementation assessment."
+      ],
+      "validation_question": "Which standard version and minimum dataset apply to the specific facility, interface and date?"
+    },
+    {
+      "relationship_id": "erl_0003",
+      "from_entity_id": "ent_malaffi",
+      "to_entity_id": "ent_riayati",
+      "relationship_type": "cross_platform_integration_stated_by_doh",
+      "claim": "DoH's official Malaffi page describes integration with the national Riayati programme.",
+      "geography": [
+        "Abu Dhabi",
+        "UAE"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "DOH-MALAFFI-CURRENT"
+      ],
+      "limitations": [
+        "This documents the integration statement published by DoH; it does not establish that every data category, facility or patient record is universally available across platforms."
+      ],
+      "validation_question": "Which data domains, facilities, patient contexts and exchange directions are supported, and what evidence verifies current operation?"
+    },
+    {
+      "relationship_id": "erl_0004",
+      "from_entity_id": "ent_malaffi",
+      "to_entity_id": "ent_nabidh",
+      "relationship_type": "cross_platform_integration_stated_by_doh",
+      "claim": "DoH's official Malaffi page describes integration with Dubai's NABIDH platform.",
+      "geography": [
+        "Abu Dhabi",
+        "Dubai"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "DOH-MALAFFI-CURRENT"
+      ],
+      "limitations": [
+        "The published integration statement does not prove unrestricted cross-emirate access, complete datasets or access for every user and encounter."
+      ],
+      "validation_question": "What are the technical, legal, consent and data-scope conditions for a specific cross-emirate record exchange?"
+    },
+    {
+      "relationship_id": "erl_0005",
+      "from_entity_id": "ent_mohap",
+      "to_entity_id": "ent_riayati",
+      "relationship_type": "national_health_information_programme",
+      "claim": "MoHAP identifies Riayati as the National Unified Medical Record programme.",
+      "geography": [
+        "UAE"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "MOHAP-RIAYATI"
+      ],
+      "limitations": [
+        "Programme description does not establish universal facility connectivity, completeness, access rights or measured continuity outcomes."
+      ],
+      "validation_question": "Which facilities and data domains are currently connected, and what is the dated evidence for each?"
+    },
+    {
+      "relationship_id": "erl_0006",
+      "from_entity_id": "ent_dha",
+      "to_entity_id": "ent_nabidh",
+      "relationship_type": "emirate_health_information_exchange",
+      "claim": "DHA identifies NABIDH as Dubai's health information exchange and publishes related integration requirements.",
+      "geography": [
+        "Dubai"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "DHA-NABIDH",
+        "DHA-NABIDH-EMR-2025",
+        "DHA-HEALTH-INFO-SHARING-2024"
+      ],
+      "limitations": [
+        "Published platform and integration requirements do not prove an individual facility's live connection, data completeness or compliance."
+      ],
+      "validation_question": "For a named facility, what licence, onboarding, interface and audit evidence confirms active participation and required data flows?"
+    },
+    {
+      "relationship_id": "erl_0007",
+      "from_entity_id": "ent_cbuae",
+      "to_entity_id": "ent_sanadak",
+      "relationship_type": "financial_services_complaint_redress_framework",
+      "claim": "Sanadak's published eligibility and complaint guidance applies to complaints involving CBUAE-licensed financial institutions and insurance companies, subject to its criteria.",
+      "geography": [
+        "UAE"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "SANADAK-ELIGIBILITY",
+        "SANADAK-FAQ",
+        "SANADAK-SUBMISSION"
+      ],
+      "limitations": [
+        "Sanadak's public eligibility and FAQ pages state different waiting periods; confirm the current route-specific condition before advising on an individual complaint."
+      ],
+      "validation_question": "Does the specific insurer, complaint subject and prior internal complaint satisfy the current Sanadak eligibility criteria?"
+    },
+    {
+      "relationship_id": "erl_0008",
+      "from_entity_id": "ent_tmo",
+      "to_entity_id": "ent_purehealth",
+      "relationship_type": "subsidiary_relationship",
+      "claim": "TMO's official website describes The Medical Office as a PureHealth subsidiary.",
+      "geography": [
+        "UAE"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "TMO-MANAGED-FACILITIES"
+      ],
+      "limitations": [
+        "This supports the stated parent/subsidiary relationship; it does not establish TMO ownership or management of every named facility without facility-specific evidence."
+      ],
+      "validation_question": "For each facility, what official evidence identifies its current operator, owner and management arrangement?"
+    },
+    {
+      "relationship_id": "erl_0009",
+      "from_entity_id": "ent_mohre",
+      "to_entity_id": "ent_whi",
+      "relationship_type": "scheme_context_alignment",
+      "claim": "The MOHRE Basic Health Insurance Scheme summary and WHI scheme materials both address the Northern Emirates basic health insurance context; this registry records them as related research references, not as proof that MOHRE operates WHI or that every WHI plan is the MOHRE Basic Scheme.",
+      "geography": [
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ],
+      "evidence_status": "inference",
+      "source_ids": [
+        "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+        "WHI-PORTAL",
+        "WHI-USER-MANUAL-EN"
+      ],
+      "limitations": [
+        "The precise legal, procurement, insurer and administrator roles must be confirmed from current scheme contracts and official programme documents."
+      ],
+      "validation_question": "What current official instrument identifies the scheme purchaser, pool, insurer, administrator and their respective legal roles?"
+    },
+    {
+      "relationship_id": "erl_0010",
+      "from_entity_id": "ent_whi",
+      "to_entity_id": "ent_dubai_insurance",
+      "relationship_type": "plan_document_publisher_or_issuer_reference",
+      "claim": "The WHI Basic Plan Table of Benefits identifies Dubai Insurance Company PJSC in the plan document; the exact current contractual role should be checked against the issued policy and scheme agreements.",
+      "geography": [
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ],
+      "evidence_status": "documented_primary",
+      "source_ids": [
+        "WHI-BASIC-TOB",
+        "WHI-ENHANCED-TOB"
+      ],
+      "limitations": [
+        "A plan document reference does not alone establish all current contractual responsibilities, claims delegation or risk-bearing arrangements."
+      ],
+      "validation_question": "What current policy schedule and agreement establish the insurer, TPA, network administrator and claims decision authority?"
+    },
+    {
+      "relationship_id": "erl_0011",
+      "from_entity_id": "ent_doh_abu_dhabi",
+      "to_entity_id": "ent_sanadak",
+      "relationship_type": "no_direct_relationship_asserted",
+      "claim": "No direct relationship is asserted between DoH Abu Dhabi and Sanadak; their complaint routes concern different regulatory and subject-matter scopes.",
+      "geography": [
+        "Abu Dhabi",
+        "UAE"
+      ],
+      "evidence_status": "unknown",
+      "source_ids": [
+        "DOH-INSURANCE-COMPLAINT",
+        "SANADAK-ELIGIBILITY"
+      ],
+      "limitations": [
+        "This is a boundary note to prevent complaint-route conflation, not a claim that the bodies have no institutional interaction."
+      ],
+      "validation_question": "For a particular complaint, which authority or redress body has jurisdiction based on insurer, scheme, issue and emirate?"
+    }
+  ]
+}
