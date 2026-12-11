@@ -700,6 +700,43 @@
       "limitations": [
         "Not hosted by WHI/DubaiCare; effective date not established; document marked for internal use only; cannot confirm current coverage or exact service eligibility."
       ]
+    },
+    {
+      "source_id": "WHI-BASIC-TOB",
+      "publisher": "Workers Health Insurance / Dubai Insurance Company PJSC",
+      "title": "WHI Basic Plan — Table of Benefits and Premiums",
+      "url": "https://whi.ae/pdf/Basic-Plan-TOB.pdf",
+      "source_type": "official_plan_specific_table_of_benefits",
+      "geography": "Northern Emirates WHI Basic Plan",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Basic Plan CARE Network — Northern Emirates",
+        "outpatient restriction to clinics",
+        "Basic Plan limits and exclusions"
+      ],
+      "limitations": [
+        "Plan document is not a named provider list.",
+        "Confirm exact member certificate and current provider participation before treatment.",
+        "Public WHI landing-page network label is inconsistent with this plan-specific document."
+      ]
+    },
+    {
+      "source_id": "WHI-ENHANCED-TOB",
+      "publisher": "Workers Health Insurance / Dubai Insurance Company PJSC",
+      "title": "WHI Enhanced Plan — Table of Benefits and Premiums",
+      "url": "https://whi.ae/pdf/Enhanced-Plan-TOB.pdf",
+      "source_type": "official_plan_specific_table_of_benefits",
+      "geography": "Northern Emirates WHI Enhanced Plan",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Enhanced Plan DubaiCare N5 NE Restricted network",
+        "outpatient restriction to clinics",
+        "Enhanced Plan limits and exclusions"
+      ],
+      "limitations": [
+        "Plan document is not a named provider list.",
+        "Confirm exact member certificate and current provider participation before treatment."
+      ]
     }
   ]
 }
