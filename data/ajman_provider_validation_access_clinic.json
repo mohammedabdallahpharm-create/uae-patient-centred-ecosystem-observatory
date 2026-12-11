@@ -1,0 +1,99 @@
+{
+  "title": "Ajman Provider-Level Validation — Access Clinic Ajman",
+  "last_reviewed": "2026-12-11",
+  "case_type": "synthetic_case_provider_candidate",
+  "facility": {
+    "name": "Access Clinic Ajman",
+    "official_directory_name": "ACCESS CLINIC AJMAN",
+    "facility_type": "General Medicine Clinic",
+    "emirate": "Ajman",
+    "area": "Industrial Area",
+    "address_as_listed_by_secondary_source": "Near Emirates Gas Signal, New Sanaiya, Ajman, UAE",
+    "phone_as_listed_by_secondary_source": "06 740 4778"
+  },
+  "evidence": [
+    {
+      "question": "Official facility directory listing",
+      "source_id": "MOHAP-MEDICAL-FACILITIES-DIRECTORY",
+      "finding": "MOHAP search result lists ACCESS CLINIC AJMAN as a General Medicine Clinic in Ajman.",
+      "status": "official_directory_listing_found",
+      "limitations": [
+        "Licence number and expiry not visible in captured search result.",
+        "Does not establish real-time operational status."
+      ]
+    },
+    {
+      "question": "Exact branch discovery",
+      "source_id": "ESANAD-AJMAN-ACCESS-CLINIC",
+      "finding": "eSanad profile identifies Industrial Area, near Emirates Gas Signal / New Sanaiya, Ajman; phone 06 740 4778.",
+      "status": "secondary_branch_discovery",
+      "limitations": [
+        "Secondary directory; confirm with facility and regulator."
+      ]
+    },
+    {
+      "question": "Other insurer network discovery",
+      "source_id": "ESANAD-AJMAN-ACCESS-CLINIC",
+      "finding": "eSanad displays NAS network labels CN, GN, RN, SRN, VN, WN; four insurers and 39 plan families.",
+      "status": "secondary_network_discovery",
+      "limitations": [
+        "Does not establish Basic CARE participation or the validity of every listed plan."
+      ]
+    },
+    {
+      "question": "Basic CARE network acceptance",
+      "source_id": "WHI-BASIC-TOB",
+      "finding": "No current primary CARE list or authenticated member-specific result obtained for this facility.",
+      "status": "not_checked",
+      "limitations": [
+        "Cannot conclude in-network or out-of-network."
+      ]
+    },
+    {
+      "question": "Service-level outpatient coverage",
+      "source_id": "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+      "finding": "No member certificate, service code, authorization response or provider confirmation available.",
+      "status": "unknown",
+      "limitations": [
+        "No service coverage or patient price can be stated."
+      ]
+    }
+  ],
+  "network_labels_secondary": [
+    "NAS-CN",
+    "NAS-GN",
+    "NAS-RN",
+    "NAS-SRN",
+    "NAS-VN",
+    "NAS-WN"
+  ],
+  "secondary_insurers": [
+    "Insurance House",
+    "Orient Insurance",
+    "QIC",
+    "Takaful Emarat"
+  ],
+  "secondary_plan_families_count": 39,
+  "basic_care_status": "not_checked",
+  "service_eligibility_status": "unknown",
+  "patient_cost_status": "unknown",
+  "key_interpretation": "NAS network labels shown by eSanad are not interchangeable with DubaiCare CARE Network Northern Emirates. Secondary network presence must not be converted into Basic scheme acceptance.",
+  "next_actions": [
+    "Obtain current dated CARE Northern Emirates provider list or authenticated member-app result.",
+    "Confirm exact branch and legal identity with clinic and regulator.",
+    "Confirm exact member Basic policy and outpatient consultation eligibility with DubaiCare and clinic.",
+    "Capture referral/pre-approval rules and written estimate.",
+    "Record dated confirmation and reference number."
+  ],
+  "sources": [
+    "MOHAP-MEDICAL-FACILITIES-DIRECTORY",
+    "ESANAD-AJMAN-ACCESS-CLINIC",
+    "DUBAICARE-MEMBER-PROVIDER-FAQ",
+    "WHI-BASIC-TOB"
+  ],
+  "limitations": [
+    "No real patient data used.",
+    "No Basic CARE acceptance confirmed.",
+    "eSanad is secondary discovery evidence, not contractual coverage evidence."
+  ]
+}
