@@ -218,3 +218,13 @@ The synthetic denial case is now decomposed into ten testable failure hypotheses
 **Current legal reference correction:** Federal Decree-Law No. 48 of 2023 is repealed. The current federal customer complaint and written-reasons anchor is Article 148 of Federal Decree-Law No. 6 of 2025. Dubai complaint timelines remain Dubai-specific and are not applied to Ajman.
 
 **Status:** Failure tree and evidence matrix added. No real patient or claim data has been used; no failure cause, coverage, liability or operational performance is confirmed.
+
+
+## Ajman Pilot — Mock Pre-authorisation Transaction Trace
+
+The failure tree is now tested against two deliberately synthetic transaction traces: (A) provider transmission attempted but payer/TPA receipt unconfirmed, and (B) payer/TPA receipt confirmed but member/policy matching fails and the request enters an exception queue. The same “not found” status can therefore represent different workflow states. The traces specify event timestamps, evidence references, diagnostic questions, privacy controls and candidate metrics. No real transaction, patient, provider or payer data is used, and no performance rate or fault is inferred.
+
+- [Mock pre-authorisation transaction trace](docs/ajman-mock-preauthorisation-transaction-trace.md)
+- [Structured transaction trace data](data/ajman_mock_pre_authorisation_transaction_trace.json)
+
+**Status:** Synthetic diagnostic exercise only. The next step is an actor-control matrix for submission, receipt, matching, exception handling, patient communication and continuity. Real-world validation requires lawful access to redacted, timestamped records from both sides of the handoff.
