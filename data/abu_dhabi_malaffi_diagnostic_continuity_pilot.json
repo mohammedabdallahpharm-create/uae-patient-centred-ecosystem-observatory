@@ -4,8 +4,8 @@
   "title": "Abu Dhabi Deep-dive Pilot 01 — Malaffi-Informed Diagnostic Continuity",
   "emirate": "Abu Dhabi",
   "last_reviewed": "2026-12-11",
-  "status": "design_ready_fieldwork_not_started",
-  "evidence_status": "official_policy_and_platform_sources_reviewed_no_operational_case_data",
+  "status": "synthetic_walkthrough_completed_provider_screen_pending",
+  "evidence_status": "official_policy_and_discovery_sources_reviewed_synthetic_walkthrough_only_no_operational_case_data",
   "research_question": "How reliably is relevant prior clinical information found and considered through Malaffi before a clinician requests a laboratory or radiology examination, and what happens when relevant information is unavailable, incomplete or unsuitable?",
   "scope": {
     "included": [
@@ -24,7 +24,12 @@
     ],
     "provider_selection": "Not selected. Confirm current licence, branch, service, Malaffi participation, provider permission and governance approval before selection.",
     "sample_size": "Not set; agree after provider volume, approvals, data access and operational burden are assessed.",
-    "observation_window": "Prospective and explicitly dated after approvals; not yet scheduled."
+    "observation_window": "Prospective and explicitly dated after approvals; not yet scheduled.",
+    "provider_selection_status": "desk_screen_only_no_provider_selected",
+    "provider_screening_file": "docs/abu-dhabi-provider-screening-register.md",
+    "provider_screening_data": "data/abu_dhabi_provider_screening_register.json",
+    "synthetic_walkthrough_file": "docs/abu-dhabi-synthetic-transaction-walkthrough.md",
+    "synthetic_walkthrough_data": "data/abu_dhabi_synthetic_transaction_walkthrough.json"
   },
   "policy_triggers": [
     {
@@ -322,11 +327,13 @@
     "fieldwork_ready": false,
     "operationally_validated": false,
     "reasons_not_fieldwork_ready": [
-      "provider not selected or contracted",
+      "provider not selected or contacted",
+      "branch licence and service scope not verified",
+      "branch-specific Malaffi participation and data transmission not confirmed",
       "no written approvals",
-      "no sample/data dictionary agreement",
       "no operational data obtained"
-    ]
+    ],
+    "synthetic_walkthrough_completed": true
   },
   "privacy": {
     "public_repository_must_not_contain": [
@@ -349,6 +356,7 @@
     "Connectivity does not prove each dataset is available",
     "Prior result does not make repeat testing inappropriate",
     "Cross-emirate access must be tested for actual encounter and user context",
-    "No insurance coverage, claims payment or savings conclusions"
+    "No insurance coverage, claims payment or savings conclusions",
+    "Provider shortlist is desk-screen only; no named facility has been contacted or selected."
   ]
 }
