@@ -252,3 +252,13 @@ The protocol distinguishes “not provided” from “did not happen”, transpo
 - [Structured Evidence Request Register](data/ajman_evidence_request_validation_protocol.json)
 
 **Status:** Design only. No request has been issued, no real case records have been obtained or reviewed, and no organisation has been audited.
+
+
+## National Coverage — All Seven Emirates
+
+The Observatory's geographic scope is the entire United Arab Emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. Ajman is a bounded pilot used to develop the operational investigation method; it is not the programme's national scope and its findings must not be generalised to other emirates.
+
+- [National coverage and emirate modules](docs/national-coverage-and-emirate-modules.md)
+- [Seven-emirate research coverage matrix](data/seven_emirate_coverage_matrix.json)
+
+The national layer maps federal structures and cross-emirate dependencies. Seven emirate modules document local authorities, schemes, provider access, digital infrastructure, patient journeys and redress. Case studies sit beneath these layers. Research maturity differs by emirate and is explicitly disclosed; no emirate is presented as fully researched.
