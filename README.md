@@ -193,7 +193,7 @@ A process simulation follows a fictional Basic-policy member through an outpatie
 - [Ajman claim denial to appeal — case study](docs/synthetic-ajman-claim-denial-to-appeal.md)
 - [Structured case data](data/synthetic_ajman_claim_denial_to_appeal.json)
 
-**Legal/source quality control:** the current federal claims reference is Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Sanadak's public eligibility page and FAQ currently conflict on a 15 vs 30 calendar-day waiting period, so the case does not assume a universal deadline.
+**Legal/source quality control:** the current federal customer complaint / written-reasons reference is Article 148 of Federal Decree-Law No. 6 of 2025; Federal Decree-Law No. 48 of 2023 is marked repealed. Sanadak's public eligibility page and FAQ currently conflict on a 15 vs 30 calendar-day waiting period, so the case does not assume a universal deadline.
 
 
 ## Provider–Insurer–TPA Accountability Map
@@ -203,6 +203,18 @@ This phase separates legal decision ownership, operational execution, accountabi
 - [Provider–Insurer–TPA Accountability Map](docs/provider-insurer-tpa-accountability-map.md)
 - [Structured accountability data](data/provider_insurer_tpa_accountability.json)
 
-**Important jurisdiction boundary:** Federal Article 101 anchors the insurer's claims-processing and written-reasons duties. CBUAE-hosted TPA instructions describe delegated TPA functions. Abu Dhabi legislation expressly provides joint liability for authorised insurers and TPAs; this wording is not generalised to every emirate. Dubai's 2025/2026 TPA guideline defines administrative scope and states an effective date of 1 January 2027. Exact delegation, provider contracts and complaint routes remain case-specific.
+**Important jurisdiction boundary:** Federal Decree-Law No. 6 of 2025, Article 148(3)–(4), anchors customer complaint decisions, written reasons for rejection and dispute escalation. CBUAE-hosted TPA instructions describe delegated TPA functions. Abu Dhabi legislation expressly provides joint liability for authorised insurers and TPAs; this wording is not generalised to every emirate. Dubai's 2025/2026 TPA guideline defines administrative scope and states an effective date of 1 January 2027. Exact delegation, provider contracts and complaint routes remain case-specific.
 
 **Status:** Accountability framework and source register added. No insurer–TPA agreement, exact Ajman plan pairing, real denial letter or member-level claim record has been reviewed. The Ajman denial remains synthetic.
+
+
+## Ajman Pilot — Pre-authorisation Failure Analysis
+
+The synthetic denial case is now decomposed into ten testable failure hypotheses spanning rule interpretation, provider submission, payer/TPA intake, data matching, decision latency, claim linkage, communication and patient redress. Every branch remains a hypothesis until corroborated by timestamped evidence from the relevant actors.
+
+- [Ajman pre-authorisation failure analysis](docs/ajman-preauthorisation-failure-analysis.md)
+- [Structured failure tree and evidence matrix](data/ajman_pre_authorisation_failure_tree.json)
+
+**Current legal reference correction:** Federal Decree-Law No. 48 of 2023 is repealed. The current federal customer complaint and written-reasons anchor is Article 148 of Federal Decree-Law No. 6 of 2025. Dubai complaint timelines remain Dubai-specific and are not applied to Ajman.
+
+**Status:** Failure tree and evidence matrix added. No real patient or claim data has been used; no failure cause, coverage, liability or operational performance is confirmed.
