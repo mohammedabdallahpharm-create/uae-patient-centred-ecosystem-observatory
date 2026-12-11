@@ -918,9 +918,8 @@
         "written_reasons_for_whole_or_partial_claim_rejection",
         "insurance_dispute_settlement_unit_route"
       ],
-      "limitations": [
-        "Confirm current applicability, insurer identity and procedures of the Banking and Insurance Dispute Settlement Unit for an individual case."
-      ]
+      "limitations": "Confirm current applicability, insurer identity and procedures of the Banking and Insurance Dispute Settlement Unit for an individual case. Federal Decree-Law No. 48 of 2023 is marked repealed in the CBUAE Rulebook; do not cite Article 101 as current law. Superseded for current customer complaint/rejection-reason anchor by Federal Decree-Law No. 6 of 2025, Article 148.",
+      "status": "repealed_historical_reference"
     },
     {
       "source_id": "CBUAE-ARTICLE-110-HISTORICAL-REPEALED",
@@ -1030,6 +1029,42 @@
       "evidence_scope": "DHA permit services cover entities including insurers, brokers, TPAs and healthcare providers.",
       "limitations": "A permit directory/service page does not itself establish a member's policy eligibility or a TPA's delegated authority for a particular claim.",
       "status": "official_primary"
+    },
+    {
+      "source_id": "CBUAE-FDL-6-2025-ARTICLE-148",
+      "publisher": "Central Bank of the UAE Rulebook",
+      "title": "Federal Decree-Law No. 6 of 2025 — Article 148: Protection of Customers of Licensed Financial Institutions",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/article-148-protection-customers-licensed-financial-institutions",
+      "source_type": "official_primary_legislation",
+      "publication_or_update_date": "Effective 2025-09-16; reviewed 2026-12-11",
+      "jurisdiction": "Federal / UAE",
+      "evidence_scope": "Article 148(3)-(4) requires banks and insurance companies to decide customer complaints/claims, state reasons in writing for whole or partial rejection, and provides for complaint escalation to the independent unit under established procedures.",
+      "limitations": "Does not by itself establish the exact operational eligibility or waiting period for a particular complaint; read with current CBUAE rules and Sanadak procedures.",
+      "status": "official_primary_current"
+    },
+    {
+      "source_id": "CBUAE-FDL-6-2025",
+      "publisher": "Central Bank of the UAE Rulebook",
+      "title": "Federal Decree-Law No. 6 of 2025 Regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-6-2025-regarding-central-bank-regulation-of-financial-institutions-and",
+      "source_type": "official_primary_legislation",
+      "publication_or_update_date": "Effective 2025-09-16; reviewed 2026-12-11",
+      "jurisdiction": "Federal / UAE",
+      "evidence_scope": "Current federal framework governing the Central Bank, licensed financial institutions, insurance business and customer protection, including Article 148.",
+      "limitations": "Use the relevant operative article and current implementing rules; do not rely on repealed Federal Decree-Law No. 48 of 2023 as current law.",
+      "status": "official_primary_current"
+    },
+    {
+      "source_id": "DHA-DHIC-COMPLAINTS-GUIDELINES-PD-04-2025",
+      "publisher": "Dubai Health Authority / Dubai Health Insurance Corporation",
+      "title": "PD-04-2025 Dubai Health Insurance Complaints Management Guidelines",
+      "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+      "source_type": "official_regulatory_guideline",
+      "publication_or_update_date": "Issued 2025-09-15; effective 2025-10-06; reviewed 2026-12-11",
+      "jurisdiction": "Dubai",
+      "evidence_scope": "Sets Dubai-specific complaint channels, logging, assignment, complaint categories, internal resolution timelines and DHIC escalation responsibilities for permitted entities.",
+      "limitations": "Dubai-specific; do not apply its timelines or procedures automatically to Ajman or other emirates.",
+      "status": "official_primary_emirate_guideline"
     }
   ]
 }
