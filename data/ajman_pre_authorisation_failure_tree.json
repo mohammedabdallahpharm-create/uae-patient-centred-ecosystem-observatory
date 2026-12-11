@@ -1,0 +1,270 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Ajman Pilot — Pre-authorisation Failure Tree",
+  "last_reviewed": "2026-12-11",
+  "case_type": "fully_synthetic_process_analysis",
+  "geography": "Ajman, Northern Emirates, United Arab Emirates",
+  "trigger": "pre-authorisation not found in payer record",
+  "evidence_status": "all_failure_branches_are_hypotheses_not_confirmed_findings",
+  "scope": {
+    "scenario_reference": "data/synthetic_ajman_claim_denial_to_appeal.json",
+    "real_patient_data": false,
+    "real_claim_data": false,
+    "coverage_determination": false,
+    "blame_assignment": false,
+    "privacy_rule": "Never place member names, Emirates IDs, policy numbers, medical records, or other identifiable patient data in this public repository."
+  },
+  "decision_gate": {
+    "question": "Was pre-authorisation required for this exact service, member, plan, branch and date?",
+    "if_no": "Investigate whether the denial reason is misapplied or the claim was incorrectly routed; request written policy basis.",
+    "if_yes": "Reconstruct submission, receipt, completeness, decision, and linkage to the claim.",
+    "if_unknown": "Do not classify the denial as provider, TPA or insurer fault. Obtain the applicable policy/TOB or written confirmation."
+  },
+  "failure_branches": [
+    {
+      "id": "authorisation_not_required",
+      "stage": "rule_interpretation",
+      "hypothesis": "The service did not require pre-authorisation under the applicable policy and benefit rules.",
+      "possible_owner": "insurer_for_policy_interpretation; provider_for_initial_verification",
+      "evidence": [
+        "dated policy wording and table of benefits",
+        "service code and clinical order",
+        "written insurer confirmation for exact plan and service"
+      ],
+      "patient_effects_if_confirmed": [
+        "avoidable delay or dispute",
+        "potential incorrect patient charge"
+      ],
+      "test": "Compare the exact service, date, plan and policy clause; do not rely on generic rules."
+    },
+    {
+      "id": "not_submitted",
+      "stage": "provider_submission",
+      "hypothesis": "The provider did not submit a required request.",
+      "possible_owner": "provider",
+      "evidence": [
+        "provider workflow audit trail",
+        "outbound transaction log",
+        "staff action timestamp",
+        "applicable pre-authorisation rule"
+      ],
+      "patient_effects_if_confirmed": [
+        "repeat visit or rescheduling",
+        "delay in diagnostics or treatment",
+        "possible out-of-pocket exposure"
+      ],
+      "test": "Check whether a request was created and transmitted; absence of payer record alone is insufficient."
+    },
+    {
+      "id": "wrong_route_or_recipient",
+      "stage": "provider_submission",
+      "hypothesis": "The request was sent through an incorrect channel or to the wrong payer/administrator, plan or member record.",
+      "possible_owner": "provider_and_or_payer_directory_process",
+      "evidence": [
+        "destination endpoint/channel",
+        "payer and TPA routing configuration effective on date",
+        "plan/member identifiers used (redacted in shared artefacts)",
+        "transmission acknowledgement"
+      ],
+      "patient_effects_if_confirmed": [
+        "avoidable delay",
+        "repeated data collection",
+        "confusion over responsibility"
+      ],
+      "test": "Match routing configuration and identifiers to the exact policy and service date."
+    },
+    {
+      "id": "submitted_not_received",
+      "stage": "provider_to_payer_handoff",
+      "hypothesis": "The provider transmitted the request but no corresponding payer/TPA intake event can be found.",
+      "possible_owner": "provider_channel_operator_or_payer_tpa_intake; unresolved until logs reconciled",
+      "evidence": [
+        "provider transmission ID and timestamp",
+        "gateway delivery receipt",
+        "payer/TPA inbound log",
+        "correlation/reference ID"
+      ],
+      "patient_effects_if_confirmed": [
+        "delay",
+        "duplicate submissions",
+        "uncertain care or payment position"
+      ],
+      "test": "Reconcile both sides using a shared transaction identifier and timestamps."
+    },
+    {
+      "id": "received_not_linked",
+      "stage": "payer_tpa_intake",
+      "hypothesis": "The request reached the payer/TPA but was not attached to the correct member, policy, service or case record.",
+      "possible_owner": "payer_or_delegated_tpa_system_process",
+      "evidence": [
+        "inbound intake record",
+        "matching rules and exception queue",
+        "member/policy match result",
+        "manual correction audit trail"
+      ],
+      "patient_effects_if_confirmed": [
+        "false appearance of missing authorisation",
+        "repeat submission",
+        "delayed decision"
+      ],
+      "test": "Search intake and exception queues using the transaction ID, not only the member portal view."
+    },
+    {
+      "id": "incomplete_request",
+      "stage": "clinical_administrative_review",
+      "hypothesis": "The request was received but lacked required clinical or administrative information.",
+      "possible_owner": "provider_for_submission_completeness; payer_tpa_for_clear_query",
+      "evidence": [
+        "received payload/document checklist",
+        "payers query and timestamp",
+        "provider response and receipt",
+        "status history"
+      ],
+      "patient_effects_if_confirmed": [
+        "decision delay",
+        "additional appointments or tests",
+        "uncertainty about patient liability"
+      ],
+      "test": "Establish exactly what was missing, when it was requested, and whether the response was received."
+    },
+    {
+      "id": "pending_or_delayed_decision",
+      "stage": "payer_tpa_decision",
+      "hypothesis": "The request remained pending, entered manual review, or was not decided within the applicable operational timeframe.",
+      "possible_owner": "insurer_or_delegated_tpa_subject_to_contract_and_rules",
+      "evidence": [
+        "case status history",
+        "queue timestamps",
+        "medical reviewer referral",
+        "decision timestamp",
+        "applicable service-level commitment"
+      ],
+      "patient_effects_if_confirmed": [
+        "care delay",
+        "repeat calls",
+        "uncertainty and loss of trust"
+      ],
+      "test": "Separate a pending request from a rejected request; verify the actual applicable timeframe rather than assume one."
+    },
+    {
+      "id": "approved_but_not_visible_or_linked",
+      "stage": "decision_to_claim_linkage",
+      "hypothesis": "An approval exists but is not visible to the claim adjudication workflow or does not match the claim line.",
+      "possible_owner": "payer_tpa_system_and_claim_linkage_process",
+      "evidence": [
+        "approval ID and decision payload",
+        "approved service/date/branch/provider scope",
+        "claim line and adjudication record",
+        "system linkage or interface logs"
+      ],
+      "patient_effects_if_confirmed": [
+        "incorrect denial or rework",
+        "billing dispute",
+        "avoidable patient contact"
+      ],
+      "test": "Compare approval scope and claim attributes field by field."
+    },
+    {
+      "id": "decision_code_or_message_mismatch",
+      "stage": "claim_adjudication_and_communication",
+      "hypothesis": "The internal reason code, provider-facing status and patient-facing explanation do not describe the same decision.",
+      "possible_owner": "insurer_tpa_claims_and_communications_process",
+      "evidence": [
+        "internal adjudication reason code",
+        "provider remittance/advice",
+        "written insurer decision",
+        "portal/SMS message and timestamps"
+      ],
+      "patient_effects_if_confirmed": [
+        "misunderstanding",
+        "wrong appeal target",
+        "missed opportunity to supply evidence"
+      ],
+      "test": "Trace one claim line across all messages and obtain the insurer's written reason."
+    },
+    {
+      "id": "no_usable_escalation_or_continuity",
+      "stage": "patient_redress_and_care_continuity",
+      "hypothesis": "The patient cannot identify the complaint owner, required documents, response route or interim care/payment arrangement.",
+      "possible_owner": "insurer_complaints_function_and_provider_patient_billing; exact duties depend on applicable rules and contracts",
+      "evidence": [
+        "published complaint channels",
+        "complaint log/reference",
+        "assigned case owner",
+        "written response and escalation instructions",
+        "care continuity and billing communication"
+      ],
+      "patient_effects_if_confirmed": [
+        "prolonged dispute",
+        "care interruption risk",
+        "unplanned financial exposure"
+      ],
+      "test": "Check whether the patient received a traceable case reference, clear next step and separate written continuity/payment position."
+    }
+  ],
+  "evidence_matrix": {
+    "provider": [
+      "clinical order and service code",
+      "pre-authorisation rule check performed",
+      "submission payload and timestamp",
+      "channel and destination",
+      "transmission acknowledgement",
+      "queries received and responses sent",
+      "claim submission and billing records"
+    ],
+    "insurer_or_tpa": [
+      "legal insurer identity and exact plan",
+      "applicable policy clause and authorisation rule",
+      "inbound request and intake timestamp",
+      "member/policy/service matching outcome",
+      "exception queue and review history",
+      "authorisation decision and scope",
+      "claim adjudication record and written reason",
+      "delegation/contract evidence identifying TPA role"
+    ],
+    "patient": [
+      "member certificate and policy dates",
+      "benefit schedule or relevant policy wording",
+      "provider and service details",
+      "messages and reference numbers",
+      "itemised bill and written patient-liability position",
+      "complaint copy and proof of delivery",
+      "care plan and continuity communications"
+    ]
+  },
+  "impact_model": {
+    "status": "potential_impacts_not_observed_outcomes",
+    "dimensions": [
+      "time_to_care",
+      "repeat_contacts_or_visits",
+      "out_of_pocket_exposure",
+      "treatment_or_diagnostic_interruption",
+      "administrative_burden",
+      "trust_and_comprehension"
+    ],
+    "measurement_candidates": [
+      "elapsed time from clinical order to final authorisation decision",
+      "number of resubmissions per request",
+      "share of requests with matched provider and payer transaction IDs",
+      "share of denials with a traceable written reason",
+      "time to first substantive complaint response",
+      "documented care delays attributable to authorisation workflow"
+    ]
+  },
+  "validation_protocol": [
+    "Obtain a non-personal, current policy/TOB example and confirm whether the exact service category requires authorisation.",
+    "Use a fictional transaction ID and mock records to test the evidence matrix before seeking any live case.",
+    "If a real case is later studied, obtain explicit consent and use a secure channel; publish only de-identified aggregate findings.",
+    "Interview provider billing, insurer/TPA operations and patient-facing staff separately; distinguish recollection from system evidence.",
+    "Classify each branch as supported, contradicted, unresolved or not testable; retain source, date and confidence.",
+    "Do not infer fault or patient liability from a single portal status."
+  ],
+  "legal_and_jurisdictional_guardrails": {
+    "federal_current_anchor": "Federal Decree-Law No. 6 of 2025, Article 148(3)-(4): insurer/bank complaint or claim decisions and written reasons for whole/partial rejection; dispute complaint route under the law and established procedures.",
+    "old_reference_status": "Federal Decree-Law No. 48 of 2023 is repealed; its Article 101 must not be presented as current law.",
+    "sanadak": "Sanadak public eligibility page and FAQ have shown inconsistent 15 vs 30 calendar-day guidance; verify current route-specific eligibility and do not calculate a deadline from the conflict.",
+    "northern_emirates": "MOHAP medical complaint route is not the insurance/financial dispute route.",
+    "dubai_guideline": "DHA/DHIC complaints guideline is Dubai-specific; do not transfer its timelines or duties to Ajman."
+  },
+  "next_decision": "Select one branch for a controlled mock trace, beginning with submitted_not_received versus received_not_linked, because this boundary can be tested through paired provider and payer transaction logs."
+}
