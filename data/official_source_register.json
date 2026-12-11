@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA. Legal citation quality-control update: replaced the prior Article 110 current-law reference with Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Also recorded an unresolved conflict between Sanadak's Complaint Eligibility page (15 calendar days) and FAQ (30 calendar days in its LFI/insurance-company section). A synthetic Ajman claim-denial-to-appeal case has been added; no real claim or coverage finding is represented.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -814,21 +814,6 @@
       ]
     },
     {
-      "source_id": "CBUAE-INSURANCE-CLAIMS-ARTICLE-110",
-      "publisher": "Central Bank of the UAE",
-      "title": "CBUAE Rulebook — Insurance Claims and Disputes, Article 110",
-      "url": "https://rulebook.centralbank.ae/en/entiresection/6089",
-      "source_type": "official_regulatory_rulebook",
-      "geography": "Federal UAE",
-      "supports": [
-        "written_reasons_for_full_or_partial_claim_denial",
-        "written_complaint_and_insurance_dispute_escalation"
-      ],
-      "limitations": [
-        "Check current consolidated legislation and applicability to the exact insurer and policy."
-      ]
-    },
-    {
       "source_id": "SANADAK-ELIGIBILITY",
       "publisher": "Sanadak",
       "title": "Complaint Eligibility",
@@ -919,6 +904,71 @@
       ],
       "limitations": [
         "Medical complaint route only; not a health-insurance claim or financial dispute route."
+      ]
+    },
+    {
+      "source_id": "CBUAE-FDL-48-2023-ARTICLE-101",
+      "publisher": "Central Bank of the UAE",
+      "title": "Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities — Article 101: Claims and Settlement of Insurance Claims",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities",
+      "source_type": "official_current_federal_legislation",
+      "geography": "Federal UAE",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "written_reasons_for_whole_or_partial_claim_rejection",
+        "insurance_dispute_settlement_unit_route"
+      ],
+      "limitations": [
+        "Confirm current applicability, insurer identity and procedures of the Banking and Insurance Dispute Settlement Unit for an individual case."
+      ]
+    },
+    {
+      "source_id": "CBUAE-ARTICLE-110-HISTORICAL-REPEALED",
+      "publisher": "Central Bank of the UAE",
+      "title": "Historical Article 110 page — marked repealed",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/article-110",
+      "source_type": "historical_repealed_legal_text",
+      "geography": "Federal UAE",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "historical_legal_citation_audit_only"
+      ],
+      "limitations": [
+        "Marked repealed in the Rulebook; do not cite as current legal authority."
+      ]
+    },
+    {
+      "source_id": "SANADAK-FAQ",
+      "publisher": "Sanadak",
+      "title": "Frequently Asked Questions",
+      "url": "https://www.sanadak.gov.ae/en/faqs/",
+      "source_type": "official_ombudsman_faq",
+      "geography": "UAE; CBUAE-licensed financial institutions and insurance companies",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "health_insurance_complaint_subject_matter",
+        "complaint_escalation_process",
+        "published_30_calendar_day_waiting_period_in_LFI_and_insurance_section"
+      ],
+      "limitations": [
+        "FAQ's 30-day statement conflicts with the 15-day statement on the Complaint Eligibility page; confirm applicable rule for exact insurance complaint route."
+      ]
+    },
+    {
+      "source_id": "SANADAK-ELIGIBILITY",
+      "publisher": "Sanadak",
+      "title": "Complaint Eligibility",
+      "url": "https://www.sanadak.gov.ae/en/make-a-complaint/complaint-eligibility/",
+      "source_type": "official_ombudsman_guidance",
+      "geography": "UAE; CBUAE-licensed insurance companies and licensed financial institutions",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "internal_complaint_first",
+        "published_15_calendar_day_condition",
+        "insurance_complaint_eligibility"
+      ],
+      "limitations": [
+        "Current FAQ states 30 days in its LFI/insurance section; published pages conflict, so obtain route-specific clarification."
       ]
     }
   ]
