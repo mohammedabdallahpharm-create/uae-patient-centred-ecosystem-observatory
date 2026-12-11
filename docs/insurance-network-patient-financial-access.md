@@ -7,9 +7,9 @@ Link the member's policy and exact network tier to a named facility branch, cove
 **Insurer ≠ TPA/network administrator ≠ network tier ≠ benefit plan.** The insurer issues or underwrites the policy. A TPA or network administrator may administer claims and/or maintain provider networks. The exact network tier determines the provider list attached to the product. The Table of Benefits and policy wording determine covered services, limits, co-payments, exclusions and authorization conditions.
 A facility appearing under a brand or under one network does not prove every branch or every plan is accepted.
 
-## Important clarification: official WHI materials conflict on the Basic Plan network
-The WHI user manual distinguishes Basic (DubaiCare CARE Network — Northern Emirates; 100 stated providers) from Enhanced (DubaiCare N5 NE Restricted; 384 stated providers). However, the current public WHI portal page displays DUBAICARE-N5 NE RESTRICTED NETWORK for both Basic and Enhanced, while the current linked Basic Table of Benefits names Dubai Care — CARE Network — Northern Emirates. The portal also links a workbook titled “NE RESTRICTED Network List (updated March)”, but the workbook could not be retrieved in this research pass and its filename does not state the year. This is a material official-source conflict, not a detail to silently reconcile. Sources: https://whi.ae/ ; https://whi.ae/pdf/Basic-Plan-TOB.pdf ; https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf
-**Operational rule:** do not assume the Basic Plan uses CARE or N5 until WHI/DubaiCare confirms the current product/network in writing or the member certificate establishes it. Do not apply the N5 list to Basic by assumption.
+## WHI plan-specific networks and a website display inconsistency
+The plan-specific Tables of Benefits linked from the WHI website distinguish the products: **Basic = Dubai Care — Care Network — Northern Emirates** (outpatient restricted to clinics); **Enhanced = DubaiCare N5 NE Restricted** (outpatient restricted to clinics). The WHI user manual comparison also distinguishes CARE for Basic and N5 for Enhanced. The public WHI landing page currently displays the N5 label under both plans, which is inconsistent with the plan-specific Basic TOB. The portal links an N5-labelled workbook (“updated March”), but it could not be retrieved and the year is not stated in its filename. Sources: https://whi.ae/ ; https://whi.ae/pdf/Basic-Plan-TOB.pdf ; https://whi.ae/pdf/Enhanced-Plan-TOB.pdf ; https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf
+**Operational rule:** map Basic against a CARE Northern Emirates provider list and Enhanced against N5 NE Restricted. Do not apply the N5 secondary list to Basic. Member certificate and provider confirmation remain necessary.
 MOHRE's public scheme page separately reports network capacity as 15 hospitals, 100 clinics/medical centres and 250 pharmacies. Those category-level counts are not the same measure as the WHI manual's 100 CARE Network medical service providers. We retain both descriptions with their source context rather than adding them together or pretending they reconcile. Source: https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme
 **Critical limitation:** the captured WHI manual names the network and its headline scope but does not provide the named, branch-level provider list in the pages reviewed. We have therefore not marked any pilot facility as participating.
 
@@ -27,7 +27,7 @@ MOHRE's published summary says the scheme started on 1 January 2025 for private-
 | Aster al suwaihat medical center | Sharjah | Not checked | Not checked |
 An undated secondary copy of a DubaiCare N5 NE Restricted provider list was reviewed. It contains an exact entry for **ASTER AL SUWAIHAT MEDICAL CENTER - SHARJAH (DM HEALTHCARE)**, provider code C6136, listed as a clinic in Halwan. This is **discovery_only**, not primary confirmation: the copy is user-uploaded, its effective date is not established, and the extracted OP/IP eligibility marker requires confirmation. The other five names were not found in that specific copy; that is not proof of out-of-network status. Source copy: https://www.scribd.com/document/1016813307/All-Service-Providers-N5-NE-RESTRICTED-Network-List-for-Members
 
-The Basic Plan status remains unknown for all six because the official network identity conflict is unresolved and the linked official workbook was not retrievable. The Crystal Family Dental entry is an edge case because the Basic Table of Benefits excludes dental; a provider listing alone would not make dental a covered service.
+The Basic CARE network status remains not checked for all six because a current named CARE Northern Emirates provider list was not retrieved. The N5 secondary list applies to Enhanced-plan research only. Crystal Family Dental remains an edge case because the Basic Table of Benefits excludes dental; a provider listing alone would not make dental a covered service.
 The Crystal Family Dental entry is an edge case because MOHRE's scheme summary says dental care is not covered under the Basic package. That does not establish how any separate commercial dental plan treats this provider.
 
 ## Source strategy
@@ -50,12 +50,12 @@ Capture member eligibility and policy dates; insurer, network administrator, exa
 - **unknown:** evidence unavailable or ambiguous.
 
 ## Next execution sequence
-1. Obtain written WHI/DubaiCare confirmation of the current Basic Plan network label and which plan the portal-linked N5 workbook serves.
-2. Retrieve the official dated workbook and capture its effective date, full provider rows and OP/IP columns.
+1. Obtain the official dated CARE Network Northern Emirates list for the Basic Plan; do not substitute the portal-linked N5 workbook.
+2. Obtain the official dated N5 NE Restricted list for the Enhanced Plan and capture its effective date and OP/IP columns.
 3. Verify Aster Al Suwaihat provider code C6136, exact branch and service eligibility with DubaiCare and the facility.
-4. Re-run exact and alias searches for the five unmatched facilities against the official workbook.
+4. Re-run exact and alias searches for all six pilot facilities against the correct plan-specific lists.
 5. Match each facility by legal name, branch, emirate and service category; then confirm referral, pre-approval and patient cost-sharing.
-6. Expand to commercial networks after the WHI product/network identity is resolved.
+6. Request WHI correction or written explanation for the landing-page N5 label shown under Basic.
 
 ## Limitations
-This is a foundation and pilot register, not a statement that any facility currently accepts a specific member policy. One Aster branch has a secondary N5 listing lead only. Official WHI pages conflict on the Basic Plan network identity, and the portal-linked workbook could not be retrieved. MOHRE's category-level counts and WHI manual provider counts remain separate measures. Dynamic network files require dated rechecking.
+This is a foundation and pilot register, not a statement that any facility currently accepts a specific member policy. One Aster branch has a secondary N5 listing lead for Enhanced-plan investigation only. The plan-specific Basic TOB identifies CARE; the WHI landing page displays N5 for both plans, and the official linked N5 workbook could not be retrieved. A current named CARE provider list remains outstanding. Dynamic network files require dated rechecking.
