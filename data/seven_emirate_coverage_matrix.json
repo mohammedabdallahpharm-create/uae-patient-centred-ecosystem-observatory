@@ -24,7 +24,15 @@
         "current scheme and benefit validation",
         "provider/service access validation",
         "cross-system pathway evidence"
-      ]
+      ],
+      "current_status": "foundational_mapping",
+      "next_actions": [
+        "Build insurance programme and population eligibility matrix",
+        "Map insurer/TPA delegation and complaint routes",
+        "Validate Malaffi participation at selected providers",
+        "Select bounded provider/service/plan case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "dubai",
@@ -41,7 +49,15 @@
         "dedicated full patient journey",
         "current insurance/network/claims pathway",
         "patient redress end-to-end validation"
-      ]
+      ],
+      "current_status": "foundational_mapping",
+      "next_actions": [
+        "Map mandatory insurance and plan categories",
+        "Separate DHA/DHIC/insurer/TPA responsibilities",
+        "Validate NABIDH participation and data scope",
+        "Select bounded claims or pre-authorisation case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "sharjah",
@@ -57,7 +73,15 @@
         "dedicated emirate module",
         "current facility and branch validation",
         "insurance access by exact plan and service"
-      ]
+      ],
+      "current_status": "partial_mapping",
+      "next_actions": [
+        "Resolve facility-level SHA/MOHAP licensing scope",
+        "Separate government employee cover from other populations",
+        "Map issue-specific complaint routes",
+        "Select bounded patient access case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "ajman",
@@ -78,7 +102,15 @@
         "exact current insurer/TPA delegation",
         "real provider and payer transaction records",
         "no actual operational findings yet"
-      ]
+      ],
+      "current_status": "pilot_method_built_synthetic_only",
+      "next_actions": [
+        "Resolve exact insurer/TPA delegation",
+        "Validate current Basic CARE provider roster and branch",
+        "Confirm insurance/financial redress route",
+        "Seek authorised real-case evidence"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "umm_al_quwain",
@@ -93,7 +125,15 @@
         "dedicated authority and patient journey module",
         "insurance access and network validation",
         "complaint and continuity pathway"
-      ]
+      ],
+      "current_status": "partial_mapping",
+      "next_actions": [
+        "Build current public/private facility inventory",
+        "Map insurance eligibility and network access",
+        "Map complaints and referrals",
+        "Select bounded patient access case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "ras_al_khaimah",
@@ -108,7 +148,15 @@
         "current facility status and service validation",
         "insurance access by exact plan and branch",
         "dedicated patient journey and redress module"
-      ]
+      ],
+      "current_status": "partial_mapping",
+      "next_actions": [
+        "Reconcile government directory with licensing records",
+        "Validate plan-to-branch network participation",
+        "Map redress and cross-emirate referrals",
+        "Select bounded case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     },
     {
       "id": "fujairah",
@@ -123,7 +171,15 @@
         "current branch/service access",
         "insurance network validation",
         "dedicated patient journey and local redress module"
-      ]
+      ],
+      "current_status": "partial_mapping",
+      "next_actions": [
+        "Validate facility/service inventory",
+        "Map insurance and branch-level network access",
+        "Map referral/transport continuity and redress",
+        "Select bounded case"
+      ],
+      "authority_map_file": "docs/uae-seven-emirate-jurisdiction-authority-map.md"
     }
   ],
   "reusable_methods": [
@@ -143,5 +199,7 @@
     "Directory listing is not proof of current licence, network participation or service coverage.",
     "Synthetic case evidence is not a real operational finding."
   ],
-  "next_priority": "Build jurisdiction-and-authority applicability register, then complete comparable minimum evidence baselines for each emirate."
+  "next_priority": "Use the jurisdiction map to complete each emirate's nine-part Deep-dive Pilot evidence pack; keep Ajman as a synthetic method pilot until authorised real evidence is available.",
+  "authority_map": "docs/uae-seven-emirate-jurisdiction-authority-map.md",
+  "authority_map_data": "data/uae_seven_emirate_jurisdiction_authority_map.json"
 }
