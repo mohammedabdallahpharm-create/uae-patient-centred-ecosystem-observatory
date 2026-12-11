@@ -99,3 +99,15 @@ This phase separates Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah.
 Key boundary: MOHAP's medical complaint route is limited to MOHAP-licensed private facilities and excludes financial/insurance disputes. Sharjah Health Authority publishes its own facility licensing services; the precise SHA/MOHAP division must be confirmed by facility type and location. EHS is not assumed to be the only public provider.
 
 **Status:** Initial official-source map added. Named facility-level licensing, local public-provider governance, insurance escalation routes and actual health-record exchange participation remain to be validated.
+
+
+## Named Facility Registry — seed version
+
+The authority map has been extended into a named, source-linked facility inventory. The seed contains EHS hospitals, primary healthcare centres and specialist dental centres from the November 2024 EHS inventory, alongside TMO-managed facilities. Local-directory leads are kept separate from verified inventory entries.
+
+- [Named Facility Registry documentation](docs/northern-emirates-named-facility-registry.md)
+- [Structured facility registry](data/northern_emirates_facility_registry.json)
+
+Important: the EHS list is a historical November 2024 snapshot, not a live December 2026 operational register. Riayati connectivity is not assumed; every facility remains not_checked until matched against the current connected-facility directory. Licensing authority is not inferred from operator identity.
+
+**Status:** Seed register created. Current facility licensing, operational status, private-sector completeness and facility-level Riayati reconciliation remain to be validated.
