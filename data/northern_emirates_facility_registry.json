@@ -1324,6 +1324,24 @@
     "TMO portfolio establishes managed-facility relationship, not full licensing chain.",
     "Ajman and RAK local directory entries are discovery leads only, not licence confirmations.",
     "Riayati connection remains not_checked until a current facility-specific match is captured.",
-    "Do not merge branches solely because they share a brand."
+    "Do not merge branches solely because they share a brand.",
+    "Digdaga Health Centre is retained in historical_or_exception_records because the 2024 EHS source marks it closed for maintenance while the RAK primary-care count is shown separately; do not count it as an active centre in the seed summary."
+  ],
+  "historical_or_exception_records": [
+    {
+      "facility_id": "EHS-PHC-RAK-EX-001",
+      "name": "Digdaga Health Centre",
+      "emirate": "Ras Al Khaimah",
+      "facility_type": "EHS primary healthcare centre",
+      "operator": "Emirates Health Services",
+      "ownership": "public",
+      "evidence_status": "documented_official_inventory_exception",
+      "source_id": "EHS-FACILITY-INVENTORY-2024",
+      "source_snapshot": "2024-11",
+      "current_operational_status": "listed_closed_for_maintenance_in_2024_source",
+      "counted_in_emirate_summary": false,
+      "licensing_authority": "not_asserted_from_inventory",
+      "riayati_connection": "not_checked"
+    }
   ]
 }
