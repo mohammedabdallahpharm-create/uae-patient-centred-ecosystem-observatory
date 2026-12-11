@@ -145,3 +145,13 @@ The official WHI portal manual distinguishes the Basic Plan's DubaiCare CARE Net
 The plan-specific WHI Tables of Benefits identify Basic = CARE Network — Northern Emirates and Enhanced = N5 NE Restricted. The public landing page displays N5 under both plans, so it is flagged as a website display inconsistency. The official linked N5 workbook could not be retrieved; a current named CARE provider list is still needed. An undated secondary N5 list contains Aster Al Suwaihat Medical Center, Sharjah (provider code C6136) as an Enhanced-plan discovery lead only; five other pilot names were not found in that copy. No exact Basic Plan facility acceptance is confirmed.
 
 - [WHI six-facility provider match log](data/network_provider_match_log.json)
+
+
+## Patient Journey Case Study — Ajman Basic Health Insurance
+
+The first end-to-end cross-industry test uses a **synthetic** Ajman patient scenario with an assumed active Basic policy. It follows eligibility, provider discovery, service acceptance, consultation, diagnostics, pharmacy, follow-up and dispute resolution. Published scheme rules are separated from case-specific unknowns; no provider coverage or patient charge is inferred.
+
+- [Ajman Basic Scheme patient journey case study](docs/patient-journey-case-study-ajman-basic-scheme.md)
+- [Structured Ajman case data](data/patient_journey_case_ajman_basic_scheme.json)
+
+**Status:** Journey walkthrough created. Current named CARE provider roster, exact Ajman branch acceptance and service-level eligibility remain unverified. This case is a method test, not a real patient outcome or coverage determination.
