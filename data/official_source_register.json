@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -773,6 +773,25 @@
       "limitations": [
         "Guide documents app functionality, not a named provider roster or network-tier acceptance.",
         "Member login and policy context are required for reliable use."
+      ]
+    },
+    {
+      "source_id": "ESANAD-AJMAN-ACCESS-CLINIC",
+      "publisher": "eSanad",
+      "title": "Access Clinic Ajman — insurance networks",
+      "url": "https://www.esanad.com/health-insurance/network-directory/provider/access-clinic-ajman",
+      "source_type": "secondary_network_discovery_profile",
+      "geography": "Ajman",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "secondary_provider_network_discovery",
+        "named_network_labels_as_displayed_by_eSanad",
+        "insurer_and_plan_family_discovery"
+      ],
+      "limitations": [
+        "Secondary directory, not the member's policy contract or a primary insurer/TPA confirmation.",
+        "The displayed NAS network labels CN, GN, RN, SRN, VN and WN do not establish DubaiCare CARE Network participation.",
+        "Displayed insurer/plan families must be confirmed against current insurer and provider records before any coverage conclusion."
       ]
     }
   ]
