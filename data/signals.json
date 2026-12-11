@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Signal register",
+    "status": "empty_template",
+    "purpose": "Record verifiable developments that may affect the UAE patient-centred ecosystem."
+  },
+  "signals": [],
+  "record_template": {
+    "signal_id": "sig_000",
+    "title": "Short factual title",
+    "summary": "Neutral summary supported by the source.",
+    "signal_type": "policy | regulation | investment | partnership | technology | infrastructure | service_change | research | workforce | other",
+    "publisher": "Issuing organisation",
+    "source_url": "https://",
+    "publication_date": "YYYY-MM-DD",
+    "access_date": "YYYY-MM-DD",
+    "geography": "UAE | emirate name | federal | cross-border",
+    "industries_affected": [],
+    "journey_stages_affected": [],
+    "evidence_label": "documented | corroborated | inference | hypothesis | unknown | disputed",
+    "what_is_confirmed": [],
+    "what_is_not_confirmed": [],
+    "potential_patient_implications": [],
+    "limitations": [],
+    "review_status": "unreviewed | verified | needs_follow_up | archived"
+  }
+}
