@@ -69,6 +69,7 @@
       "id": "research_governance",
       "hard_gate": true,
       "items": [
+        "site_is_DoH_authorised_human_subject_research_facility_or_formal_affiliation_path_documented",
         "PI_and_authorised_facility_affiliation",
         "REC_IRB_and_DoH_review_determination",
         "ADHRTC_determination_if_applicable",
