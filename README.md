@@ -16,6 +16,8 @@ The Observatory is a **systems-thinking portfolio powered by ecosystem intellige
 - [Existing portfolio architecture map](docs/portfolio-architecture-map.md)
 - [Canonical entity registry documentation](docs/canonical-entity-registry.md)
 - [Structured canonical entity registry](data/entity_registry.json)
+- [Entity Relationship Intelligence documentation](docs/entity-relationship-intelligence.md)
+- [Structured entity relationship register](data/entity_relationships.json)
 
 The research architecture has six layers: human experience; industries and ecosystems; entities and relationships; infrastructure and technology; signals and change; intelligence and implications. Existing repository work is being aligned to this architecture incrementally.
 
