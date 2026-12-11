@@ -814,22 +814,6 @@
       ]
     },
     {
-      "source_id": "SANADAK-ELIGIBILITY",
-      "publisher": "Sanadak",
-      "title": "Complaint Eligibility",
-      "url": "https://www.sanadak.gov.ae/en/make-a-complaint/complaint-eligibility",
-      "source_type": "official_ombudsman_guidance",
-      "geography": "UAE; CBUAE-licensed insurance companies and licensed financial institutions",
-      "supports": [
-        "internal_complaint_first",
-        "15_calendar_day_eligibility_condition",
-        "insurance_complaint_eligibility"
-      ],
-      "limitations": [
-        "Eligibility criteria apply; not every TPA or provider dispute is automatically in scope."
-      ]
-    },
-    {
       "source_id": "SANADAK-SUBMISSION",
       "publisher": "Sanadak",
       "title": "Complaint Submission Process",
