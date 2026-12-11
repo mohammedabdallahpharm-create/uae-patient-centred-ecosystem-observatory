@@ -194,3 +194,15 @@ A process simulation follows a fictional Basic-policy member through an outpatie
 - [Structured case data](data/synthetic_ajman_claim_denial_to_appeal.json)
 
 **Legal/source quality control:** the current federal claims reference is Article 101 of Federal Decree-Law No. 48 of 2023; the older Article 110 page is marked repealed. Sanadak's public eligibility page and FAQ currently conflict on a 15 vs 30 calendar-day waiting period, so the case does not assume a universal deadline.
+
+
+## Provider–Insurer–TPA Accountability Map
+
+This phase separates legal decision ownership, operational execution, accountability and patient recourse across the patient financial journey. It distinguishes the insurer, TPA, provider, employer/sponsor, network administrator, regulator and external dispute body.
+
+- [Provider–Insurer–TPA Accountability Map](docs/provider-insurer-tpa-accountability-map.md)
+- [Structured accountability data](data/provider_insurer_tpa_accountability.json)
+
+**Important jurisdiction boundary:** Federal Article 101 anchors the insurer's claims-processing and written-reasons duties. CBUAE-hosted TPA instructions describe delegated TPA functions. Abu Dhabi legislation expressly provides joint liability for authorised insurers and TPAs; this wording is not generalised to every emirate. Dubai's 2025/2026 TPA guideline defines administrative scope and states an effective date of 1 January 2027. Exact delegation, provider contracts and complaint routes remain case-specific.
+
+**Status:** Accountability framework and source register added. No insurer–TPA agreement, exact Ajman plan pairing, real denial letter or member-level claim record has been reviewed. The Ajman denial remains synthetic.
