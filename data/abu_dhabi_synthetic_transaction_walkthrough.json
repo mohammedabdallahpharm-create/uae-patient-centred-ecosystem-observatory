@@ -1,0 +1,164 @@
+{
+  "pilot_id": "AUH-MALAFFI-DIAGNOSTIC-CONTINUITY-01",
+  "artifact_id": "AUH-SYNTHETIC-WALKTHROUGH-01",
+  "last_reviewed": "2026-12-11",
+  "status": "synthetic_design_test_only",
+  "data_origin": "entirely_fictional_no_live_system_or_patient_data",
+  "timezone": "GST_UTC_PLUS_4",
+  "scenarios": [
+    {
+      "id": "SYN-AUH-001",
+      "name": "prior result visible and considered",
+      "expected_classification": "prior_data_available_and_documented_as_considered",
+      "events": [
+        [
+          "2026-12-01T09:00:00+04:00",
+          "encounter_opened"
+        ],
+        [
+          "2026-12-01T09:04:00+04:00",
+          "record_matched"
+        ],
+        [
+          "2026-12-01T09:06:00+04:00",
+          "accessed"
+        ],
+        [
+          "2026-12-01T09:08:00+04:00",
+          "data_visible"
+        ],
+        [
+          "2026-12-01T09:10:00+04:00",
+          "considered_documented"
+        ],
+        [
+          "2026-12-01T09:12:00+04:00",
+          "test_not_ordered"
+        ],
+        [
+          "2026-12-01T09:25:00+04:00",
+          "patient_informed"
+        ]
+      ],
+      "do_not_conclude": [
+        "unnecessary test prevented",
+        "cost saved",
+        "outcome improved"
+      ]
+    },
+    {
+      "id": "SYN-AUH-002",
+      "name": "relevant data not visible; exception route used",
+      "expected_classification": "relevant_data_not_visible_exception_route_used",
+      "events": [
+        [
+          "2026-12-02T10:00:00+04:00",
+          "encounter_opened"
+        ],
+        [
+          "2026-12-02T10:03:00+04:00",
+          "record_matched"
+        ],
+        [
+          "2026-12-02T10:05:00+04:00",
+          "accessed"
+        ],
+        [
+          "2026-12-02T10:07:00+04:00",
+          "data_not_visible"
+        ],
+        [
+          "2026-12-02T10:09:00+04:00",
+          "exception_opened"
+        ],
+        [
+          "2026-12-02T10:12:00+04:00",
+          "fallback_initiated"
+        ],
+        [
+          "2026-12-02T10:20:00+04:00",
+          "clinical_decision_documented"
+        ],
+        [
+          "2026-12-02T11:30:00+04:00",
+          "result_available"
+        ],
+        [
+          "2026-12-02T13:00:00+04:00",
+          "result_reviewed_and_patient_informed"
+        ]
+      ],
+      "do_not_conclude": [
+        "Malaffi failure",
+        "source provider transmission failure",
+        "patient must repeat test"
+      ]
+    },
+    {
+      "id": "SYN-AUH-003",
+      "name": "access exists; specific data category scope unconfirmed",
+      "expected_classification": "access_confirmed_specific_dataset_availability_unconfirmed",
+      "events": [
+        [
+          "2026-12-03T14:00:00+04:00",
+          "encounter_opened"
+        ],
+        [
+          "2026-12-03T14:04:00+04:00",
+          "accessed"
+        ],
+        [
+          "2026-12-03T14:06:00+04:00",
+          "data_not_visible"
+        ],
+        [
+          "2026-12-03T14:09:00+04:00",
+          "scope_validation_requested"
+        ],
+        [
+          "2026-12-03T14:15:00+04:00",
+          "clinical_decision_documented"
+        ],
+        [
+          "2026-12-03T15:00:00+04:00",
+          "patient_informed"
+        ]
+      ],
+      "do_not_conclude": [
+        "all data absent",
+        "platform defective",
+        "all providers share same gap"
+      ]
+    }
+  ],
+  "event_taxonomy": [
+    "accessed",
+    "record_matched",
+    "data_visible",
+    "data_not_visible",
+    "data_not_in_scope",
+    "considered_documented",
+    "exception_opened",
+    "fallback_initiated",
+    "test_ordered",
+    "test_not_ordered",
+    "result_available",
+    "result_reviewed",
+    "patient_informed"
+  ],
+  "acceptance_criteria": [
+    "represent all scenarios without assigning fault",
+    "distinguish access from data visibility and clinical consideration",
+    "distinguish not visible from confirmed not in scope",
+    "preserve clinician decision authority",
+    "separate result receipt, review and patient communication",
+    "expose missing evidence"
+  ],
+  "limitations": [
+    "not software integration test",
+    "not clinical validation",
+    "not provider audit",
+    "not live Malaffi test",
+    "all data and timestamps are fictional"
+  ]
+}
