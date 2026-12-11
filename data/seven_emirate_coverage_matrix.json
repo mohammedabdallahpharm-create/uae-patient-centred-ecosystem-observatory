@@ -1,0 +1,147 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Seven-Emirate Coverage and Research Maturity Matrix",
+  "last_reviewed": "2026-12-11",
+  "geographic_scope": "United Arab Emirates — all seven emirates",
+  "programme_scope": "national_observatory",
+  "pilot_scope": "Ajman pre-authorisation case study only",
+  "interpretation": "Maturity describes repository research coverage, not healthcare system quality, regulatory performance or population outcomes.",
+  "evidence_status": "research_inventory_snapshot_not_exhaustive_audit",
+  "emirates": [
+    {
+      "id": "abu_dhabi",
+      "name": "Abu Dhabi",
+      "foundation": [
+        "DoH authority context",
+        "Malaffi",
+        "DoH health insurance complaint route",
+        "health insurance legislation material"
+      ],
+      "maturity": "foundational_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "dedicated full patient journey",
+        "current scheme and benefit validation",
+        "provider/service access validation",
+        "cross-system pathway evidence"
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "foundation": [
+        "DHA authority context",
+        "NABIDH",
+        "health information sharing policy",
+        "DHA permit and insurance material"
+      ],
+      "maturity": "foundational_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "dedicated full patient journey",
+        "current insurance/network/claims pathway",
+        "patient redress end-to-end validation"
+      ]
+    },
+    {
+      "id": "sharjah",
+      "name": "Sharjah",
+      "foundation": [
+        "Sharjah Health Authority sources",
+        "Northern Emirates facility inventory",
+        "facility discovery material"
+      ],
+      "maturity": "partial_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "dedicated emirate module",
+        "current facility and branch validation",
+        "insurance access by exact plan and service"
+      ]
+    },
+    {
+      "id": "ajman",
+      "name": "Ajman",
+      "foundation": [
+        "SHA context",
+        "MOHRE Basic Scheme",
+        "Access Clinic discovery-only profile",
+        "synthetic denial-to-appeal case",
+        "synthetic transaction trace",
+        "actor-control matrix",
+        "evidence request protocol"
+      ],
+      "maturity": "deepest_operational_method_pilot",
+      "deep_dive": true,
+      "gaps": [
+        "authorised real case evidence",
+        "exact current insurer/TPA delegation",
+        "real provider and payer transaction records",
+        "no actual operational findings yet"
+      ]
+    },
+    {
+      "id": "umm_al_quwain",
+      "name": "Umm Al Quwain",
+      "foundation": [
+        "Northern Emirates facility inventory",
+        "facility discovery sources"
+      ],
+      "maturity": "partial_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "dedicated authority and patient journey module",
+        "insurance access and network validation",
+        "complaint and continuity pathway"
+      ]
+    },
+    {
+      "id": "ras_al_khaimah",
+      "name": "Ras Al Khaimah",
+      "foundation": [
+        "RAK health directory",
+        "Northern Emirates facility inventory"
+      ],
+      "maturity": "partial_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "current facility status and service validation",
+        "insurance access by exact plan and branch",
+        "dedicated patient journey and redress module"
+      ]
+    },
+    {
+      "id": "fujairah",
+      "name": "Fujairah",
+      "foundation": [
+        "Northern Emirates facility inventory",
+        "six-facility discovery pilot sources"
+      ],
+      "maturity": "partial_mapping",
+      "deep_dive": false,
+      "gaps": [
+        "current branch/service access",
+        "insurance network validation",
+        "dedicated patient journey and local redress module"
+      ]
+    }
+  ],
+  "reusable_methods": [
+    "patient_journey_framework",
+    "evidence_classification",
+    "official_source_register",
+    "actor_control_matrix",
+    "evidence_request_validation_protocol",
+    "transaction_trace",
+    "control_testing",
+    "privacy_and_reporting_standard"
+  ],
+  "comparison_rules": [
+    "Federal applicability must be explicitly established.",
+    "Emirate-specific requirements must not be generalised nationally.",
+    "Cross-emirate patient pathways require leg-by-leg jurisdiction and handoff analysis.",
+    "Directory listing is not proof of current licence, network participation or service coverage.",
+    "Synthetic case evidence is not a real operational finding."
+  ],
+  "next_priority": "Build jurisdiction-and-authority applicability register, then complete comparable minimum evidence baselines for each emirate."
+}
