@@ -1,0 +1,353 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Seven-Emirate Deep-dive Pilot Readiness and Authority Register",
+  "last_reviewed": "2026-12-11",
+  "geographic_scope": "All seven emirates of the United Arab Emirates",
+  "overall_target": "Each emirate reaches Deep-dive Pilot Active with locally validated authority, journey, financing, redress, provider access and operational evidence.",
+  "status_definitions": {
+    "foundational_mapping": "Some authority/source anchors recorded; not yet sufficient for pilot readiness.",
+    "partial_mapping": "Some local discovery completed; major module gaps remain.",
+    "pilot_method_built_synthetic_only": "Detailed synthetic workflow and reusable method exist; no real operating performance is established.",
+    "deep_dive_pilot_ready": "All nine entry criteria have a documented evidence pack and a bounded case design.",
+    "deep_dive_pilot_active": "A bounded case is being tested with authorised real evidence, or a full synthetic workflow is explicitly labelled as method-only.",
+    "validated_operational_pilot": "Authorised real-case evidence has been independently reconciled and control tests completed; findings remain case-bounded."
+  },
+  "minimum_entry_criteria": [
+    "authority_and_jurisdiction",
+    "population_financing_and_eligibility",
+    "provider_access_and_branch_service_inventory",
+    "digital_health_and_data_infrastructure",
+    "local_patient_journey",
+    "issue_specific_redress_routes",
+    "bounded_case_definition",
+    "operational_evidence_plan",
+    "local_actor_control_and_measurement_plan"
+  ],
+  "emirates": [
+    {
+      "id": "abu_dhabi",
+      "name": "Abu Dhabi",
+      "current_status": "foundational_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "Department of Health — Abu Dhabi (DoH)",
+      "official_anchors": [
+        {
+          "name": "DoH health insurance complaints",
+          "url": "https://www.doh.gov.ae/en/request-for-submitting-health-insurance-complaint",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "Malaffi HIE",
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx",
+          "evidence": "official_platform_page"
+        },
+        {
+          "name": "DoH contact and complaint types",
+          "url": "https://www.doh.gov.ae/en/contact-us",
+          "evidence": "official_service_page"
+        }
+      ],
+      "known_scope": [
+        "DoH health insurance programmes include Thiqa, Basic, Enhanced and Aounak complaint service categories",
+        "Malaffi is an Abu Dhabi HIE initiative operated by Abu Dhabi Health Data Services with DoH partnership"
+      ],
+      "next_actions": [
+        "Build insurance programme and population eligibility matrix",
+        "Map insurer/TPA delegation and exact complaint routes",
+        "Validate Malaffi participation and data scope at selected provider",
+        "Select one bounded provider/service/plan case",
+        "Build local transaction trace and control matrix"
+      ],
+      "open_questions": [
+        "Current scheme-level benefits and eligibility",
+        "Exact facility branch/network/service match",
+        "Actual case and operational event records",
+        "Cross-emirate patient pathway"
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "current_status": "foundational_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "Dubai Health Authority (DHA); Dubai Health Insurance Corporation (DHIC) dispute function",
+      "official_anchors": [
+        {
+          "name": "DHA",
+          "url": "https://dha.gov.ae/",
+          "evidence": "official_authority"
+        },
+        {
+          "name": "NABIDH",
+          "url": "https://nabidh.dha.gov.ae/",
+          "evidence": "official_platform"
+        },
+        {
+          "name": "Dubai Health Insurance Law 11/2013",
+          "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/Law%20No.%20%2811%29%20of%202013.html",
+          "evidence": "official_legislation"
+        },
+        {
+          "name": "Implementing Bylaw Resolution 78/2022",
+          "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2022/Administrative%20Resolution%20No.%20%2878%29%20of%202022.html",
+          "evidence": "official_legislation"
+        }
+      ],
+      "known_scope": [
+        "Dubai has a local health regulator and emirate health insurance framework",
+        "DHIC considers complaints concerning health services covered by the Dubai health insurance system/policies under the cited implementing bylaw"
+      ],
+      "next_actions": [
+        "Map mandatory insurance and plan categories",
+        "Separate DHA, DHIC, insurer and TPA decision rights",
+        "Validate NABIDH scope and facility participation",
+        "Build exact plan-to-branch/service network map",
+        "Select a bounded claims or pre-authorisation case"
+      ],
+      "open_questions": [
+        "Current DHIC process details and effective rules",
+        "Actual payer/provider transaction records",
+        "Plan-level network and patient cost evidence",
+        "Current circular applicability"
+      ]
+    },
+    {
+      "id": "sharjah",
+      "name": "Sharjah",
+      "current_status": "partial_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "Sharjah Health Authority (SHA); facility-specific MOHAP jurisdiction must also be checked",
+      "official_anchors": [
+        {
+          "name": "SHA services",
+          "url": "https://sha.shj.ae/services-en.html",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "SHA health insurance Customer Happiness",
+          "url": "https://sha.shj.ae/services_en/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%206_en.html",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP facility licensing",
+          "url": "https://mohap.gov.ae/en/w/issue-a-health-facility-license",
+          "evidence": "official_service_page"
+        }
+      ],
+      "known_scope": [
+        "SHA publishes health regulation and health insurance services",
+        "Published SHA insurance Customer Happiness service describes Sharjah Government insured beneficiaries and University Hospital service beneficiaries; not all residents"
+      ],
+      "next_actions": [
+        "Map authority by sampled facility legal entity and ownership",
+        "Separate government employee insurance from private-sector and individual coverage",
+        "Map applicable clinical and insurance complaint channels",
+        "Validate facility branch/service access and digital data exchange",
+        "Select a bounded case"
+      ],
+      "open_questions": [
+        "Facility-by-facility licensing responsibility",
+        "Coverage and administration for non-government populations",
+        "Complaint routing where SHA and MOHAP scope may overlap",
+        "Actual operational evidence"
+      ]
+    },
+    {
+      "id": "ajman",
+      "name": "Ajman",
+      "current_status": "pilot_method_built_synthetic_only",
+      "pilot_status": "synthetic_method_pilot_active",
+      "primary_local_authority": "MOHAP for relevant MOHAP-licensed facilities; confirm exact facility authority; MOHRE Basic Scheme for eligible categories",
+      "official_anchors": [
+        {
+          "name": "MOHRE Basic Scheme",
+          "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+          "evidence": "official_scheme_page"
+        },
+        {
+          "name": "MOHAP facility licensing",
+          "url": "https://mohap.gov.ae/en/w/issue-a-health-facility-license",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP medical complaints",
+          "url": "https://www.mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+          "evidence": "official_service_page"
+        }
+      ],
+      "known_scope": [
+        "Synthetic Basic-scheme patient journey, denial case, transaction trace, failure tree, actor-control matrix and evidence request protocol are in repository",
+        "MOHAP medical complaint route excludes insurance and financial complaints"
+      ],
+      "next_actions": [
+        "Complete exact facility authority and current licence check",
+        "Resolve Basic CARE plan and branch network evidence",
+        "Confirm financial/insurance complaint route",
+        "Obtain authorised real case if available",
+        "Retest local control matrix against real evidence"
+      ],
+      "open_questions": [
+        "Actual insurer/TPA delegation",
+        "Current exact network roster",
+        "Real pre-authorisation and claim records",
+        "Correct insurance dispute forum"
+      ]
+    },
+    {
+      "id": "umm_al_quwain",
+      "name": "Umm Al Quwain",
+      "current_status": "partial_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "MOHAP for MOHAP-licensed facilities; verify each facility and public-provider governance",
+      "official_anchors": [
+        {
+          "name": "MOHAP facility licensing",
+          "url": "https://mohap.gov.ae/en/w/issue-a-health-facility-license",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP initial facility approval",
+          "url": "https://www.mohap.gov.ae/en/w/initial-approval-for-licensing-re-licensing-health-facility",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP medical complaints",
+          "url": "https://www.mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHRE Basic Scheme",
+          "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+          "evidence": "official_scheme_page"
+        }
+      ],
+      "known_scope": [
+        "MOHAP publishes an emirate representative contact for UAQ facility licensing processes",
+        "MOHRE Basic Scheme includes eligible Northern Emirates categories"
+      ],
+      "next_actions": [
+        "Build public/private provider inventory with licensing authority",
+        "Map insurance eligibility and plans",
+        "Validate facility branch and service access",
+        "Map clinical and insurance complaint pathways",
+        "Select a bounded access/referral case"
+      ],
+      "open_questions": [
+        "Current local public-provider governance",
+        "Exact insurance and network access",
+        "Digital health exchange",
+        "Real operational case and redress evidence"
+      ]
+    },
+    {
+      "id": "ras_al_khaimah",
+      "name": "Ras Al Khaimah",
+      "current_status": "partial_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "MOHAP for MOHAP-licensed facilities; verify each facility and public-provider governance",
+      "official_anchors": [
+        {
+          "name": "RAK Health Directory",
+          "url": "https://www.rak.ae/wps/portal/rak/home/residents/health/health-directory",
+          "evidence": "official_directory"
+        },
+        {
+          "name": "MOHAP facility licensing",
+          "url": "https://mohap.gov.ae/en/w/issue-a-health-facility-license",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP medical complaints",
+          "url": "https://www.mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHRE Basic Scheme",
+          "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+          "evidence": "official_scheme_page"
+        }
+      ],
+      "known_scope": [
+        "RAK Government publishes a health directory; directory presence does not prove current licence, service or insurance eligibility",
+        "MOHAP publishes a RAK representative contact for facility licensing"
+      ],
+      "next_actions": [
+        "Reconcile RAK directory with licensing authority records",
+        "Map insurance scheme eligibility and provider access",
+        "Trace referral and cross-emirate care",
+        "Map clinical versus insurance redress",
+        "Select a bounded patient access or authorisation case"
+      ],
+      "open_questions": [
+        "Current branch/service operating status",
+        "Plan-specific network acceptance",
+        "Digital data exchange",
+        "Real case and complaint evidence"
+      ]
+    },
+    {
+      "id": "fujairah",
+      "name": "Fujairah",
+      "current_status": "partial_mapping",
+      "pilot_status": "not_started",
+      "primary_local_authority": "MOHAP for MOHAP-licensed facilities; verify each facility and public-provider governance",
+      "official_anchors": [
+        {
+          "name": "Fujairah Government health facilities",
+          "url": "https://fujairah.ae/en/Pages/HealthFacilities.aspx",
+          "evidence": "official_directory"
+        },
+        {
+          "name": "MOHAP facility licensing",
+          "url": "https://mohap.gov.ae/en/w/issue-a-health-facility-license",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHAP medical complaints",
+          "url": "https://www.mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+          "evidence": "official_service_page"
+        },
+        {
+          "name": "MOHRE Basic Scheme",
+          "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-basic-health-insurance-scheme",
+          "evidence": "official_scheme_page"
+        }
+      ],
+      "known_scope": [
+        "Fujairah Government publishes health facility information; listing is a discovery source, not live licence or coverage proof",
+        "MOHAP publishes a Fujairah representative contact for facility licensing"
+      ],
+      "next_actions": [
+        "Validate public/private facility inventory and licensing",
+        "Map insurance eligibility and plan-specific network access",
+        "Trace referral and continuity including inter-emirate transport",
+        "Map issue-specific complaint and appeal routes",
+        "Select a bounded case"
+      ],
+      "open_questions": [
+        "Current facility and service availability",
+        "Exact network/branch acceptance",
+        "Digital exchange participation",
+        "Real case and patient redress evidence"
+      ]
+    }
+  ],
+  "national_research_tracks": [
+    "authority_and_jurisdiction",
+    "insurance_and_financing",
+    "provider_inventory_and_access",
+    "digital_health_and_data",
+    "patient_journey",
+    "redress_and_accountability",
+    "bounded_case_study",
+    "transaction_trace_and_control_testing",
+    "patient_outcomes_and_metrics"
+  ],
+  "scope_cautions": [
+    "Federal rules require explicit applicability check.",
+    "MOHAP medical complaints are not health insurance or financial complaints.",
+    "Facility directories do not prove current licence, operational status, plan participation or service eligibility.",
+    "Sharjah SHA insurance services must not be generalised to every resident or insurance policy.",
+    "Ajman synthetic pilot is a method test, not a real-world failure finding."
+  ]
+}
