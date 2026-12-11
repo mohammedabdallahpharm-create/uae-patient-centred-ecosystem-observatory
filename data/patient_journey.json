@@ -1,0 +1,309 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "version": "0.1",
+  "status": "foundational_research_framework",
+  "geography": "United Arab Emirates; emirate-specific validation required",
+  "organising_principle": "Patient need and outcome",
+  "stages": [
+    {
+      "id": "prevention",
+      "order": 1,
+      "name": "Prevention and wellbeing",
+      "patient_goal": "Maintain health and reduce avoidable risks",
+      "actors": [
+        "public_health_authorities",
+        "primary_care",
+        "employers_and_schools",
+        "pharmacies",
+        "laboratories",
+        "wellbeing_services"
+      ],
+      "handoffs": [
+        "health_information_to_preventive_service"
+      ],
+      "friction_to_validate": [
+        "awareness",
+        "affordability",
+        "geographic_access",
+        "language_and_digital_access"
+      ],
+      "candidate_metrics": [
+        "screening_uptake",
+        "preventive_follow_up",
+        "access_by_geography"
+      ]
+    },
+    {
+      "id": "awareness",
+      "order": 2,
+      "name": "Awareness and symptom recognition",
+      "patient_goal": "Understand a health concern and its urgency",
+      "actors": [
+        "patient_and_caregiver",
+        "public_health_information",
+        "telehealth",
+        "primary_care",
+        "pharmacy",
+        "emergency_services"
+      ],
+      "handoffs": [
+        "self_recognition_to_appropriate_care_channel"
+      ],
+      "friction_to_validate": [
+        "conflicting_information",
+        "delayed_escalation",
+        "unclear_navigation"
+      ],
+      "candidate_metrics": [
+        "time_to_first_appropriate_contact",
+        "avoidable_delay_where_measurable"
+      ]
+    },
+    {
+      "id": "navigation",
+      "order": 3,
+      "name": "Discovery and navigation",
+      "patient_goal": "Find an appropriate provider and service",
+      "actors": [
+        "provider_directories",
+        "clinics",
+        "hospitals",
+        "call_centres",
+        "digital_platforms",
+        "referral_networks",
+        "medical_travel_facilitators"
+      ],
+      "handoffs": [
+        "search_or_referral_to_appointment"
+      ],
+      "friction_to_validate": [
+        "incomplete_provider_information",
+        "appointment_availability",
+        "language",
+        "accessibility"
+      ],
+      "candidate_metrics": [
+        "time_to_appointment",
+        "search_to_appointment_conversion",
+        "abandonment"
+      ]
+    },
+    {
+      "id": "access_coverage",
+      "order": 4,
+      "name": "Access, eligibility and affordability",
+      "patient_goal": "Establish access, coverage and expected cost",
+      "actors": [
+        "insurer",
+        "tpa",
+        "employer_or_sponsor",
+        "provider_registration",
+        "government_programmes",
+        "payment_providers"
+      ],
+      "handoffs": [
+        "eligibility_network_referral_authorisation_or_self_pay"
+      ],
+      "friction_to_validate": [
+        "network_mismatch",
+        "unclear_benefits",
+        "authorisation_delay",
+        "unexpected_out_of_pocket_cost"
+      ],
+      "candidate_metrics": [
+        "eligibility_turnaround",
+        "authorisation_turnaround",
+        "estimate_to_final_bill_variance"
+      ]
+    },
+    {
+      "id": "assessment_diagnosis",
+      "order": 5,
+      "name": "Assessment and diagnosis",
+      "patient_goal": "Receive accurate clinical assessment and diagnosis",
+      "actors": [
+        "clinicians",
+        "hospitals_and_clinics",
+        "laboratories",
+        "imaging",
+        "diagnostic_suppliers",
+        "health_information_exchange"
+      ],
+      "handoffs": [
+        "consultation_to_test_to_result_to_interpretation"
+      ],
+      "friction_to_validate": [
+        "repeated_history_or_tests",
+        "result_delay",
+        "record_access",
+        "consent_and_privacy"
+      ],
+      "candidate_metrics": [
+        "time_to_diagnosis",
+        "test_turnaround",
+        "repeat_test_rate_with_context"
+      ]
+    },
+    {
+      "id": "care_planning",
+      "order": 6,
+      "name": "Care planning and shared decisions",
+      "patient_goal": "Understand options, risks, costs and next steps",
+      "actors": [
+        "patient_and_caregiver",
+        "clinician",
+        "multidisciplinary_team",
+        "insurer_or_tpa",
+        "pharmacist",
+        "financial_counselling"
+      ],
+      "handoffs": [
+        "recommendation_to_patient_decision_to_coverage_or_cost_confirmation"
+      ],
+      "friction_to_validate": [
+        "unclear_explanation",
+        "limited_shared_decision_making",
+        "benefit_restrictions",
+        "fragmented_cost_information"
+      ],
+      "candidate_metrics": [
+        "documented_informed_consent",
+        "patient_understanding",
+        "care_plan_completion"
+      ]
+    },
+    {
+      "id": "treatment",
+      "order": 7,
+      "name": "Treatment and care delivery",
+      "patient_goal": "Receive safe, timely, coordinated treatment",
+      "actors": [
+        "provider",
+        "clinical_team",
+        "nursing",
+        "pharmacy",
+        "pharmaceutical_supply_chain",
+        "medical_devices",
+        "insurer_or_tpa",
+        "payment_services"
+      ],
+      "handoffs": [
+        "treatment_order_to_service_medicine_or_device_to_monitoring_and_billing"
+      ],
+      "friction_to_validate": [
+        "medicine_or_device_availability",
+        "handoff_failure",
+        "billing_dispute",
+        "avoidable_delay"
+      ],
+      "candidate_metrics": [
+        "treatment_timeliness",
+        "medication_reconciliation",
+        "safety_events",
+        "claim_or_billing_resolution"
+      ]
+    },
+    {
+      "id": "recovery",
+      "order": 8,
+      "name": "Discharge, recovery and rehabilitation",
+      "patient_goal": "Recover safely and understand post-acute support",
+      "actors": [
+        "discharge_team",
+        "primary_care",
+        "home_healthcare",
+        "rehabilitation",
+        "pharmacy",
+        "transport",
+        "caregiver",
+        "insurer"
+      ],
+      "handoffs": [
+        "discharge_plan_to_home_or_rehabilitation_to_follow_up"
+      ],
+      "friction_to_validate": [
+        "incomplete_instructions",
+        "home_support_availability",
+        "transport_barriers",
+        "coverage_uncertainty"
+      ],
+      "candidate_metrics": [
+        "discharge_plan_completion",
+        "timely_follow_up",
+        "risk_adjusted_readmission"
+      ]
+    },
+    {
+      "id": "continuity",
+      "order": 9,
+      "name": "Follow-up and continuity",
+      "patient_goal": "Maintain coordinated ongoing care",
+      "actors": [
+        "primary_care",
+        "specialists",
+        "laboratories",
+        "pharmacy",
+        "digital_health",
+        "insurer",
+        "care_coordinators",
+        "patient_and_caregiver"
+      ],
+      "handoffs": [
+        "referral_result_or_reminder_to_next_service_and_updated_plan"
+      ],
+      "friction_to_validate": [
+        "lost_referrals",
+        "missing_results",
+        "duplicated_tests",
+        "medication_gaps"
+      ],
+      "candidate_metrics": [
+        "follow_up_completion",
+        "referral_closure",
+        "medication_continuity"
+      ]
+    },
+    {
+      "id": "outcomes",
+      "order": 10,
+      "name": "Long-term outcomes and learning",
+      "patient_goal": "Understand health outcomes and have experience inform improvement",
+      "actors": [
+        "patient",
+        "caregivers",
+        "providers",
+        "payers",
+        "public_health",
+        "regulators",
+        "quality_and_research_bodies"
+      ],
+      "handoffs": [
+        "outcome_and_experience_feedback_to_service_improvement"
+      ],
+      "friction_to_validate": [
+        "outcome_data_gaps",
+        "complaint_access",
+        "inequitable_outcomes",
+        "feedback_not_actioned"
+      ],
+      "candidate_metrics": [
+        "patient_reported_outcomes",
+        "patient_experience",
+        "chronic_disease_control",
+        "complaint_resolution",
+        "equity_gaps"
+      ]
+    }
+  ],
+  "cross_cutting_dimensions": [
+    "clinical_safety_and_quality",
+    "patient_rights_and_dignity",
+    "clarity_and_shared_decision_making",
+    "financial_protection",
+    "continuity",
+    "accessibility_and_equity",
+    "trust_and_accountability"
+  ],
+  "evidence_policy": "Friction items and metrics are research questions or candidate measures, not asserted UAE findings.",
+  "last_updated": "2026-12-11"
+}
