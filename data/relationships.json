@@ -1,19 +1,136 @@
 {
   "metadata": {
     "title": "Relationship candidate register",
-    "status": "conceptual_candidates",
-    "warning": "These are mapping prompts, not verified UAE operational integrations. Validate each candidate with primary evidence before upgrading its status."
+    "status": "mixed_conceptual_and_source_validated_relationships",
+    "warning": "A source-validated relationship establishes only the specific rule and jurisdiction stated. It does not prove a particular insurer-TPA contract, claim workflow, member entitlement, or universal UAE allocation of liability.",
+    "last_reviewed": "2026-12-11"
   },
   "relationships": [
-    {"id":"rel_001","from":"health_insurance","to":"healthcare_providers","type":"insurance-coverage","statement":"Coverage and provider-network arrangements may shape where and how a patient accesses care.","evidence_status":"hypothesis_to_validate","validation_question":"Which current official documents or contracts establish the relevant coverage and network rules, and for which emirate/product?"},
-    {"id":"rel_002","from":"health_insurance","to":"third_party_administration","type":"claims-administration","statement":"An insurer may use a TPA for defined administration or claims functions.","evidence_status":"hypothesis_to_validate","validation_question":"Is the delegation documented, and what functions and responsibilities are included?"},
-    {"id":"rel_003","from":"healthcare_providers","to":"diagnostics_laboratories","type":"referral-or-service-delivery","statement":"A care pathway may include laboratory testing.","evidence_status":"conceptual","validation_question":"Identify the actual provider relationship or referral pathway and supporting source."},
-    {"id":"rel_004","from":"healthcare_providers","to":"medical_imaging","type":"referral-or-service-delivery","statement":"A care pathway may include diagnostic imaging.","evidence_status":"conceptual","validation_question":"Identify the actual referral, service, or contractual arrangement."},
-    {"id":"rel_005","from":"healthcare_providers","to":"pharmacies","type":"medication-and-dispensing","statement":"Treatment may require medicines supplied or dispensed through pharmacy services.","evidence_status":"conceptual","validation_question":"Document the relevant prescribing, dispensing, and payment pathway."},
-    {"id":"rel_006","from":"digital_health_data","to":"healthcare_providers","type":"data-exchange","statement":"Digital health infrastructure may support exchange or access to patient information.","evidence_status":"hypothesis_to_validate","validation_question":"What official technical or regulatory source documents the system, participants, data scope, and permitted use?"},
-    {"id":"rel_007","from":"medical_tourism","to":"transport_travel","type":"patient-navigation","statement":"Cross-border treatment may require travel planning and transport.","evidence_status":"conceptual","validation_question":"Which services are documented in the patient pathway, and who provides them?"},
-    {"id":"rel_008","from":"medical_tourism","to":"hospitality_accommodation","type":"patient-support","statement":"Some visiting patients and caregivers may require accommodation.","evidence_status":"conceptual","validation_question":"Find documented patient-support arrangements; do not assume a formal partnership."},
-    {"id":"rel_009","from":"healthcare_providers","to":"home_health_rehabilitation","type":"continuity-of-care","statement":"Some patients may transition from facility-based care to home care or rehabilitation.","evidence_status":"conceptual","validation_question":"Identify documented discharge, referral, or continuity pathways."},
-    {"id":"rel_010","from":"logistics_supply_chain","to":"pharmaceuticals_life_sciences","type":"supply","statement":"Medicine availability depends on supply-chain activities.","evidence_status":"conceptual","validation_question":"Validate the relevant supply-chain stages, entities, and regulatory requirements."}
+    {
+      "id": "rel_001",
+      "from": "health_insurance",
+      "to": "healthcare_providers",
+      "type": "insurance-coverage",
+      "statement": "Insurers contract with healthcare providers and remain responsible for processing insurance claims under the applicable policy and law; exact patient access still depends on policy, network, branch, service and jurisdiction.",
+      "evidence_status": "documented_framework_jurisdiction_specific",
+      "validation_question": "Confirm the member policy, provider contract/network, exact branch and service, and applicable emirate rules.",
+      "source_ids": [
+        "CBUAE-FDL-48-2023-ARTICLE-101",
+        "DOH-ABU-DHABI-HEALTH-INSURANCE-LEGISLATION-BOOK2"
+      ]
+    },
+    {
+      "id": "rel_002",
+      "from": "health_insurance",
+      "to": "third_party_administration",
+      "type": "claims-administration",
+      "statement": "A licensed health-insurance TPA may perform defined administration functions for an insurer, including claims settlement/payment on the insurer's behalf and provider-network functions; the specific delegated authority and workflow depend on the applicable rules and agreement.",
+      "evidence_status": "documented_regulatory_scope_contract_dependent",
+      "validation_question": "Identify the TPA, licence/jurisdiction, insurer agreement, delegated functions, decision authority, payment chain and member-facing complaint route.",
+      "source_ids": [
+        "CBUAE-TPA-INSTRUCTIONS-IA-BOD-RES-9-2011",
+        "DHA-2026-BROKER-GUIDELINES-TPA-DEFINITION",
+        "DOH-ABU-DHABI-HEALTH-INSURANCE-LEGISLATION-BOOK2"
+      ]
+    },
+    {
+      "id": "rel_003",
+      "from": "healthcare_providers",
+      "to": "diagnostics_laboratories",
+      "type": "referral-or-service-delivery",
+      "statement": "A care pathway may include laboratory testing.",
+      "evidence_status": "conceptual",
+      "validation_question": "Identify the actual provider relationship or referral pathway and supporting source."
+    },
+    {
+      "id": "rel_004",
+      "from": "healthcare_providers",
+      "to": "medical_imaging",
+      "type": "referral-or-service-delivery",
+      "statement": "A care pathway may include diagnostic imaging.",
+      "evidence_status": "conceptual",
+      "validation_question": "Identify the actual referral, service, or contractual arrangement."
+    },
+    {
+      "id": "rel_005",
+      "from": "healthcare_providers",
+      "to": "pharmacies",
+      "type": "medication-and-dispensing",
+      "statement": "Treatment may require medicines supplied or dispensed through pharmacy services.",
+      "evidence_status": "conceptual",
+      "validation_question": "Document the relevant prescribing, dispensing, and payment pathway."
+    },
+    {
+      "id": "rel_006",
+      "from": "digital_health_data",
+      "to": "healthcare_providers",
+      "type": "data-exchange",
+      "statement": "Digital health infrastructure may support exchange or access to patient information.",
+      "evidence_status": "hypothesis_to_validate",
+      "validation_question": "What official technical or regulatory source documents the system, participants, data scope, and permitted use?"
+    },
+    {
+      "id": "rel_007",
+      "from": "medical_tourism",
+      "to": "transport_travel",
+      "type": "patient-navigation",
+      "statement": "Cross-border treatment may require travel planning and transport.",
+      "evidence_status": "conceptual",
+      "validation_question": "Which services are documented in the patient pathway, and who provides them?"
+    },
+    {
+      "id": "rel_008",
+      "from": "medical_tourism",
+      "to": "hospitality_accommodation",
+      "type": "patient-support",
+      "statement": "Some visiting patients and caregivers may require accommodation.",
+      "evidence_status": "conceptual",
+      "validation_question": "Find documented patient-support arrangements; do not assume a formal partnership."
+    },
+    {
+      "id": "rel_009",
+      "from": "healthcare_providers",
+      "to": "home_health_rehabilitation",
+      "type": "continuity-of-care",
+      "statement": "Some patients may transition from facility-based care to home care or rehabilitation.",
+      "evidence_status": "conceptual",
+      "validation_question": "Identify documented discharge, referral, or continuity pathways."
+    },
+    {
+      "id": "rel_010",
+      "from": "logistics_supply_chain",
+      "to": "pharmaceuticals_life_sciences",
+      "type": "supply",
+      "statement": "Medicine availability depends on supply-chain activities.",
+      "evidence_status": "conceptual",
+      "validation_question": "Validate the relevant supply-chain stages, entities, and regulatory requirements."
+    },
+    {
+      "id": "rel_011",
+      "from": "employer_or_sponsor",
+      "to": "health_insurance",
+      "type": "mandatory-enrolment-and-premium",
+      "statement": "Employer/sponsor obligations to arrange and fund health cover are defined by the applicable emirate/federal scheme; this is distinct from adjudicating an individual claim.",
+      "evidence_status": "documented_jurisdiction_specific",
+      "validation_question": "Which employment/residency category, emirate, scheme and effective-date rules govern this member?",
+      "source_ids": [
+        "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+        "DOH-ABU-DHABI-HEALTH-INSURANCE-LEGISLATION-BOOK2"
+      ]
+    },
+    {
+      "id": "rel_012",
+      "from": "insurance_regulator",
+      "to": "insurer_and_tpa",
+      "type": "licensing-supervision-and-complaints",
+      "statement": "Regulatory oversight and complaint routes depend on the entity's licence and the applicable federal/emirate framework; a medical-practice complaint is not interchangeable with an insurance claim dispute.",
+      "evidence_status": "documented_jurisdiction_specific",
+      "validation_question": "Verify the insurer/TPA licence, emirate scope, complaint subject and competent external review body.",
+      "source_ids": [
+        "CBUAE-TPA-INSTRUCTIONS-IA-BOD-RES-9-2011",
+        "DHA-HEALTH-INSURANCE-PERMIT-SERVICES",
+        "CBUAE-FDL-48-2023-ARTICLE-101"
+      ]
+    }
   ]
 }
