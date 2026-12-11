@@ -45,9 +45,9 @@ This is an analytical responsibility map, not a universal RACI assignment. A rea
 
 ### Federal insurance claims rule
 
-Federal Decree-Law No. 6 of 2025, Article 148 of Federal Decree-Law No. 6 of 2025 says the **Company** processes insurance claims and must state in writing the reasons for whole or partial rejection. It also identifies the Banking and Insurance Dispute Settlement Unit route under its approved procedures.
+Article 148(3)–(4) of Federal Decree-Law No. 6 of 2025 requires banks and insurance companies to decide customer complaints/claims, provide written reasons for whole or partial rejection, and provides for dispute escalation under the law and established procedures.
 
-Source: https://rulebook.centralbank.ae/en/rulebook/federal-decree-law-no-48-2023-regulating-insurance-activities
+Source: https://rulebook.centralbank.ae/en/rulebook/article-148-protection-customers-licensed-financial-institutions
 
 ### CBUAE-hosted TPA instructions
 
