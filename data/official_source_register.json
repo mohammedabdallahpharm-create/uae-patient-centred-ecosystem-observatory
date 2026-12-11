@@ -470,6 +470,55 @@
       "limitations": [
         "Provider portfolio does not replace regulator licence verification."
       ]
+    },
+    {
+      "source_id": "MOHAP-MEDICAL-FACILITIES-DIRECTORY",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Medical Facilities Directory",
+      "url": "https://mohap.gov.ae/en/about-us/medical-facilities-directory",
+      "source_type": "official_dynamic_facility_directory",
+      "geography": "UAE; includes Northern Emirates",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "facility_name_and_category_discovery",
+        "emirate_filtering",
+        "specialty_discovery"
+      ],
+      "limitations": [
+        "Broad directory includes pharmacies and other health-related establishments; listing alone does not prove current licence, active operation or insurance network participation."
+      ]
+    },
+    {
+      "source_id": "MOHAP-FINAL-FACILITY-LICENSING",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Final Approval for Licensing / Re-licensing Health Facility",
+      "url": "https://mohap.gov.ae/en/w/final-approval-for-licensing-re-licensing-health-facility",
+      "source_type": "official_regulatory_service_page",
+      "geography": "MOHAP licensing service; confirm exact emirate and facility-category scope",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "final_health_facility_licence_process",
+        "Riayati_registration_evidence_for_relicensing"
+      ],
+      "limitations": [
+        "Riayati registration is listed as a required document for re-licensing; this does not prove universal current connectivity or complete clinical data availability."
+      ]
+    },
+    {
+      "source_id": "MOHAP-RIAYATI-PILOT-SNAPSHOT-2026-12-11",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Riayati Connected Facilities — dated pilot review",
+      "url": "https://mohap.gov.ae/en/riayati/connected-facilities",
+      "source_type": "official_dynamic_facility_directory_snapshot",
+      "geography": "Fujairah, Umm Al Quwain and Sharjah pilot records",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "facility_specific_Riayati_directory_matches",
+        "displayed_clinical_data_domain_availability"
+      ],
+      "limitations": [
+        "Dynamic directory; captures six displayed records only and is not a complete export. Recheck exact names, branch and emirate before operational use."
+      ]
     }
   ]
 }
