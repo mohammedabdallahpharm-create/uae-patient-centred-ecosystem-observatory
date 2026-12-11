@@ -227,9 +227,9 @@
   "jurisdiction_notes": [
     {
       "jurisdiction": "Federal insurance framework",
-      "rule": "Federal Decree-Law 48/2023 Article 101 assigns claim processing to the Company and requires written reasons for whole/partial rejection; disputes may be referred to the Banking and Insurance Dispute Settlement Unit under approved procedures.",
-      "status": "official_federal_source",
-      "caution": "Confirm current consolidated law and applicable CBUAE instructions for the specific issue."
+      "rule": "Federal Decree-Law No. 6 of 2025, Article 148(3)-(4), requires banks and insurance companies to decide customer complaints/claims, give written reasons for whole or partial rejection, and provides for dispute escalation under the law and established procedures.",
+      "status": "official_federal_current",
+      "caution": "Federal Decree-Law No. 48 of 2023 is repealed. Article 148 is a customer-protection and complaint/claim decision anchor; apply current implementing procedures and confirm exact complaint eligibility."
     },
     {
       "jurisdiction": "CBUAE TPA instructions",
@@ -286,7 +286,7 @@
     "No real claim file, denial letter, member complaint or payment reconciliation reviewed."
   ],
   "source_ids": [
-    "CBUAE-FDL-48-2023-ARTICLE-101",
+    "CBUAE-FDL-6-2025-ARTICLE-148",
     "CBUAE-TPA-INSTRUCTIONS-IA-BOD-RES-9-2011",
     "CBUAE-TPA-INSTRUCTIONS-PAGE-2026",
     "DHA-2026-BROKER-GUIDELINES-TPA-DEFINITION",
