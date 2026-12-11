@@ -1,0 +1,137 @@
+{
+  "version": "0.1",
+  "review_date": "2026-12-11",
+  "research_grouping": {
+    "name": "Northern Emirates / federal service footprint",
+    "emirates": [
+      "Sharjah",
+      "Ajman",
+      "Umm Al Quwain",
+      "Ras Al Khaimah",
+      "Fujairah"
+    ],
+    "caveat": "Research grouping only; not a claim of identical governance, coverage, or patient pathways."
+  },
+  "comparisons": [
+    {
+      "emirate": "Abu Dhabi",
+      "health_authority": "Department of Health — Abu Dhabi",
+      "insurance_route": "DoH-regulated programmes; official complaint service covers Thiqa, Basic, Enhanced and Aounak",
+      "health_information_exchange": "Malaffi; DoH describes integration with Riayati and NABIDH",
+      "patient_access_anchor": "Provider and payer-specific access; verify current policy, network, referrals and authorisations",
+      "documented_evidence": [
+        "DoH Malaffi platform page",
+        "DoH health insurance complaint service"
+      ],
+      "unknowns": [
+        "Facility and data-domain coverage for each patient case",
+        "Current policy-level referral and authorisation rules",
+        "Cross-emirate operational record access"
+      ]
+    },
+    {
+      "emirate": "Dubai",
+      "health_authority": "Dubai Health Authority",
+      "insurance_route": "DHA Health Insurance Permit Services cover insurers, brokers, TPAs and healthcare providers; Dubai Law No. 11 of 2013 is emirate-specific",
+      "health_information_exchange": "NABIDH; DHA has published EMR integration circulars and information-sharing policies",
+      "patient_access_anchor": "Policy/network-specific; some programme materials describe primary-care and referral pathways",
+      "documented_evidence": [
+        "DHA health insurance permit services",
+        "DHA NABIDH platform",
+        "DHA circular dated 2025-05-26",
+        "DHA health information sharing policy effective 2024-11-10"
+      ],
+      "unknowns": [
+        "Current individual policy rules and exclusions",
+        "Out-of-network and cross-emirate processes",
+        "Patient-specific complaint escalation"
+      ]
+    },
+    {
+      "emirate": "Northern Emirates / federal footprint",
+      "health_authority": "MoHAP, Emirates Health Services and relevant local authorities; facility-level remit must be mapped",
+      "insurance_route": "Must be verified by emirate, payer, policy, employer/sponsor and provider; do not apply Dubai or Abu Dhabi rules by default",
+      "health_information_exchange": "Riayati is the national unified medical record programme; verify participation and available data for each facility",
+      "patient_access_anchor": "EHS offers booking for its own primary healthcare centres and hospitals; specialised outpatient appointments require referral",
+      "documented_evidence": [
+        "EHS Book a Medical Appointment service"
+      ],
+      "unknowns": [
+        "Facility-level regulator and operator map for each emirate",
+        "Insurance rules and complaint authority by case",
+        "Facility participation and patient record access in HIEs",
+        "Private provider access and referral workflows"
+      ]
+    }
+  ],
+  "cross_emirate_handoffs": [
+    {
+      "id": "discovery_to_provider",
+      "handoff": "Patient to provider discovery",
+      "friction_to_validate": "Service or provider availability may differ by emirate",
+      "evidence_required": [
+        "official facility directory",
+        "service eligibility",
+        "location and scope"
+      ]
+    },
+    {
+      "id": "provider_to_payer",
+      "handoff": "Provider to insurer or TPA",
+      "friction_to_validate": "Network, benefit, referral or authorisation uncertainty",
+      "evidence_required": [
+        "current policy wording",
+        "network directory",
+        "authorisation rules"
+      ]
+    },
+    {
+      "id": "record_exchange",
+      "handoff": "Provider to HIE / record exchange",
+      "friction_to_validate": "Clinical context may be unavailable during transfer",
+      "evidence_required": [
+        "HIE participation list",
+        "data domains",
+        "consent policy",
+        "workflow evidence"
+      ]
+    },
+    {
+      "id": "complaint_redress",
+      "handoff": "Patient to complaint authority",
+      "friction_to_validate": "Patient may approach an authority without jurisdiction",
+      "evidence_required": [
+        "current complaint criteria",
+        "regulator channel",
+        "appeal route"
+      ]
+    },
+    {
+      "id": "post_acute",
+      "handoff": "Provider to post-acute service",
+      "friction_to_validate": "Discharge plan may not continue across payer or emirate boundaries",
+      "evidence_required": [
+        "referral protocol",
+        "coverage",
+        "provider capacity",
+        "follow-up evidence"
+      ]
+    }
+  ],
+  "evidence_labels": [
+    "documented",
+    "corroborated",
+    "inference",
+    "hypothesis",
+    "unknown",
+    "disputed"
+  ],
+  "rule": "All friction items are validation questions, not confirmed system failures. No emirate-level rule is generalised to another emirate.",
+  "next_validation": [
+    "facility-level authority matrix for five Northern Emirates",
+    "current insurance rules by patient/policy context",
+    "complaint routes",
+    "Malaffi-NABIDH-Riayati patient record access and consent",
+    "six pathway case studies"
+  ]
+}
