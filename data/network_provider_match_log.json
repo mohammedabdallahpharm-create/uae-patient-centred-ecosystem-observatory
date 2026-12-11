@@ -3,32 +3,51 @@
   "last_reviewed": "2026-12-11",
   "purpose": "Record source-specific provider matches without treating a secondary list or an absent match as contractual coverage.",
   "network_identity_conflict": {
-    "issue": "WHI official sources currently disagree on the network label attached to the Basic Plan.",
-    "official_portal_page": {
+    "issue": "The current WHI landing page displays DUBAICARE-N5 NE RESTRICTED NETWORK for both plans, but the plan-specific linked Tables of Benefits distinguish the products.",
+    "basic_plan_authoritative_plan_document": {
+      "network": "Dubai Care - Care Network - Northern Emirates",
+      "outpatient": "restricted to clinics",
+      "url": "https://whi.ae/pdf/Basic-Plan-TOB.pdf"
+    },
+    "enhanced_plan_authoritative_plan_document": {
+      "network": "DubaiCare N5 NE Restricted",
+      "outpatient": "restricted to clinics",
+      "url": "https://whi.ae/pdf/Enhanced-Plan-TOB.pdf"
+    },
+    "portal_display": {
       "label": "DUBAICARE-N5 NE RESTRICTED NETWORK",
       "url": "https://whi.ae/",
-      "observed_on": "2026-12-11"
+      "observed_on": "2026-12-11",
+      "issue": "Same label appears under both plans, inconsistent with Basic-specific TOB."
     },
-    "official_basic_table_of_benefits": {
-      "label": "Dubai Care - Care Network - Northern Emirates",
-      "url": "https://whi.ae/pdf/Basic-Plan-TOB.pdf",
-      "observed_on": "2026-12-11"
-    },
-    "official_user_manual": {
-      "basic_label": "DubaiCare - CARE Network",
+    "user_manual": {
+      "basic_label": "DubaiCare - CARE Network - Northern Emirates",
       "enhanced_label": "DubaiCare N5 NE Restricted",
-      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf",
-      "observed_on": "2026-12-11"
+      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf"
     },
-    "portal_download_link": {
+    "portal_linked_provider_workbook": {
       "label": "NE RESTRICTED Network List (updated March)",
       "url": "https://whi.ae/exl/NE%20RESTRICTED%20Network%20List%20%28updated%20March%29.xlsx",
-      "retrieval_status": "link identified; file could not be retrieved in this pass",
+      "retrieval_status": "not_retrieved",
       "date_year_not_stated": true
     },
-    "resolution": "Do not assume the Basic Plan is CARE or N5 from the public pages alone. Require current written confirmation from WHI/DubaiCare or the issued member certificate before classifying a Basic Plan provider."
+    "conclusion": "Use plan-specific linked TOB for product mapping: Basic=CARE Northern Emirates; Enhanced=N5 NE Restricted. Flag the landing-page label as a website content inconsistency. Exact member certificates and current provider confirmation remain necessary."
   },
   "sources": [
+    {
+      "source_id": "WHI-ENHANCED-TOB",
+      "type": "official_plan_specific_table_of_benefits",
+      "url": "https://whi.ae/pdf/Enhanced-Plan-TOB.pdf",
+      "finding": "Enhanced Plan DubaiCare N5 NE Restricted network",
+      "limitation": "Plan document is not a named provider list."
+    },
+    {
+      "source_id": "WHI-BASIC-TOB",
+      "type": "official_plan_specific_table_of_benefits",
+      "url": "https://whi.ae/pdf/Basic-Plan-TOB.pdf",
+      "finding": "Basic Plan CARE Network — Northern Emirates",
+      "limitation": "Plan document is not a named provider list."
+    },
     {
       "source_id": "WHI-PORTAL-NE-RESTRICTED-XLSX",
       "type": "official_portal_link",
@@ -49,7 +68,8 @@
         "Not hosted by WHI/DubaiCare",
         "Publication/effective date not established",
         "Current contractual status not established",
-        "OP/IP eligibility markers may be ambiguous in extracted text"
+        "OP/IP eligibility markers may be ambiguous in extracted text",
+        "This N5 list is relevant to Enhanced-plan discovery only; it must not be applied to Basic CARE."
       ]
     }
   ],
@@ -61,7 +81,8 @@
       "match_status": "not_found_in_source",
       "evidence": "No exact match for AL BIDYA in reviewed copy.",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
-      "interpretation": "Does not prove out-of-network."
+      "interpretation": "Does not prove out-of-network.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     },
     {
       "facility": "Al Faseel / Al faseel family health",
@@ -70,7 +91,8 @@
       "match_status": "not_found_in_source",
       "evidence": "No exact match for AL FASEEL in reviewed copy.",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
-      "interpretation": "Does not prove out-of-network."
+      "interpretation": "Does not prove out-of-network.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     },
     {
       "facility": "Al Halah / Al halah health center",
@@ -79,7 +101,8 @@
       "match_status": "not_found_in_source",
       "evidence": "No exact match for AL HALAH in reviewed copy.",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
-      "interpretation": "Does not prove out-of-network."
+      "interpretation": "Does not prove out-of-network.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     },
     {
       "facility": "Care for you medical centre",
@@ -88,7 +111,8 @@
       "match_status": "not_found_in_source",
       "evidence": "No exact match for CARE FOR YOU in reviewed copy.",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
-      "interpretation": "Does not prove out-of-network."
+      "interpretation": "Does not prove out-of-network.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     },
     {
       "facility": "Crystal family dental care llc",
@@ -97,7 +121,8 @@
       "match_status": "not_found_in_source",
       "evidence": "No exact match for CRYSTAL FAMILY in reviewed copy.",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
-      "interpretation": "Does not prove out-of-network."
+      "interpretation": "Does not prove out-of-network.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     },
     {
       "facility": "Aster al suwaihat medical center",
@@ -111,7 +136,8 @@
       "address_as_extracted": "Hamdan Center, 1st Floor, Qassimi Hospital, Wasit Street, Al Abar, Halwan Suburb, Sharjah",
       "source_id": "DUBAICARE-N5-SECONDARY-COPY",
       "evidence": "Exact listed name and provider code appear in the secondary copy; current branch and OP/IP marker need confirmation.",
-      "interpretation": "Useful lead, not verified coverage."
+      "interpretation": "Useful lead, not verified coverage.",
+      "applies_to": "Enhanced Plan only for purposes of this pilot; do not infer Basic Plan participation."
     }
   ],
   "rules": [
