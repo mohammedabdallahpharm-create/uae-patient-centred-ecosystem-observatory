@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility. Named facility registry sources added; historical snapshots and discovery leads remain separate from current licensing and operational verification. Additional WHI/DubaiCare member-access sources reviewed: provider discovery is documented through the logged-in DubaiCare app; the WHI establishment portal is account/OTP-gated. These do not replace a dated named CARE provider list. Ajman provider-level pilot added: MOHAP directory listing and eSanad secondary network profile are kept as separate evidence layers; neither establishes Basic CARE acceptance. A further WHI network-identity conflict was verified on the current public landing page: N5 is displayed under both Basic and Enhanced, while the Basic TOB and English User Manual distinguish Basic CARE from Enhanced N5. The linked network workbook resolves to an XLSX URL but could not be retrieved; its plan applicability and effective date remain unknown. A clarification request is drafted in the evidence-gap report but has not been sent. Patient financial journey module added: federal CBUAE claims-denial written-reason anchor, Sanadak insurance-consumer eligibility and process, Dubai DHIC complaint guideline, Abu Dhabi DoH insurance complaint service, and MOHAP Northern Emirates medical-complaint boundary are recorded separately. These routes are not interchangeable and do not establish a universal complaint pathway for every insurer or TPA.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -811,6 +811,114 @@
         "Current page displays N5 NE Restricted under both Basic and Enhanced, conflicting with the Basic Plan TOB and WHI User Manual.",
         "The page display alone does not establish the legally applicable network for an issued Basic policy.",
         "The linked XLSX provider workbook could not be retrieved; its contents, plan applicability and effective date remain unverified."
+      ]
+    },
+    {
+      "source_id": "CBUAE-INSURANCE-CLAIMS-ARTICLE-110",
+      "publisher": "Central Bank of the UAE",
+      "title": "CBUAE Rulebook — Insurance Claims and Disputes, Article 110",
+      "url": "https://rulebook.centralbank.ae/en/entiresection/6089",
+      "source_type": "official_regulatory_rulebook",
+      "geography": "Federal UAE",
+      "supports": [
+        "written_reasons_for_full_or_partial_claim_denial",
+        "written_complaint_and_insurance_dispute_escalation"
+      ],
+      "limitations": [
+        "Check current consolidated legislation and applicability to the exact insurer and policy."
+      ]
+    },
+    {
+      "source_id": "SANADAK-ELIGIBILITY",
+      "publisher": "Sanadak",
+      "title": "Complaint Eligibility",
+      "url": "https://www.sanadak.gov.ae/en/make-a-complaint/complaint-eligibility",
+      "source_type": "official_ombudsman_guidance",
+      "geography": "UAE; CBUAE-licensed insurance companies and licensed financial institutions",
+      "supports": [
+        "internal_complaint_first",
+        "15_calendar_day_eligibility_condition",
+        "insurance_complaint_eligibility"
+      ],
+      "limitations": [
+        "Eligibility criteria apply; not every TPA or provider dispute is automatically in scope."
+      ]
+    },
+    {
+      "source_id": "SANADAK-SUBMISSION",
+      "publisher": "Sanadak",
+      "title": "Complaint Submission Process",
+      "url": "https://www.sanadak.gov.ae/en/make-a-complaint/complaint-submission-process",
+      "source_type": "official_ombudsman_guidance",
+      "geography": "UAE",
+      "supports": [
+        "complaint_submission_steps",
+        "supporting_documents",
+        "complaint_tracking"
+      ],
+      "limitations": [
+        "Confirm current eligibility and entity licensing before using the route."
+      ]
+    },
+    {
+      "source_id": "SANADAK-WHAT-TO-EXPECT",
+      "publisher": "Sanadak",
+      "title": "What to Expect",
+      "url": "https://www.sanadak.gov.ae/en/what-to-expect/",
+      "source_type": "official_ombudsman_guidance",
+      "geography": "UAE",
+      "supports": [
+        "insurance_company_response_process",
+        "appeal_to_insurance_dispute_resolution_committee"
+      ],
+      "limitations": [
+        "Published process does not guarantee an outcome or immediate continuity of care."
+      ]
+    },
+    {
+      "source_id": "DHA-DUBAI-INSURANCE-COMPLAINTS-2025",
+      "publisher": "Dubai Health Authority / ISAHd",
+      "title": "Dubai Health Insurance Complaints Management Guidelines PD-04-2025",
+      "url": "https://www.isahd.ae/content/docs/PD-04-2025%20Insurance%20Complaints%20Management.pdf",
+      "source_type": "official_regulatory_guideline",
+      "geography": "Dubai",
+      "supports": [
+        "DHIC_complaint_jurisdiction",
+        "beneficiary_complaint_channels",
+        "denial_and_claim_rejection_categories"
+      ],
+      "limitations": [
+        "Dubai-specific; do not apply to Abu Dhabi or Northern Emirates by default."
+      ]
+    },
+    {
+      "source_id": "DOH-ABU-DHABI-HEALTH-INSURANCE-COMPLAINT",
+      "publisher": "Department of Health Abu Dhabi",
+      "title": "Request for Submitting Health Insurance Complaint",
+      "url": "https://www.doh.gov.ae/en/Request-For-Submitting-Health-Insurance-Complaint",
+      "source_type": "official_service_page",
+      "geography": "Abu Dhabi; specified programmes and DoH-approved policies",
+      "supports": [
+        "health_insurance_complaint_process",
+        "required_rejection_letter_and_member_documents"
+      ],
+      "limitations": [
+        "Abu Dhabi-specific; service eligibility and policy scope must be checked."
+      ]
+    },
+    {
+      "source_id": "MOHAP-MEDICAL-COMPLAINTS",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Complaints about private health and pharmaceutical facilities and their medical staff",
+      "url": "https://mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+      "source_type": "official_service_page",
+      "geography": "MOHAP-licensed private facilities in Northern Emirates; Dubai and Abu Dhabi referred to relevant authorities",
+      "supports": [
+        "medical_complaint_scope",
+        "exclusion_of_financial_and_insurance_matters"
+      ],
+      "limitations": [
+        "Medical complaint route only; not a health-insurance claim or financial dispute route."
       ]
     }
   ]
