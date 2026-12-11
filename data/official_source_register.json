@@ -1,6 +1,6 @@
 {
   "last_reviewed": "2026-12-11",
-  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence.",
+  "note": "Initial official-source anchors identified through source discovery. Verify each page/document, publication date, scope, and current status before making detailed claims. Search snippets are not evidence. Facility-level authority map sources added; published service scope does not prove universal coverage or individual eligibility.",
   "sources": [
     {
       "source_id": "UAE-GOV-PATIENT-RIGHTS",
@@ -253,6 +253,89 @@
       ],
       "limitations": [
         "Applies to EHS facilities only; not a universal rule for private or local-government providers."
+      ]
+    },
+    {
+      "source_id": "MOHAP-FACILITY-LICENSING",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Initial and final approval for licensing/re-licensing health facilities",
+      "url": "https://www.mohap.gov.ae/en/w/initial-approval-for-licensing-re-licensing-health-facility",
+      "source_type": "official_regulatory_service_page",
+      "geography": "Northern Emirates; MOHAP lists representative offices for all five",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "facility_initial_approval",
+        "representative_office_by_emirate",
+        "facility_final_licensing"
+      ],
+      "limitations": [
+        "Confirm licence issuer and any local approvals for each facility category and location."
+      ]
+    },
+    {
+      "source_id": "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+      "publisher": "Ministry of Health and Prevention",
+      "title": "Complaints about private health and pharmaceutical facilities and their medical staff",
+      "url": "https://mohap.gov.ae/en/w/complaints-about-private-health-and-pharmaceutical-facilities-and-their-medical-staff",
+      "source_type": "official_patient_service_page",
+      "geography": "MOHAP-licensed private facilities in Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "medical_complaint_route",
+        "MOHAP_private_facility_scope",
+        "medical_vs_insurance_complaint_distinction"
+      ],
+      "limitations": [
+        "Does not handle financial or insurance matters; applies only to MOHAP-licensed private facilities."
+      ]
+    },
+    {
+      "source_id": "SHA-FACILITY-LICENSING",
+      "publisher": "Sharjah Health Authority",
+      "title": "Health regulation services — initial approval and permanent facility licence",
+      "url": "https://sha.shj.ae/services-en.html",
+      "source_type": "official_emirate_regulatory_service_page",
+      "geography": "Sharjah",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "facility_initial_approval",
+        "permanent_facility_licensing",
+        "inspection_and_compliance"
+      ],
+      "limitations": [
+        "Exact division with MOHAP requires facility-category and location-specific confirmation."
+      ]
+    },
+    {
+      "source_id": "EHS-FACILITY-FOOTPRINT",
+      "publisher": "Emirates Health Services",
+      "title": "EHS service locations and facility listings",
+      "url": "https://www.ehs.gov.ae/",
+      "source_type": "official_public_provider_service_information",
+      "geography": "EHS facilities across the UAE, including all five Northern Emirates",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "EHS_public_service_footprint",
+        "named_EHS_locations"
+      ],
+      "limitations": [
+        "Does not constitute a complete directory of all public or private providers."
+      ]
+    },
+    {
+      "source_id": "FUJAIRAH-HEALTH-FACILITIES",
+      "publisher": "Fujairah Government",
+      "title": "Health Facilities",
+      "url": "https://fujairah.ae/en/Pages/HealthFacilities.aspx",
+      "source_type": "official_emirate_government_directory",
+      "geography": "Fujairah",
+      "last_reviewed": "2026-12-11",
+      "supports": [
+        "Fujairah_health_facility_directory",
+        "facility_category_discovery"
+      ],
+      "limitations": [
+        "Directory does not establish regulator, operator or current licence status for every facility."
       ]
     }
   ]
