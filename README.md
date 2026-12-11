@@ -285,3 +285,15 @@ A bounded pilot protocol now examines whether relevant prior clinical informatio
 - [Structured Abu Dhabi pilot data](data/abu_dhabi_malaffi_diagnostic_continuity_pilot.json)
 
 The pilot tests data availability, clinician access and documented consideration, test decisions, missing-data exceptions, result follow-up and patient communication. Clinical appropriateness requires qualified review. No identifiable patient data may be placed in the public repository.
+
+
+## Abu Dhabi Pilot — Provider Screening and Synthetic Walkthrough
+
+The Abu Dhabi pilot now has a desk-screened shortlist (not selected or contacted) and a three-scenario synthetic transaction walkthrough. Candidate names appear on the DoH primary-care discovery list; branch licence, service capability, active Malaffi participation, data transmission and provider permission remain unverified.
+
+- [Provider screening register](docs/abu-dhabi-provider-screening-register.md)
+- [Structured provider screening data](data/abu_dhabi_provider_screening_register.json)
+- [Synthetic transaction walkthrough](docs/abu-dhabi-synthetic-transaction-walkthrough.md)
+- [Structured synthetic event traces](data/abu_dhabi_synthetic_transaction_walkthrough.json)
+
+The synthetic scenarios distinguish prior data visible and considered, data not visible with an exception route, and access confirmed while specific dataset availability remains unconfirmed. All patient tokens and events are fictional. No live Malaffi access, patient records, provider audit or performance finding is claimed.
