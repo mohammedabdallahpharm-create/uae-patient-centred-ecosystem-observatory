@@ -111,3 +111,15 @@ The authority map has been extended into a named, source-linked facility invento
 Important: the EHS list is a historical November 2024 snapshot, not a live December 2026 operational register. Riayati connectivity is not assumed; every facility remains not_checked until matched against the current connected-facility directory. Licensing authority is not inferred from operator identity.
 
 **Status:** Seed register created. Current facility licensing, operational status, private-sector completeness and facility-level Riayati reconciliation remain to be validated.
+
+
+## Facility Verification & Patient Access — pilot
+
+A six-record pilot reconciles named facilities against MOHAP's dynamic Riayati Connected Facilities directory and separates clinical-data availability from licensing, operator identity, patient access and insurance acceptance.
+
+- [Facility Verification & Patient Access pilot](docs/facility-verification-patient-access-pilot.md)
+- [Structured pilot register](data/facility_verification_patient_access_pilot.json)
+
+The pilot captures directory matches across Fujairah, Umm Al Quwain and Sharjah. A Riayati match is not proof of full data availability, current licensing, referral access or insurance-network participation. Facility-specific licence, operator, appointment/referral and plan-level network evidence remain separate tasks.
+
+**Status:** Six-record pilot added. This is not a complete audit of the 88-entry seed registry; unverified fields remain explicitly unknown.
