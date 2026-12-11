@@ -1,0 +1,463 @@
+{
+  "metadata": {
+    "title": "UAE Patient-Centred Ecosystem Observatory — Canonical Entity Registry",
+    "schema_version": "1.0.0",
+    "last_reviewed": "2026-12-11",
+    "purpose": "Stable identity register for named organisations, authorities, platforms, programmes and facility candidates referenced across the Observatory.",
+    "scope": "Initial curated seed based on the repository official source register and documented discovery records; not an exhaustive UAE entity census.",
+    "entity_count": 22,
+    "identity_status_vocabulary": [
+      "verified_primary",
+      "corroborated",
+      "discovery_only",
+      "not_checked",
+      "disputed"
+    ],
+    "warning": "Entity identity status is separate from relationship, licensing, service, participation, coverage, operational status and data-access status. A verified entity does not make any relationship or service claim verified."
+  },
+  "entities": [
+    {
+      "entity_id": "ent_uae_government",
+      "name": "UAE Government",
+      "entity_type": "government_portal",
+      "industry_ids": [
+        "public_sector_regulation"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://u.ae/",
+      "source_ids": [
+        "UAE-GOV-HEALTH-FAQ",
+        "UAE-GOV-HEALTH-LAWS"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Federal government information portal; individual competent authorities remain separate entities."
+    },
+    {
+      "entity_id": "ent_mohap",
+      "name": "Ministry of Health and Prevention (MoHAP)",
+      "entity_type": "federal_health_authority",
+      "industry_ids": [
+        "public_sector_regulation",
+        "digital_health_data"
+      ],
+      "geography_scope": [
+        "UAE",
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ],
+      "official_url": "https://mohap.gov.ae/",
+      "source_ids": [
+        "MOHAP-RIAYATI",
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-MEDICAL-FACILITIES-DIRECTORY"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Authority scope must be checked against facility category and emirate; do not assume exclusive jurisdiction over all providers."
+    },
+    {
+      "entity_id": "ent_doh_abu_dhabi",
+      "name": "Department of Health — Abu Dhabi (DoH)",
+      "entity_type": "emirate_health_regulator",
+      "industry_ids": [
+        "public_sector_regulation",
+        "healthcare_providers",
+        "digital_health_data",
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "Abu Dhabi"
+      ],
+      "official_url": "https://www.doh.gov.ae/",
+      "source_ids": [
+        "DOH-MALAFFI-CURRENT",
+        "DOH-INSURANCE-COMPLAINT",
+        "DOH-CIRC-2026-30",
+        "DOH-HIE-STANDARDS-2026"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Abu Dhabi-specific health regulator; applicability of individual rules must be checked."
+    },
+    {
+      "entity_id": "ent_dha",
+      "name": "Dubai Health Authority (DHA)",
+      "entity_type": "emirate_health_regulator",
+      "industry_ids": [
+        "public_sector_regulation",
+        "healthcare_providers",
+        "digital_health_data",
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "Dubai"
+      ],
+      "official_url": "https://dha.gov.ae/",
+      "source_ids": [
+        "DHA-INSURANCE-PERMIT",
+        "DHA-NABIDH",
+        "DHA-HEALTH-INFO-SHARING-2024"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Dubai-specific health authority."
+    },
+    {
+      "entity_id": "ent_sha",
+      "name": "Sharjah Health Authority (SHA)",
+      "entity_type": "emirate_health_authority",
+      "industry_ids": [
+        "public_sector_regulation",
+        "healthcare_providers",
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "Sharjah"
+      ],
+      "official_url": "https://sha.shj.ae/",
+      "source_ids": [
+        "SHA-FACILITY-LICENSING",
+        "SHA-HEALTH-SERVICES",
+        "SHA-INS-CUSTOMER-HAPPINESS"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Sharjah health authority; licensing and service scope should be checked by facility category."
+    },
+    {
+      "entity_id": "ent_ehs",
+      "name": "Emirates Health Services (EHS)",
+      "entity_type": "public_health_service_operator",
+      "industry_ids": [
+        "healthcare_providers",
+        "diagnostics_laboratories",
+        "medical_imaging"
+      ],
+      "geography_scope": [
+        "Dubai",
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ],
+      "official_url": "https://www.ehs.gov.ae/",
+      "source_ids": [
+        "EHS-FACILITY-FOOTPRINT",
+        "EHS-FACILITY-INVENTORY-2024",
+        "EHS-APPOINTMENT-BOOKING"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Facility footprint and services must be confirmed at facility level; historical inventories are not live operational status."
+    },
+    {
+      "entity_id": "ent_mohre",
+      "name": "Ministry of Human Resources and Emiratisation (MOHRE)",
+      "entity_type": "federal_government_authority",
+      "industry_ids": [
+        "public_sector_regulation",
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://www.mohre.gov.ae/",
+      "source_ids": [
+        "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Source relates to the Basic Health Insurance Scheme in specified Northern Emirates and eligible categories."
+    },
+    {
+      "entity_id": "ent_cbuae",
+      "name": "Central Bank of the UAE (CBUAE)",
+      "entity_type": "federal_financial_regulator",
+      "industry_ids": [
+        "public_sector_regulation",
+        "health_insurance",
+        "third_party_administration"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://www.centralbank.ae/",
+      "source_ids": [
+        "CBUAE-FDL-6-2025-ARTICLE-148",
+        "CBUAE-FDL-6-2025",
+        "CBUAE-TPA-INSTRUCTIONS-PAGE-2026"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Insurance and financial regulatory applicability depends on current law, licence and regulated activity."
+    },
+    {
+      "entity_id": "ent_sanadak",
+      "name": "Sanadak",
+      "entity_type": "financial_ombudsman",
+      "industry_ids": [
+        "public_sector_regulation",
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://www.sanadak.gov.ae/",
+      "source_ids": [
+        "SANADAK-SUBMISSION",
+        "SANADAK-WHAT-TO-EXPECT",
+        "SANADAK-FAQ",
+        "SANADAK-ELIGIBILITY"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Eligibility and escalation conditions must be checked against current published criteria and complaint type."
+    },
+    {
+      "entity_id": "ent_fujairah_gov",
+      "name": "Fujairah Government",
+      "entity_type": "emirate_government_portal",
+      "industry_ids": [
+        "public_sector_regulation",
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Fujairah"
+      ],
+      "official_url": "https://fujairah.ae/",
+      "source_ids": [
+        "FUJAIRAH-HEALTH-FACILITIES",
+        "FUJ-GOV-HEALTH-FACILITIES"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Health facilities directory is a discovery source; not a substitute for current facility licensing."
+    },
+    {
+      "entity_id": "ent_rak_gov",
+      "name": "Ras Al Khaimah Government",
+      "entity_type": "emirate_government_portal",
+      "industry_ids": [
+        "public_sector_regulation",
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Ras Al Khaimah"
+      ],
+      "official_url": "https://www.rak.ae/",
+      "source_ids": [
+        "RAK-HEALTH-DIRECTORY",
+        "RAK-GOV-HEALTH-DIRECTORY"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Health directory is a discovery source; not a substitute for current facility licensing."
+    },
+    {
+      "entity_id": "ent_tmo",
+      "name": "The Medical Office (TMO)",
+      "entity_type": "healthcare_facility_operator",
+      "industry_ids": [
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Abu Dhabi",
+        "Northern Emirates"
+      ],
+      "official_url": "https://tmo.ae/",
+      "source_ids": [
+        "TMO-MANAGED-FACILITIES",
+        "TMO-SKMCA-AJMAN"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Source describes managed facilities; relationship to each facility must be checked individually."
+    },
+    {
+      "entity_id": "ent_purehealth",
+      "name": "PureHealth",
+      "entity_type": "healthcare_group",
+      "industry_ids": [
+        "healthcare_providers",
+        "healthcare_finance_payments"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://purehealth.ae/",
+      "source_ids": [
+        "TMO-MANAGED-FACILITIES"
+      ],
+      "identity_status": "corroborated",
+      "notes": "TMO source identifies TMO as a PureHealth subsidiary; do not infer ownership or management of every named facility without facility-specific evidence."
+    },
+    {
+      "entity_id": "ent_malaffi",
+      "name": "Malaffi",
+      "entity_type": "health_information_exchange",
+      "industry_ids": [
+        "digital_health_data"
+      ],
+      "geography_scope": [
+        "Abu Dhabi"
+      ],
+      "official_url": "https://www.malaffi.ae/",
+      "source_ids": [
+        "DOH-MALAFFI",
+        "DOH-MALAFFI-CURRENT",
+        "MALAFFI-FAQ-END-USER",
+        "MALAFFI-FACILITIES-REQUIRED"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Facility participation, data categories, availability and actual use are separate validation questions."
+    },
+    {
+      "entity_id": "ent_nabidh",
+      "name": "NABIDH",
+      "entity_type": "health_information_exchange",
+      "industry_ids": [
+        "digital_health_data"
+      ],
+      "geography_scope": [
+        "Dubai"
+      ],
+      "official_url": "https://nabidh.dha.gov.ae/",
+      "source_ids": [
+        "DHA-NABIDH",
+        "DHA-NABIDH-EMR-2025",
+        "DHA-HEALTH-INFO-SHARING-2024"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Connection requirements do not prove full dataset availability or individual facility compliance."
+    },
+    {
+      "entity_id": "ent_riayati",
+      "name": "Riayati — National Unified Medical Record",
+      "entity_type": "national_health_information_programme",
+      "industry_ids": [
+        "digital_health_data"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://mohap.gov.ae/en/riayati",
+      "source_ids": [
+        "MOHAP-RIAYATI",
+        "MOHAP-RIAYATI-CONNECTED-FACILITIES"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "National programme description and connected-facility directory do not prove completeness, access rights or all data availability."
+    },
+    {
+      "entity_id": "ent_whi",
+      "name": "Workers Health Insurance (WHI)",
+      "entity_type": "health_insurance_scheme_portal",
+      "industry_ids": [
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "Sharjah",
+        "Ajman",
+        "Umm Al Quwain",
+        "Ras Al Khaimah",
+        "Fujairah"
+      ],
+      "official_url": "https://whi.ae/",
+      "source_ids": [
+        "WHI-PORTAL",
+        "WHI-USER-MANUAL-EN",
+        "WHI-BASIC-TOB",
+        "WHI-ENHANCED-TOB"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Plan/network display conflict is documented elsewhere in the repository; confirm exact plan, dated roster, branch and service."
+    },
+    {
+      "entity_id": "ent_dubai_insurance",
+      "name": "Dubai Insurance Company PJSC",
+      "entity_type": "insurer",
+      "industry_ids": [
+        "health_insurance"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://www.dubins.ae/",
+      "source_ids": [
+        "WHI-BASIC-TOB",
+        "WHI-ENHANCED-TOB",
+        "DUBAICARE-MEMBER-PROVIDER-FAQ"
+      ],
+      "identity_status": "corroborated",
+      "notes": "Listed as publisher/issuer on WHI plan documents; specific legal role and current scheme administration should be confirmed from current contractual documentation."
+    },
+    {
+      "entity_id": "ent_dubaicare",
+      "name": "DubaiCare",
+      "entity_type": "health_insurance_network_or_member_platform",
+      "industry_ids": [
+        "health_insurance",
+        "digital_health_data"
+      ],
+      "geography_scope": [
+        "UAE"
+      ],
+      "official_url": "https://mydubaicarebeta.dubins.ae/faq",
+      "source_ids": [
+        "DUBAICARE-MEMBER-PROVIDER-FAQ",
+        "DUBAICARE-MOBILE-APP-GUIDE"
+      ],
+      "identity_status": "verified_primary",
+      "notes": "Member provider-finder information does not establish member eligibility or exact service coverage."
+    },
+    {
+      "entity_id": "ent_access_clinic_ajman",
+      "name": "Access Clinic Ajman",
+      "entity_type": "healthcare_provider_facility",
+      "industry_ids": [
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Ajman"
+      ],
+      "official_url": "https://www.esanad.com/health-insurance/network-directory/provider/access-clinic-ajman",
+      "source_ids": [
+        "ESANAD-AJMAN-ACCESS-CLINIC",
+        "MOHAP-MEDICAL-FACILITIES-DIRECTORY"
+      ],
+      "identity_status": "discovery_only",
+      "notes": "Secondary branch/network discovery plus MOHAP directory listing. Exact branch licence, active status, service scope and Basic CARE participation remain unverified."
+    },
+    {
+      "entity_id": "ent_all_care_abu_dhabi",
+      "name": "All Care Medical Center",
+      "entity_type": "healthcare_provider_candidate",
+      "industry_ids": [
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Abu Dhabi"
+      ],
+      "official_url": "https://www.doh.gov.ae/en/programs-initiatives/Primary-Care",
+      "source_ids": [
+        "DOH-PRIMARY-CARE-LIST",
+        "DOH-PUBLIC-FACILITY-MAP"
+      ],
+      "identity_status": "discovery_only",
+      "notes": "DoH primary-care list discovery candidate. Exact branch identity, licence, service scope and Malaffi activity have not been verified."
+    },
+    {
+      "entity_id": "ent_al_kamal_abu_dhabi",
+      "name": "Al Kamal Medical Poly Clinics",
+      "entity_type": "healthcare_provider_candidate",
+      "industry_ids": [
+        "healthcare_providers"
+      ],
+      "geography_scope": [
+        "Abu Dhabi"
+      ],
+      "official_url": "https://www.doh.gov.ae/en/programs-initiatives/Primary-Care",
+      "source_ids": [
+        "DOH-PRIMARY-CARE-LIST",
+        "DOH-PUBLIC-FACILITY-MAP"
+      ],
+      "identity_status": "discovery_only",
+      "notes": "DoH primary-care list discovery candidate. Exact branch identity, licence, service scope and Malaffi activity have not been verified."
+    }
+  ]
+}
