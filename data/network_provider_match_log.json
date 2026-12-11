@@ -1,0 +1,123 @@
+{
+  "title": "WHI Network Provider Match Log — Six-Facility Pilot",
+  "last_reviewed": "2026-12-11",
+  "purpose": "Record source-specific provider matches without treating a secondary list or an absent match as contractual coverage.",
+  "network_identity_conflict": {
+    "issue": "WHI official sources currently disagree on the network label attached to the Basic Plan.",
+    "official_portal_page": {
+      "label": "DUBAICARE-N5 NE RESTRICTED NETWORK",
+      "url": "https://whi.ae/",
+      "observed_on": "2026-12-11"
+    },
+    "official_basic_table_of_benefits": {
+      "label": "Dubai Care - Care Network - Northern Emirates",
+      "url": "https://whi.ae/pdf/Basic-Plan-TOB.pdf",
+      "observed_on": "2026-12-11"
+    },
+    "official_user_manual": {
+      "basic_label": "DubaiCare - CARE Network",
+      "enhanced_label": "DubaiCare N5 NE Restricted",
+      "url": "https://whi.ae/pdf/WHI%20User%20Manual%20-%20EN.pdf",
+      "observed_on": "2026-12-11"
+    },
+    "portal_download_link": {
+      "label": "NE RESTRICTED Network List (updated March)",
+      "url": "https://whi.ae/exl/NE%20RESTRICTED%20Network%20List%20%28updated%20March%29.xlsx",
+      "retrieval_status": "link identified; file could not be retrieved in this pass",
+      "date_year_not_stated": true
+    },
+    "resolution": "Do not assume the Basic Plan is CARE or N5 from the public pages alone. Require current written confirmation from WHI/DubaiCare or the issued member certificate before classifying a Basic Plan provider."
+  },
+  "sources": [
+    {
+      "source_id": "WHI-PORTAL-NE-RESTRICTED-XLSX",
+      "type": "official_portal_link",
+      "url": "https://whi.ae/exl/NE%20RESTRICTED%20Network%20List%20%28updated%20March%29.xlsx",
+      "label": "NE RESTRICTED Network List (updated March)",
+      "retrieval_status": "identified_but_not_retrieved",
+      "date_year": "not_stated",
+      "use": "Potential primary provider list; cannot inspect contents in this pass."
+    },
+    {
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "type": "secondary_uploaded_copy",
+      "url": "https://www.scribd.com/document/1016813307/All-Service-Providers-N5-NE-RESTRICTED-Network-List-for-Members",
+      "title": "All Service Providers N5 NE RESTRICTED Network List For Members",
+      "document_scope": "7-page list; marked For internal use only (Associates) - C1",
+      "date": "not_visible_in_reviewed_copy",
+      "limitations": [
+        "Not hosted by WHI/DubaiCare",
+        "Publication/effective date not established",
+        "Current contractual status not established",
+        "OP/IP eligibility markers may be ambiguous in extracted text"
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "facility": "Al Bidya / Al bidya health center",
+      "emirate": "Fujairah",
+      "network": "N5 NE Restricted",
+      "match_status": "not_found_in_source",
+      "evidence": "No exact match for AL BIDYA in reviewed copy.",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "interpretation": "Does not prove out-of-network."
+    },
+    {
+      "facility": "Al Faseel / Al faseel family health",
+      "emirate": "Fujairah",
+      "network": "N5 NE Restricted",
+      "match_status": "not_found_in_source",
+      "evidence": "No exact match for AL FASEEL in reviewed copy.",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "interpretation": "Does not prove out-of-network."
+    },
+    {
+      "facility": "Al Halah / Al halah health center",
+      "emirate": "Fujairah",
+      "network": "N5 NE Restricted",
+      "match_status": "not_found_in_source",
+      "evidence": "No exact match for AL HALAH in reviewed copy.",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "interpretation": "Does not prove out-of-network."
+    },
+    {
+      "facility": "Care for you medical centre",
+      "emirate": "Umm Al Quwain",
+      "network": "N5 NE Restricted",
+      "match_status": "not_found_in_source",
+      "evidence": "No exact match for CARE FOR YOU in reviewed copy.",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "interpretation": "Does not prove out-of-network."
+    },
+    {
+      "facility": "Crystal family dental care llc",
+      "emirate": "Umm Al Quwain",
+      "network": "N5 NE Restricted",
+      "match_status": "not_found_in_source",
+      "evidence": "No exact match for CRYSTAL FAMILY in reviewed copy.",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "interpretation": "Does not prove out-of-network."
+    },
+    {
+      "facility": "Aster al suwaihat medical center",
+      "emirate": "Sharjah",
+      "network": "N5 NE Restricted",
+      "match_status": "discovery_only",
+      "provider_code": "C6136",
+      "listed_name": "ASTER AL SUWAIHAT MEDICAL CENTER - SHARJAH (DM HEALTHCARE)",
+      "provider_type": "Clinic",
+      "region": "Halwan",
+      "address_as_extracted": "Hamdan Center, 1st Floor, Qassimi Hospital, Wasit Street, Al Abar, Halwan Suburb, Sharjah",
+      "source_id": "DUBAICARE-N5-SECONDARY-COPY",
+      "evidence": "Exact listed name and provider code appear in the secondary copy; current branch and OP/IP marker need confirmation.",
+      "interpretation": "Useful lead, not verified coverage."
+    }
+  ],
+  "rules": [
+    "No Basic Plan match assigned until WHI resolves CARE-versus-N5 network identity conflict.",
+    "Discovery_only is not verified_primary or corroborated coverage.",
+    "not_found_in_source applies only to the named secondary copy reviewed.",
+    "Confirm exact product, member eligibility, branch, service category and effective date before care."
+  ]
+}
