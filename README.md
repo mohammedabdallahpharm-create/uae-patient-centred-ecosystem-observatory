@@ -123,3 +123,13 @@ A six-record pilot reconciles named facilities against MOHAP's dynamic Riayati C
 The pilot captures directory matches across Fujairah, Umm Al Quwain and Sharjah. A Riayati match is not proof of full data availability, current licensing, referral access or insurance-network participation. Facility-specific licence, operator, appointment/referral and plan-level network evidence remain separate tasks.
 
 **Status:** Six-record pilot added. This is not a complete audit of the 88-entry seed registry; unverified fields remain explicitly unknown.
+
+
+## Insurance Network & Patient Financial Access — foundation and pilot
+
+This phase separates insurer, TPA/network administrator, exact network tier, benefit plan and facility branch. It captures the MOHRE Basic Health Insurance Scheme summary and carries the six Riayati pilot facilities into a structured financial-access register. No facility is marked in-network without exact plan-tier and branch evidence.
+
+- [Insurance Network & Patient Financial Access methodology](docs/insurance-network-patient-financial-access.md)
+- [Structured network and patient financial-access data](data/insurance_network_patient_financial_access.json)
+
+**Status:** Evidence framework and six-facility pilot register created. Facility-level Basic Scheme and commercial network acceptance remain not checked; do not interpret unknown as out-of-network.
