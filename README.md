@@ -174,3 +174,13 @@ A current review found a material inconsistency: the WHI public landing page dis
 - [WHI Basic network conflict and retrieval-gap report](docs/whi-basic-network-evidence-conflict.md)
 
 **Status:** Basic network identity requires written clarification from WHI / DubaiCare. The clarification email is drafted in the report but has not been sent. No Ajman pilot provider is promoted to verified Basic in-network status until the network identity, dated roster, exact branch and service eligibility are confirmed.
+
+
+## Patient financial journey — claims, denials and redress
+
+This module follows the patient-facing financial pathway from policy eligibility and provider matching through referral, pre-authorisation, billing, claims adjudication, patient liability, appeal and external complaint. It distinguishes federal insurance-consumer routes from Dubai, Abu Dhabi and Northern Emirates medical complaint jurisdictions.
+
+- [Patient financial journey and evidence framework](docs/patient-financial-journey-claims-and-disputes.md)
+- [Structured patient financial journey data](data/patient_financial_journey.json)
+
+**Evidence boundary:** regulatory complaint routes are jurisdiction-specific. A medical complaint route is not an insurance dispute route; Sanadak eligibility depends on the insurer, complaint subject and published criteria. No real claim performance, denial rates or patient outcomes have been inferred.
