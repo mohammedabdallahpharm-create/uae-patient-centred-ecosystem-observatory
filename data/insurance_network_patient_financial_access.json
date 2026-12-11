@@ -57,7 +57,25 @@
       "telehealth_provider": "Novitas Healthcare",
       "evidence_source_id": "WHI-USER-MANUAL-EN",
       "evidence_status": "official_portal_manual_describes_plan_and_network",
-      "caution": "The manual identifies the network and headline limits but does not provide a named, branch-level provider list in the captured pages. Do not infer any pilot facility is included."
+      "caution": "The manual identifies the network and headline limits but does not provide a named, branch-level provider list in the captured pages. Do not infer any pilot facility is included.",
+      "provider_directory_access": {
+        "status": "member_app_workflow_documented_public_named_list_not_retrieved",
+        "primary_route": "DubaiCare mobile app > sign in > Find a Provider",
+        "workflow_source_id": "DUBAICARE-MEMBER-PROVIDER-FAQ",
+        "user_guide_source_id": "DUBAICARE-MOBILE-APP-GUIDE",
+        "limitations": [
+          "Official FAQ instructs members to sign in before using Find a Provider.",
+          "The app returns nearby providers based on member location; manual location entry is also described.",
+          "No public, downloadable, dated CARE Northern Emirates branch roster was retrieved in this research pass.",
+          "A member-app result is a provider-discovery lead; confirm exact plan, branch, service category and effective date before treatment."
+        ]
+      },
+      "whi_portal_access": {
+        "status": "authenticated_establishment_portal",
+        "evidence_source_id": "WHI-USER-MANUAL-EN",
+        "access_observed": "Company/establishment login, registered mobile/email OTP workflow",
+        "implication": "The portal manual confirms product/network selection but does not expose a public named CARE provider list in the reviewed content."
+      }
     },
     "enhanced_plan_reference": {
       "plan_name": "Enhanced Plan",
@@ -404,14 +422,16 @@
     "Network list is not the full benefit contract; capture Table of Benefits and policy wording.",
     "Confirm provider acceptance before planned care because networks change.",
     "A directory match is not an eligibility decision for an individual member.",
-    "When official WHI sources conflict on a plan's network identity, preserve the conflict and require written scheme/administrator confirmation; do not map provider lists to the plan by assumption."
+    "When official WHI sources conflict on a plan's network identity, preserve the conflict and require written scheme/administrator confirmation; do not map provider lists to the plan by assumption.",
+    "When the official provider locator is member-authenticated, record the exact member network and search context; do not present location-based app results as a public, exhaustive network roster."
   ],
   "next_actions": [
-    "Obtain the official dated CARE Network Northern Emirates provider list for Basic Plan; the public WHI page currently links an N5-labelled workbook, which cannot substitute for the CARE list.",
-    "Obtain the official current N5 NE Restricted provider list and confirm its effective date and OP/IP columns.",
+    "Obtain a current dated CARE Network Northern Emirates branch list from WHI/DubaiCare, or capture member-app results for the exact member policy and facility branch.",
+    "If using the DubaiCare app, record search date, member network label, emirate, provider category, exact branch name, address and phone; then confirm service eligibility with the provider.",
+    "Obtain the official dated N5 NE Restricted provider list for the Enhanced Plan and capture its effective date and OP/IP columns.",
     "Verify Aster Al Suwaihat provider code C6136, exact branch and N5 OP/IP eligibility directly with DubaiCare and the facility.",
-    "Search all six pilot facilities by legal name and aliases in the correct network-specific lists; a missing name in a secondary copy is not proof of exclusion.",
-    "Confirm referral, pre-approval, service exclusions and member-specific acceptance from the policy certificate and current TOB.",
+    "Search all six pilot facilities by legal name and aliases in the correct network-specific lists; absence from a secondary copy is not proof of exclusion.",
+    "Confirm referral, pre-approval, service exclusions and member-specific acceptance from the policy certificate and current Table of Benefits.",
     "Request WHI correction or written explanation for the landing-page N5 label shown under Basic."
   ],
   "network_identity_conflict": {
