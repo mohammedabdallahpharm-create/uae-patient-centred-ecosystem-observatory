@@ -240,3 +240,15 @@ Each control separates the accountable owner to confirm, operational operator, m
 - [Structured actor–control matrix data](data/ajman_pre_authorisation_actor_control_matrix.json)
 
 **Status:** Proposed control design, not an audit finding or universal RACI. Actual ownership depends on the exact policy, insurer–TPA delegation, provider contract, system architecture and applicable emirate rules. The next step is a validation protocol and evidence request pack for an authorised real-case review, with no patient identifiers stored in this public repository.
+
+
+## Ajman Pilot — Evidence Request & Validation Protocol
+
+A proposed protocol for an authorised review of a real pre-authorisation case. It defines entry/stop criteria, a 15-item evidence request register across patient/member, employer, provider, insurer, TPA and integration operator, validation tests, evidence outcome labels, actor-specific interview prompts and reporting requirements.
+
+The protocol distinguishes “not provided” from “did not happen”, transport acknowledgement from coverage approval, and control design from control operation. It requires lawful authority, minimum necessary data, secure handling and no identifiable patient records in this public repository.
+
+- [Evidence Request & Validation Protocol](docs/ajman-evidence-request-validation-protocol.md)
+- [Structured Evidence Request Register](data/ajman_evidence_request_validation_protocol.json)
+
+**Status:** Design only. No request has been issued, no real case records have been obtained or reviewed, and no organisation has been audited.
