@@ -1,0 +1,406 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Ajman Pilot — Actor-Control Matrix for Pre-authorisation",
+  "last_reviewed": "2026-12-11",
+  "case_type": "synthetic_process_control_design",
+  "related_trace": "data/ajman_mock_pre_authorisation_transaction_trace.json",
+  "evidence_status": "proposed_controls_not_audit_findings",
+  "scope": {
+    "real_patient_data": false,
+    "real_claim_data": false,
+    "real_entity_audit": false,
+    "coverage_determination": false,
+    "fault_assignment": false,
+    "privacy_rule": "No patient identifiers, real policy/member numbers, medical records, unredacted payloads or credentials in the public repository."
+  },
+  "interpretation": "Control owner, operator and decision authority must be confirmed against the exact policy, insurer-TPA delegation, provider contract, system architecture and applicable emirate rules.",
+  "controls": [
+    {
+      "id": "C01",
+      "control_point": "authorisation_rule_determination",
+      "objective": "Establish whether exact service requires approval for this plan, branch and date.",
+      "accountable_owner_to_confirm": "insurer_or_authorised_benefit_decision_maker",
+      "operator": "provider_eligibility_desk; insurer_tpa_rules_team",
+      "minimum_evidence": [
+        "dated_policy_and_TOB",
+        "service_code",
+        "rule_version",
+        "written_confirmation"
+      ],
+      "failure_signal": "conflicting_or_untraceable_rule",
+      "patient_safeguard": "Do not tell patient approval is mandatory or absent until exact rule is checked."
+    },
+    {
+      "id": "C02",
+      "control_point": "member_policy_eligibility",
+      "objective": "Match member to active policy and effective dates.",
+      "accountable_owner_to_confirm": "insurer; employer_sponsor_for_accurate_enrolment_input",
+      "operator": "employer_sponsor; insurer; authorised_administrator",
+      "minimum_evidence": [
+        "enrolment_record",
+        "policy_dates",
+        "source_of_truth_response",
+        "correction_audit"
+      ],
+      "failure_signal": "member_policy_mismatch_or_stale_eligibility",
+      "patient_safeguard": "Provide a correction route; do not make patient resolve invisible back-office errors alone."
+    },
+    {
+      "id": "C03",
+      "control_point": "provider_request_creation",
+      "objective": "Ensure request contains required clinical and administrative fields.",
+      "accountable_owner_to_confirm": "provider",
+      "operator": "treating_clinician; provider_authorisation_billing_team",
+      "minimum_evidence": [
+        "clinical_order",
+        "required_fields_checklist",
+        "creation_timestamp",
+        "staff_system_audit"
+      ],
+      "failure_signal": "missing_order_or_incomplete_fields",
+      "patient_safeguard": "Explain what is missing, who must provide it and whether care can safely proceed."
+    },
+    {
+      "id": "C04",
+      "control_point": "outbound_transmission",
+      "objective": "Reliably transmit request to configured destination.",
+      "accountable_owner_to_confirm": "provider_for_outbound_process; endpoint_operator_for_its_service",
+      "operator": "provider_system_gateway; integration_vendor_if_contracted",
+      "minimum_evidence": [
+        "transaction_id",
+        "endpoint_config_version",
+        "timestamp",
+        "payload_hash",
+        "retry_log"
+      ],
+      "failure_signal": "timeout_or_no_acknowledgement",
+      "patient_safeguard": "Do not describe attempted transmission as completed submission; provide traceable reference."
+    },
+    {
+      "id": "C05",
+      "control_point": "receiving_side_acknowledgement",
+      "objective": "Confirm intended receiver accepted transaction at defined technical boundary.",
+      "accountable_owner_to_confirm": "receiving_system_operator_subject_to_integration_agreement",
+      "operator": "insurer_tpa_gateway_or_intermediary",
+      "minimum_evidence": [
+        "acknowledgement_id",
+        "timestamp",
+        "correlation_id",
+        "acceptance_rejection_code"
+      ],
+      "failure_signal": "sent_without_receiving_acknowledgement",
+      "patient_safeguard": "Give provider an escalation path; do not make patient shuttle technical logs."
+    },
+    {
+      "id": "C06",
+      "control_point": "intake_registration",
+      "objective": "Create durable intake record retrievable by transaction ID.",
+      "accountable_owner_to_confirm": "insurer_tpa_intake_function_as_allocated",
+      "operator": "payer_tpa_intake_platform_and_operations",
+      "minimum_evidence": [
+        "inbound_event",
+        "intake_id",
+        "correlation_id",
+        "immutable_timestamp"
+      ],
+      "failure_signal": "acknowledged_but_no_searchable_intake",
+      "patient_safeguard": "Maintain human-assisted trace when portal lookup fails."
+    },
+    {
+      "id": "C07",
+      "control_point": "member_policy_matching",
+      "objective": "Link request to correct member, policy and effective period.",
+      "accountable_owner_to_confirm": "insurer_for_authoritative_policy_member_data; matching_operator_per_delegation",
+      "operator": "insurer_tpa_matching_service",
+      "minimum_evidence": [
+        "masked_match_keys",
+        "match_result",
+        "rule_version",
+        "error_code",
+        "audit_trail"
+      ],
+      "failure_signal": "received_unmatched_or_exception",
+      "patient_safeguard": "Show received/matching issue where supported; do not label as not submitted."
+    },
+    {
+      "id": "C08",
+      "control_point": "exception_queue_handling",
+      "objective": "Detect, assign, age and resolve unmatched/incomplete transactions.",
+      "accountable_owner_to_confirm": "insurer_tpa_operational_owner_under_delegation",
+      "operator": "queue_team; system_support; provider_liaison",
+      "minimum_evidence": [
+        "queue_id",
+        "reason_code",
+        "assignment",
+        "timestamps",
+        "action_history",
+        "resolution"
+      ],
+      "failure_signal": "unassigned_or_ageing_exception",
+      "patient_safeguard": "Provide accountable contact and next-update expectation; escalate for clinical urgency."
+    },
+    {
+      "id": "C09",
+      "control_point": "completeness_review",
+      "objective": "Distinguish missing documents from clinical review or benefit-rule issues.",
+      "accountable_owner_to_confirm": "insurer_or_expressly_authorised_decision_maker",
+      "operator": "TPA_reviewers_within_scope; provider_supplies_records",
+      "minimum_evidence": [
+        "received_document_checklist",
+        "query",
+        "reviewer_authority",
+        "decision_trail"
+      ],
+      "failure_signal": "repeated_unclear_queries_or_category_mismatch",
+      "patient_safeguard": "Explain exactly what is needed and who can provide it."
+    },
+    {
+      "id": "C10",
+      "control_point": "decision_authority",
+      "objective": "Ensure decision made by authorised party under policy and delegation.",
+      "accountable_owner_to_confirm": "insurer_or_authorised_delegate",
+      "operator": "insurer_tpa_decision_workflow",
+      "minimum_evidence": [
+        "authority_matrix",
+        "policy_clause",
+        "reviewer_decision_id",
+        "timestamp",
+        "rationale"
+      ],
+      "failure_signal": "unclear_decision_authority",
+      "patient_safeguard": "Identify decision-maker and provide written rationale and review route."
+    },
+    {
+      "id": "C11",
+      "control_point": "decision_claim_linkage",
+      "objective": "Attach approval/denial to correct service and subsequent claim.",
+      "accountable_owner_to_confirm": "insurer_tpa_claims_workflow_owner_as_allocated",
+      "operator": "authorisation_platform; claims_platform; integration_support",
+      "minimum_evidence": [
+        "authorisation_reference",
+        "service_date_match",
+        "claim_id",
+        "linkage_audit"
+      ],
+      "failure_signal": "approval_exists_but_claim_says_not_found",
+      "patient_safeguard": "Allow correction/reconciliation before treating mismatch as patient liability."
+    },
+    {
+      "id": "C12",
+      "control_point": "status_communication",
+      "objective": "Make status accurate and understandable across patient/provider channels.",
+      "accountable_owner_to_confirm": "insurer_tpa_for_payer_status; provider_for_own_communications",
+      "operator": "portals; call_centre; provider_front_office",
+      "minimum_evidence": [
+        "status_event",
+        "message_version",
+        "timestamp",
+        "contact_log"
+      ],
+      "failure_signal": "portal_not_found_despite_back_office_record",
+      "patient_safeguard": "Distinguish not sent, not received, received/unmatched, pending, approved and denied."
+    },
+    {
+      "id": "C13",
+      "control_point": "written_rejection_rationale",
+      "objective": "Provide traceable reason and policy basis for whole/partial rejection under applicable law.",
+      "accountable_owner_to_confirm": "insurer_statutory_responsibility_subject_to_current_law",
+      "operator": "insurer_claims_complaints; TPA_support_within_delegation",
+      "minimum_evidence": [
+        "written_decision",
+        "policy_clause",
+        "reason_code",
+        "date",
+        "responsible_entity"
+      ],
+      "failure_signal": "generic_code_or_no_written_rationale",
+      "patient_safeguard": "Provide usable explanation and challenge route; portal label is not a substitute."
+    },
+    {
+      "id": "C14",
+      "control_point": "internal_complaint_review",
+      "objective": "Log, investigate and respond through correct entity-specific process.",
+      "accountable_owner_to_confirm": "insurer_or_regulated_entity_under_applicable_rules",
+      "operator": "complaint_team; TPA_provider_supply_records_as_required",
+      "minimum_evidence": [
+        "complaint_reference",
+        "date",
+        "issue_category",
+        "evidence_bundle",
+        "written_response"
+      ],
+      "failure_signal": "lost_misrouted_or_untracked_complaint",
+      "patient_safeguard": "Tell patient who owns complaint, reference number, required documents and next step."
+    },
+    {
+      "id": "C15",
+      "control_point": "clinical_continuity_safety",
+      "objective": "Prevent administrative delay from silently interrupting clinically necessary care.",
+      "accountable_owner_to_confirm": "treating_provider_for_clinical_assessment; payer_for_coverage_within_role",
+      "operator": "clinician; care_coordinator; provider; payer_liaison",
+      "minimum_evidence": [
+        "clinical_urgency_assessment",
+        "documented_discussion",
+        "safety_net",
+        "follow_up_plan"
+      ],
+      "failure_signal": "patient_left_without_clear_care_plan",
+      "patient_safeguard": "Clinical team explains safe options and urgency; financial dispute is not a clinical decision."
+    },
+    {
+      "id": "C16",
+      "control_point": "audit_reconciliation_learning",
+      "objective": "Reconstruct events across organisations and identify recurring control gaps.",
+      "accountable_owner_to_confirm": "each_organisation_for_its_records; joint_governance_per_agreement",
+      "operator": "provider; insurer; TPA; integration_operator",
+      "minimum_evidence": [
+        "correlated_event_trail",
+        "clock_context",
+        "retention_access_log",
+        "reconciled_incident_record"
+      ],
+      "failure_signal": "missing_shared_id_or_conflicting_event_history",
+      "patient_safeguard": "Coordinate one case reference where feasible and avoid repeated evidence requests."
+    }
+  ],
+  "scenario_tests": {
+    "submitted_not_received": [
+      {
+        "id": "A-T1",
+        "test": "provider_outbound_event",
+        "evidence": [
+          "provider_event_log",
+          "transaction_id"
+        ],
+        "pass_condition": "immutable outbound attempt with timestamp and destination",
+        "failure_action": "investigate request creation and provider gateway"
+      },
+      {
+        "id": "A-T2",
+        "test": "delivery_acknowledgement",
+        "evidence": [
+          "receiver_acknowledgement_or_transport_rejection"
+        ],
+        "pass_condition": "receipt boundary evidenced or failure located before it",
+        "failure_action": "reconcile both gateways and routing"
+      },
+      {
+        "id": "A-T3",
+        "test": "receiver_intake_search",
+        "evidence": [
+          "inbound_logs",
+          "rejected_message_logs",
+          "correlation_id",
+          "time_window"
+        ],
+        "pass_condition": "search scope and result documented",
+        "failure_action": "expand to gateway/intermediary and clock offsets"
+      },
+      {
+        "id": "A-T4",
+        "test": "patient_status_accuracy",
+        "evidence": [
+          "status_history",
+          "patient_provider_message"
+        ],
+        "pass_condition": "status distinguishes attempted from confirmed receipt",
+        "failure_action": "correct status and provide human escalation"
+      }
+    ],
+    "received_not_linked": [
+      {
+        "id": "B-T1",
+        "test": "receipt_and_intake",
+        "evidence": [
+          "acknowledgement",
+          "intake_id"
+        ],
+        "pass_condition": "transaction retrievable by correlation ID",
+        "failure_action": "investigate intake persistence and indexing"
+      },
+      {
+        "id": "B-T2",
+        "test": "matching_rule",
+        "evidence": [
+          "masked_match_keys",
+          "rule_version",
+          "error_code"
+        ],
+        "pass_condition": "mismatch reproducible and explained",
+        "failure_action": "review source data and mapping logic"
+      },
+      {
+        "id": "B-T3",
+        "test": "exception_management",
+        "evidence": [
+          "queue_assignment",
+          "event_history"
+        ],
+        "pass_condition": "accountable function owns resolution and ageing visible",
+        "failure_action": "escalate unassigned or overdue exception"
+      },
+      {
+        "id": "B-T4",
+        "test": "patient_status",
+        "evidence": [
+          "back_office_status",
+          "portal_status_history"
+        ],
+        "pass_condition": "patient-facing state reflects received/unmatched status",
+        "failure_action": "correct status and contact patient/provider"
+      }
+    ]
+  },
+  "measures_to_test": [
+    {
+      "id": "rule_clarity",
+      "definition": "sampled services with a dated retrievable authorisation rule / sampled services",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "transmission_observability",
+      "definition": "outbound attempts with receiving acknowledgement or explicit rejection / outbound attempts",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "intake_traceability",
+      "definition": "acknowledged transactions with retrievable intake record / acknowledged transactions",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "matching_success",
+      "definition": "intake records linked automatically within defined window / all intake records",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "exception_ownership",
+      "definition": "exceptions assigned to accountable queue within agreed control window / all exceptions",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "status_accuracy",
+      "definition": "patient/provider-facing statuses consistent with back-office event state / sampled statuses",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "decision_traceability",
+      "definition": "decisions with identifiable authority, timestamp and policy rationale / sampled decisions",
+      "status": "not_calculated_no_real_data"
+    },
+    {
+      "id": "continuity_safeguard",
+      "definition": "delayed cases with documented clinical follow-up/safety-net where indicated / sampled delayed cases",
+      "status": "not_calculated_no_real_data"
+    }
+  ],
+  "patient_centred_principles": [
+    "Patient should not carry burden of reconciling two organisations' technical logs.",
+    "Sent, received, matched, under review, approved and denied are distinct states.",
+    "Technical acknowledgement is not coverage approval.",
+    "Missing portal result is not proof no request exists.",
+    "TPA operational role alone does not establish final decision authority.",
+    "Administrative status does not replace clinical urgency assessment.",
+    "Patient message should state what is known, unknown, who is acting and when next update is expected."
+  ],
+  "next_stage": "validation_protocol_and_evidence_request_pack_for_real_authorised_case_review"
+}
