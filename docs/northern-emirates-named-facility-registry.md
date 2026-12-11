@@ -33,7 +33,7 @@ EHS's November 2024 inventory names hospitals and primary-care/dental centres ac
 | Ras Al Khaimah | 5 | 16 | 1 |
 | Fujairah | 3 | 13 | 1 |
 
-These are named entries in the November 2024 EHS source, not a live December 2026 status count. The source marks Al Qurayyah in Fujairah as closed for maintenance in that snapshot; current status requires rechecking.
+These are named entries in the November 2024 EHS source, not a live December 2026 status count. The source marks Digdaga in Ras Al Khaimah and Al Qurayyah in Fujairah as closed for maintenance in that snapshot. Digdaga is retained separately as a historical exception and excluded from the emirate summary count; both current statuses require rechecking.
 
 ## TMO-managed facilities
 
