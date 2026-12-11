@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "Relationship candidate register",
+    "status": "conceptual_candidates",
+    "warning": "These are mapping prompts, not verified UAE operational integrations. Validate each candidate with primary evidence before upgrading its status."
+  },
+  "relationships": [
+    {"id":"rel_001","from":"health_insurance","to":"healthcare_providers","type":"insurance-coverage","statement":"Coverage and provider-network arrangements may shape where and how a patient accesses care.","evidence_status":"hypothesis_to_validate","validation_question":"Which current official documents or contracts establish the relevant coverage and network rules, and for which emirate/product?"},
+    {"id":"rel_002","from":"health_insurance","to":"third_party_administration","type":"claims-administration","statement":"An insurer may use a TPA for defined administration or claims functions.","evidence_status":"hypothesis_to_validate","validation_question":"Is the delegation documented, and what functions and responsibilities are included?"},
+    {"id":"rel_003","from":"healthcare_providers","to":"diagnostics_laboratories","type":"referral-or-service-delivery","statement":"A care pathway may include laboratory testing.","evidence_status":"conceptual","validation_question":"Identify the actual provider relationship or referral pathway and supporting source."},
+    {"id":"rel_004","from":"healthcare_providers","to":"medical_imaging","type":"referral-or-service-delivery","statement":"A care pathway may include diagnostic imaging.","evidence_status":"conceptual","validation_question":"Identify the actual referral, service, or contractual arrangement."},
+    {"id":"rel_005","from":"healthcare_providers","to":"pharmacies","type":"medication-and-dispensing","statement":"Treatment may require medicines supplied or dispensed through pharmacy services.","evidence_status":"conceptual","validation_question":"Document the relevant prescribing, dispensing, and payment pathway."},
+    {"id":"rel_006","from":"digital_health_data","to":"healthcare_providers","type":"data-exchange","statement":"Digital health infrastructure may support exchange or access to patient information.","evidence_status":"hypothesis_to_validate","validation_question":"What official technical or regulatory source documents the system, participants, data scope, and permitted use?"},
+    {"id":"rel_007","from":"medical_tourism","to":"transport_travel","type":"patient-navigation","statement":"Cross-border treatment may require travel planning and transport.","evidence_status":"conceptual","validation_question":"Which services are documented in the patient pathway, and who provides them?"},
+    {"id":"rel_008","from":"medical_tourism","to":"hospitality_accommodation","type":"patient-support","statement":"Some visiting patients and caregivers may require accommodation.","evidence_status":"conceptual","validation_question":"Find documented patient-support arrangements; do not assume a formal partnership."},
+    {"id":"rel_009","from":"healthcare_providers","to":"home_health_rehabilitation","type":"continuity-of-care","statement":"Some patients may transition from facility-based care to home care or rehabilitation.","evidence_status":"conceptual","validation_question":"Identify documented discharge, referral, or continuity pathways."},
+    {"id":"rel_010","from":"logistics_supply_chain","to":"pharmaceuticals_life_sciences","type":"supply","statement":"Medicine availability depends on supply-chain activities.","evidence_status":"conceptual","validation_question":"Validate the relevant supply-chain stages, entities, and regulatory requirements."}
+  ]
+}
