@@ -87,3 +87,15 @@ The first comparison distinguishes Abu Dhabi, Dubai, and the Northern Emirates /
 The Northern Emirates are grouped for research convenience only. Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah must be validated individually. EHS service rules apply to EHS facilities only; they are not assumed to govern every provider in those emirates.
 
 **Status:** Initial official-source comparison added. Facility-level governance, current payer rules, cross-emirate record access, and patient-specific pathways remain open validation work.
+
+
+## Facility-level authority map — Northern Emirates
+
+This phase separates Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. It distinguishes private-facility licensing, public-provider footprint, medical complaints, insurance complaints and health-information exchange.
+
+- [Northern Emirates facility-level authority map](docs/northern-emirates-facility-authority-map.md)
+- [Structured authority map](data/northern_emirates_authority_map.json)
+
+Key boundary: MOHAP's medical complaint route is limited to MOHAP-licensed private facilities and excludes financial/insurance disputes. Sharjah Health Authority publishes its own facility licensing services; the precise SHA/MOHAP division must be confirmed by facility type and location. EHS is not assumed to be the only public provider.
+
+**Status:** Initial official-source map added. Named facility-level licensing, local public-provider governance, insurance escalation routes and actual health-record exchange participation remain to be validated.
