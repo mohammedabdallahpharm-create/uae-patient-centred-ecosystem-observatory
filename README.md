@@ -228,3 +228,15 @@ The failure tree is now tested against two deliberately synthetic transaction tr
 - [Structured transaction trace data](data/ajman_mock_pre_authorisation_transaction_trace.json)
 
 **Status:** Synthetic diagnostic exercise only. The next step is an actor-control matrix for submission, receipt, matching, exception handling, patient communication and continuity. Real-world validation requires lawful access to redacted, timestamped records from both sides of the handoff.
+
+
+## Ajman Pilot — Actor–Control Matrix
+
+The synthetic transaction trace has been translated into a 16-control design spanning authorisation-rule verification, eligibility, request creation, transmission, acknowledgement, intake, member/policy matching, exception handling, decision authority, claim linkage, patient communication, written rationale, complaint review, clinical continuity and audit/reconciliation.
+
+Each control separates the accountable owner to confirm, operational operator, minimum evidence, failure signal and patient-facing safeguard. Two test suites cover the synthetic “submitted, not received” and “received, not linked” scenarios. Candidate measures are defined but remain uncalculated because no real operational dataset has been reviewed.
+
+- [Ajman pre-authorisation actor–control matrix](docs/ajman-preauthorisation-actor-control-matrix.md)
+- [Structured actor–control matrix data](data/ajman_pre_authorisation_actor_control_matrix.json)
+
+**Status:** Proposed control design, not an audit finding or universal RACI. Actual ownership depends on the exact policy, insurer–TPA delegation, provider contract, system architecture and applicable emirate rules. The next step is a validation protocol and evidence request pack for an authorised real-case review, with no patient identifiers stored in this public repository.
