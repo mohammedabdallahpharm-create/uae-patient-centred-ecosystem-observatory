@@ -216,16 +216,24 @@
     ]
   },
   "legal_anchor": {
-    "law": "Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities",
-    "article": "101",
-    "rule": "Insurer must state in writing reasons for whole or partial rejection; dispute complaint route is through the Banking and Insurance Dispute Settlement Unit under approved procedures.",
-    "source_id": "CBUAE-FDL-48-2023-ARTICLE-101"
+    "law": "Federal Decree-Law No. 6 of 2025 Regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business",
+    "article": "148(3)-(4)",
+    "rule": "Banks and insurance companies must issue decisions on customer complaints/claims and state reasons in writing for whole or partial rejection; disputes may be escalated to the independent unit under the law and established procedures.",
+    "source_id": "CBUAE-FDL-6-2025-ARTICLE-148",
+    "status": "current_federal_anchor"
   },
   "limitations": [
     "No real patient, insurer, provider, claim or clinical record is represented.",
     "The scenario does not establish WHI Basic network identity, exact service eligibility or pre-authorisation requirements.",
     "The denial reason is a fictional scenario input, not an actual payer decision.",
     "No amount, tariff, co-payment, patient liability or appeal outcome is estimated.",
-    "Sanadak public waiting-period guidance is inconsistent across its eligibility page and FAQ; route-specific clarification is required."
-  ]
+    "Sanadak public waiting-period guidance is inconsistent across its eligibility page and FAQ; route-specific clarification is required.",
+    "Federal Decree-Law No. 48 of 2023 is repealed; current federal customer complaint/rejection-reason anchor is Article 148 of Federal Decree-Law No. 6 of 2025."
+  ],
+  "superseded_legal_reference": {
+    "law": "Federal Decree-Law No. 48 of 2023",
+    "article": "101",
+    "status": "repealed_not_current",
+    "note": "Retained only for historical traceability; do not cite as current law."
+  }
 }
