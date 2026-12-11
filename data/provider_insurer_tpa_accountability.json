@@ -1,0 +1,297 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Provider–Insurer–TPA Accountability Map",
+  "last_reviewed": "2026-12-11",
+  "scope": "UAE-wide analytical framework; legal rules and operational responsibility must be validated by emirate, insurer, policy, provider contract and TPA delegation.",
+  "organising_question": "Who owns the decision, who executes it, who must explain it to the patient, and where can it be challenged?",
+  "core_distinctions": [
+    {
+      "term": "Decision ownership",
+      "definition": "The entity legally or contractually authorised and responsible for making the relevant coverage/claim decision."
+    },
+    {
+      "term": "Operational execution",
+      "definition": "The entity that receives, checks, processes, communicates or pays a transaction under an agreed workflow."
+    },
+    {
+      "term": "Accountability",
+      "definition": "The entity that must answer for compliance with applicable law and contract; delegation does not automatically erase the delegating party's obligations."
+    },
+    {
+      "term": "Patient recourse",
+      "definition": "The internal complaint and external escalation route available for the specific entity, issue and jurisdiction."
+    }
+  ],
+  "actors": [
+    {
+      "id": "patient_member",
+      "role": "Patient / insured member",
+      "accountability": "Provides accurate membership information, follows applicable process where reasonably possible, asks for written decisions and exercises complaint/appeal rights.",
+      "evidence_to_request": [
+        "insurance card and policy schedule",
+        "provider estimate and itemised bill",
+        "claim/pre-authorisation reference",
+        "written decision and reason",
+        "complaint reference and response"
+      ],
+      "boundary": "Do not place the burden of resolving payer-provider back-office reconciliation solely on the patient."
+    },
+    {
+      "id": "employer_sponsor",
+      "role": "Employer / sponsor",
+      "accountability": "Arranges and funds required cover where applicable; provides accurate enrolment/member data; supports correction of eligibility or identity errors.",
+      "evidence_to_request": [
+        "proof of enrolment",
+        "policy effective dates",
+        "member/dependent data submitted",
+        "premium/payment confirmation where relevant"
+      ],
+      "boundary": "Employer/sponsor is not automatically the clinical or claim adjudicator. Exact obligations vary by scheme and jurisdiction."
+    },
+    {
+      "id": "healthcare_provider",
+      "role": "Healthcare provider",
+      "accountability": "Delivers clinically appropriate care; documents services; verifies/communicates network and approval requirements within its role; submits accurate claims and supports correction/appeal evidence.",
+      "evidence_to_request": [
+        "clinical notes and medical necessity record",
+        "referral/order",
+        "pre-authorisation request and timestamp",
+        "claim submission and attachments",
+        "itemised bill and coding"
+      ],
+      "boundary": "Provider network presence does not itself prove every service is covered. Clinical care and payer coverage decisions are distinct."
+    },
+    {
+      "id": "insurer",
+      "role": "Insurance company / risk carrier",
+      "accountability": "Issues/underwrites the policy, bears insured risk, and processes insurance claims under the policy and applicable law; federal Article 101 requires written reasons for whole/partial rejection.",
+      "evidence_to_request": [
+        "policy wording and schedule",
+        "benefit/coverage clause",
+        "written claim decision",
+        "denial/reduction rationale",
+        "internal complaint outcome"
+      ],
+      "boundary": "Operational work may be delegated, but do not infer that the insurer's legal duties disappear. Apply the exact governing framework."
+    },
+    {
+      "id": "tpa",
+      "role": "Third-party administrator",
+      "accountability": "Performs only functions within its licence, regulatory scope and agreement: potentially claims administration/settlement, provider-network administration, payment on behalf of insurer and related programme operations.",
+      "evidence_to_request": [
+        "TPA identity and licence/permit",
+        "insurer-TPA agreement or disclosed delegation scope",
+        "claim workflow and decision authority",
+        "audit trail and communication record",
+        "payment instruction/settlement evidence"
+      ],
+      "boundary": "TPA is not automatically the risk carrier or policy issuer. Do not assume every TPA has final authority over every denial."
+    },
+    {
+      "id": "network_administrator",
+      "role": "Network administrator (where distinct)",
+      "accountability": "Maintains provider directory/network data, contracted tiers, branch records and network changes within its mandate.",
+      "evidence_to_request": [
+        "dated network roster",
+        "contracting entity",
+        "exact branch and facility identifier",
+        "network tier and effective dates",
+        "service-level restrictions"
+      ],
+      "boundary": "This may be the TPA, insurer or another contracted entity. Do not model it as a separate legal entity unless evidence shows it is distinct."
+    },
+    {
+      "id": "regulator",
+      "role": "Competent regulator / licensing authority",
+      "accountability": "Licenses or supervises relevant entities and sets/enforces applicable requirements within its jurisdiction.",
+      "evidence_to_request": [
+        "entity licence/permit",
+        "regulatory rule and version",
+        "jurisdiction/scope statement",
+        "official complaint or enforcement process"
+      ],
+      "boundary": "Federal and emirate-specific roles coexist. Verify the responsible authority for the entity and issue."
+    },
+    {
+      "id": "external_redress",
+      "role": "Complaint / dispute-resolution body",
+      "accountability": "Reviews eligible complaints within its statutory or administrative mandate after required preconditions are met.",
+      "evidence_to_request": [
+        "eligibility criteria",
+        "internal complaint submission and response",
+        "external case reference",
+        "jurisdiction and subject-matter confirmation"
+      ],
+      "boundary": "Not every TPA, provider, medical complaint or policy dispute automatically falls within the same route."
+    }
+  ],
+  "workflow": [
+    {
+      "stage": "Policy enrolment and eligibility",
+      "decision_owner": "Insurer for policy issuance/cover status; employer/sponsor for applicable enrolment and funding duties",
+      "operator": "Employer/sponsor, insurer and any delegated administrator",
+      "patient_facing_explanation": "Employer/sponsor and insurer/member service channel",
+      "evidence": [
+        "policy schedule",
+        "effective dates",
+        "member roster",
+        "premium/enrolment confirmation"
+      ],
+      "status": "jurisdiction_and_contract_dependent"
+    },
+    {
+      "stage": "Provider and service network match",
+      "decision_owner": "Insurer under policy/network contract; delegated network administrator may maintain or query the directory",
+      "operator": "Insurer/TPA/network administrator and provider front office",
+      "patient_facing_explanation": "Provider and insurer/TPA member channel should state exact branch, service, tier and date",
+      "evidence": [
+        "dated roster",
+        "exact branch identifier",
+        "plan/network tier",
+        "service category",
+        "benefit schedule"
+      ],
+      "status": "documented_process_need_exact_contract_unknown"
+    },
+    {
+      "stage": "Referral and pre-authorisation",
+      "decision_owner": "Insurer or expressly delegated decision-maker within authority matrix",
+      "operator": "Provider submits; TPA may intake/review/route or decide within delegation",
+      "patient_facing_explanation": "Provider and payer channel; decision should be traceable to named authority",
+      "evidence": [
+        "clinical indication",
+        "request timestamp",
+        "required documents",
+        "decision and rationale",
+        "delegation authority"
+      ],
+      "status": "delegation_specific_unknown"
+    },
+    {
+      "stage": "Care delivery and billing",
+      "decision_owner": "Treating clinician/provider for clinical care; payer contract/policy governs payable benefit",
+      "operator": "Provider",
+      "patient_facing_explanation": "Provider explains care, estimate, patient share and bill; payer clarifies benefit calculation",
+      "evidence": [
+        "clinical record",
+        "service record",
+        "itemised invoice",
+        "tariff/contract",
+        "patient receipt"
+      ],
+      "status": "provider_duties_documented_contract_terms_required"
+    },
+    {
+      "stage": "Claim submission and adjudication",
+      "decision_owner": "Insurer remains the federal statutory claim-processing anchor; TPA may carry delegated operational adjudication/settlement functions",
+      "operator": "Provider submits; insurer/TPA processes according to contract and rules",
+      "patient_facing_explanation": "Written claim status and rejection/reduction reason must be attributable to the responsible insurer; identify TPA role separately",
+      "evidence": [
+        "claim ID",
+        "submission receipt",
+        "coded lines",
+        "attachments",
+        "decision log",
+        "written reason"
+      ],
+      "status": "federal_rule_documented_tpa_delegation_contract_dependent"
+    },
+    {
+      "stage": "Payment and reconciliation",
+      "decision_owner": "Insurer funds covered liabilities; TPA may pay on insurer's behalf under agreement",
+      "operator": "Insurer/TPA finance and provider accounts",
+      "patient_facing_explanation": "Provider reconciles final bill; payer/administrator explains adjustments",
+      "evidence": [
+        "remittance advice",
+        "payment instruction",
+        "provider ledger",
+        "patient liability reconciliation"
+      ],
+      "status": "tpa_payment_role_documented_agreement_controls"
+    },
+    {
+      "stage": "Internal complaint and external redress",
+      "decision_owner": "Insurer handles its internal complaint obligations; external body decides its own jurisdiction/eligibility",
+      "operator": "Insurer complaint team; TPA may supply records or handle delegated service functions",
+      "patient_facing_explanation": "Written response identifies decision-maker, reasons, policy clause and next route",
+      "evidence": [
+        "complaint receipt",
+        "case reference",
+        "written response",
+        "eligibility criteria",
+        "external filing"
+      ],
+      "status": "jurisdiction_specific"
+    }
+  ],
+  "jurisdiction_notes": [
+    {
+      "jurisdiction": "Federal insurance framework",
+      "rule": "Federal Decree-Law 48/2023 Article 101 assigns claim processing to the Company and requires written reasons for whole/partial rejection; disputes may be referred to the Banking and Insurance Dispute Settlement Unit under approved procedures.",
+      "status": "official_federal_source",
+      "caution": "Confirm current consolidated law and applicable CBUAE instructions for the specific issue."
+    },
+    {
+      "jurisdiction": "CBUAE TPA instructions",
+      "rule": "The CBUAE-hosted IA-BOD-RES 9/2011 instructions describe TPA scope including claim settlement, payment on behalf of insurers, programme management, provider agreements and network establishment; they also require professional conduct, agreement compliance, records and reporting.",
+      "status": "official_rulebook_page_marks_in_force; CBUAE TPA instruction page last updated 2026-02-24",
+      "caution": "The text originates in the former Insurance Authority framework. Verify any subsequent amendments and the exact current applicability before legal reliance."
+    },
+    {
+      "jurisdiction": "Abu Dhabi",
+      "rule": "DoH Health Insurance Legislation Book 2, Article 14 states the authorised insurer and TPA are jointly liable for performance of all obligations of the insurer; Article 15(2) makes the insurer liable for agent/third-party actions as if its own.",
+      "status": "official_emirate_legislation_compilation_2023",
+      "caution": "This is an Abu Dhabi-specific rule. Do not generalise its express joint-liability wording to every emirate."
+    },
+    {
+      "jurisdiction": "Dubai",
+      "rule": "DHA's 2025/2026 health insurance broker guidelines define a TPA as an organisation permitted by DHA to provide administrative services including network management, claims management, claims review/adjudication, utilisation review and claims settlement-cycle management on behalf of insurers.",
+      "status": "official_DHA_guideline_2025_effective_2027-01-01",
+      "caution": "This definition is within Dubai's health-insurance regulatory framework; do not treat it as a nationwide allocation of legal liability."
+    },
+    {
+      "jurisdiction": "Northern Emirates / MOHRE Basic Scheme",
+      "rule": "MOHRE identifies the employer's responsibility to purchase the Basic scheme for covered private-sector employees/domestic workers and publishes scheme-level coverage/co-payment information.",
+      "status": "official_MOHRE_guidance",
+      "caution": "The MOHRE page alone does not identify the final claim decision-maker, TPA delegation, exact provider acceptance or complete complaint route for every participating insurer."
+    }
+  ],
+  "accountability_rules": [
+    "Never equate the TPA shown on an insurance card with the insurer/risk carrier.",
+    "Never assume the TPA made the final decision merely because its logo or reference number appears on a denial.",
+    "Ask for the written insurer decision and the specific delegated authority where a TPA made or communicated the decision.",
+    "Do not assume that an insurer's contractual delegation removes the insurer's statutory obligations.",
+    "Abu Dhabi's express joint-liability rule is jurisdiction-specific; it must not be silently generalised to the UAE.",
+    "Network directory maintenance, clinical care, benefit interpretation, claim adjudication and payment are separate functions even when one company performs several of them.",
+    "A regulator, complaint body and operational administrator are not interchangeable."
+  ],
+  "case_application": {
+    "case_id": "synthetic_ajman_claim_denial_to_appeal",
+    "fictional_denial_reason": "Pre-authorisation not found in payer record.",
+    "questions_to_resolve": [
+      "Was pre-authorisation required by the exact policy and service?",
+      "Who was authorised to receive and decide the request?",
+      "Did the provider submit it, and is there a timestamp/reference?",
+      "Did the TPA act as intake administrator, clinical reviewer, delegated decision-maker or communication channel?",
+      "Which insurer issued the written rejection and cited the policy clause?",
+      "Who must handle the internal complaint and which external route has jurisdiction?"
+    ],
+    "current_case_status": "all case-specific responsibility and coverage findings remain unknown; no real claim or parties are represented"
+  },
+  "unresolved_evidence_gaps": [
+    "No insurer–TPA agreement or authority matrix for the Ajman synthetic case.",
+    "No current exact insurer/TPA pairing mapped for the WHI Basic Ajman member journey.",
+    "No provider contract or dated network roster for the candidate Ajman clinic.",
+    "No national cross-emirate comparison of TPA legal liability beyond the reviewed federal, Abu Dhabi and Dubai anchors.",
+    "No real claim file, denial letter, member complaint or payment reconciliation reviewed."
+  ],
+  "source_ids": [
+    "CBUAE-FDL-48-2023-ARTICLE-101",
+    "CBUAE-TPA-INSTRUCTIONS-IA-BOD-RES-9-2011",
+    "CBUAE-TPA-INSTRUCTIONS-PAGE-2026",
+    "DHA-2026-BROKER-GUIDELINES-TPA-DEFINITION",
+    "DOH-ABU-DHABI-HEALTH-INSURANCE-LEGISLATION-BOOK2",
+    "MOHRE-BASIC-HEALTH-INSURANCE-SCHEME",
+    "DHA-HEALTH-INSURANCE-PERMIT-SERVICES"
+  ]
+}
