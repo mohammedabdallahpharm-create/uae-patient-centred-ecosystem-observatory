@@ -61,3 +61,16 @@ Every material statement should be classified as documented, corroborated, infer
 ## Status
 
 Initial research architecture. The taxonomy and relationship candidates require source-backed validation and should not be interpreted as completed findings.
+
+
+## Patient-centred mapping — first build
+
+The patient is the organising centre of the observatory. The first detailed map follows ten stages from prevention and awareness through access, diagnosis, treatment, recovery, continuity, and long-term outcomes.
+
+- [Patient-centred journey map](docs/patient-centred-journey-map.md)
+- [Structured patient journey data](data/patient_journey.json)
+- [Initial official UAE source register](data/official_source_register.json)
+
+The journey map distinguishes patient goals, ecosystem actors, handoffs, friction questions to investigate, and candidate measures. Friction items and measures are research prompts, not established UAE findings. UAE-wide descriptions are not assumed to apply identically across emirates.
+
+**Current status:** foundational map and initial official-source anchors added. Detailed emirate-specific pathway validation and source-by-source review remain in progress.
