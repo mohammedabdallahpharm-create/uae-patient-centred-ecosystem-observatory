@@ -1,0 +1,161 @@
+{
+  "last_reviewed": "2026-12-11",
+  "scope": "Initial authority map for the five Northern Emirates. Not a complete provider directory or legal opinion.",
+  "emirates": [
+    {
+      "emirate": "Sharjah",
+      "private_facility_regulation": {
+        "authority": "Sharjah Health Authority publishes initial approval and permanent facility licensing services. MOHAP also lists a Sharjah representative office and includes MOHAP-licensed private facilities in its Northern Emirates medical-complaint route.",
+        "status": "documented_but_division_requires_validation",
+        "unknowns": [
+          "Exact SHA/MOHAP split by facility type, location and licensing function; verify each facility directly."
+        ]
+      },
+      "public_provider_footprint": {
+        "documented": "EHS has named service locations in Sharjah.",
+        "unknowns": [
+          "Complete public-provider inventory and operator by facility."
+        ]
+      },
+      "medical_complaints": "MOHAP route only for MOHAP-licensed private facilities; confirm licence issuer.",
+      "insurance_complaints": "Separate from medical complaints; identify insurer, plan and competent insurance channel.",
+      "health_information_exchange": "Facility-level Riayati participation and data availability not verified.",
+      "source_ids": [
+        "SHA-FACILITY-LICENSING",
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+        "EHS-FACILITY-FOOTPRINT"
+      ]
+    },
+    {
+      "emirate": "Ajman",
+      "private_facility_regulation": {
+        "authority": "MOHAP for MOHAP-licensed private facilities; official service lists Ajman representative office.",
+        "status": "documented_for_mohap_licensed_private_facilities",
+        "unknowns": [
+          "Check any local approvals or category exceptions for each facility."
+        ]
+      },
+      "public_provider_footprint": {
+        "documented": "EHS service listings include Ajman health centres.",
+        "unknowns": [
+          "Complete public-provider inventory and operator by facility."
+        ]
+      },
+      "medical_complaints": "MOHAP route for MOHAP-licensed private facilities.",
+      "insurance_complaints": "Separate route; identify insurer, plan and competent insurance channel.",
+      "health_information_exchange": "Facility-level participation and data availability not verified.",
+      "source_ids": [
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+        "EHS-FACILITY-FOOTPRINT",
+        "MOHAP-RIAYATI"
+      ]
+    },
+    {
+      "emirate": "Umm Al Quwain",
+      "private_facility_regulation": {
+        "authority": "MOHAP for MOHAP-licensed private facilities; official service lists UAQ representative office.",
+        "status": "documented_for_mohap_licensed_private_facilities",
+        "unknowns": [
+          "Check local approvals or facility-category exceptions."
+        ]
+      },
+      "public_provider_footprint": {
+        "documented": "EHS service listings include UAQ health centres.",
+        "unknowns": [
+          "Complete public-provider inventory and operator by facility."
+        ]
+      },
+      "medical_complaints": "MOHAP route for MOHAP-licensed private facilities.",
+      "insurance_complaints": "Separate route; identify insurer, plan and competent insurance channel.",
+      "health_information_exchange": "Facility-level participation and data availability not verified.",
+      "source_ids": [
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+        "EHS-FACILITY-FOOTPRINT",
+        "MOHAP-RIAYATI"
+      ]
+    },
+    {
+      "emirate": "Ras Al Khaimah",
+      "private_facility_regulation": {
+        "authority": "MOHAP for MOHAP-licensed private facilities; official service lists RAK representative office.",
+        "status": "documented_for_mohap_licensed_private_facilities",
+        "unknowns": [
+          "Check additional local authority roles and facility-category exceptions."
+        ]
+      },
+      "public_provider_footprint": {
+        "documented": "EHS service listings include RAK health centres.",
+        "unknowns": [
+          "Complete public-provider inventory and operator by facility."
+        ]
+      },
+      "medical_complaints": "MOHAP route for MOHAP-licensed private facilities.",
+      "insurance_complaints": "Separate route; identify insurer, plan and competent insurance channel.",
+      "health_information_exchange": "Facility-level participation and data availability not verified.",
+      "source_ids": [
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+        "EHS-FACILITY-FOOTPRINT",
+        "MOHAP-RIAYATI"
+      ]
+    },
+    {
+      "emirate": "Fujairah",
+      "private_facility_regulation": {
+        "authority": "MOHAP for MOHAP-licensed private facilities; official service lists Fujairah representative office. Fujairah Government also publishes health-facility information.",
+        "status": "documented_with_local_service_presence",
+        "unknowns": [
+          "Confirm current division between MOHAP and local-government functions by facility and professional category."
+        ]
+      },
+      "public_provider_footprint": {
+        "documented": "EHS service listings include Fujairah centres; Fujairah Government has a health-facilities directory.",
+        "unknowns": [
+          "Reconcile directory entries with current operators and licensing authorities."
+        ]
+      },
+      "medical_complaints": "MOHAP route for MOHAP-licensed private facilities; verify other local channels by operator.",
+      "insurance_complaints": "Separate route; identify insurer, plan and competent insurance channel.",
+      "health_information_exchange": "Facility-level participation and data availability not verified.",
+      "source_ids": [
+        "MOHAP-FACILITY-LICENSING",
+        "MOHAP-PRIVATE-MEDICAL-COMPLAINTS",
+        "EHS-FACILITY-FOOTPRINT",
+        "FUJAIRAH-HEALTH-FACILITIES",
+        "MOHAP-RIAYATI"
+      ]
+    }
+  ],
+  "cross_cutting": [
+    {
+      "finding": "MOHAP publishes a medical complaint route for MOHAP-licensed private facilities in all five Northern Emirates.",
+      "status": "documented",
+      "boundary": "Not an insurance/financial dispute route."
+    },
+    {
+      "finding": "SHA publishes facility initial approval and permanent licensing services.",
+      "status": "documented",
+      "boundary": "Does not settle the precise SHA/MOHAP division for every facility category."
+    },
+    {
+      "finding": "EHS has named service locations across the five emirates.",
+      "status": "documented_examples",
+      "boundary": "EHS is not assumed to be the only public provider."
+    },
+    {
+      "finding": "Riayati programme existence does not prove every facility is connected or every record is available.",
+      "status": "documented_programme_scope_with_facility_unknowns"
+    }
+  ],
+  "next_validation": [
+    "Create named facility register with operator, type, licence issuer and current licence evidence.",
+    "Resolve SHA/MOHAP responsibilities by Sharjah facility type and zone.",
+    "Map non-EHS public providers and referrals in each emirate.",
+    "Map insurance regulators, insurers, TPAs, plan rules and complaint escalation separately.",
+    "Verify Riayati participation, data domains, consent and patient access by facility.",
+    "Document emergency transfer and inter-emirate referral arrangements."
+  ]
+}
