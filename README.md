@@ -275,3 +275,13 @@ The target is to bring **all seven emirates** to a comparable Deep-dive Pilot st
 Each emirate must independently complete nine evidence areas: authority/jurisdiction, population and financing, provider access, digital/data infrastructure, local patient journey, issue-specific redress, bounded case, operational evidence plan, and local controls/metrics. A synthetic workflow qualifies as method testing only; it does not establish real operational performance.
 
 Delivery is organised in parallel national, emirate-module and operational-pilot workstreams. All seven emirates are equal coverage objectives; wave sequencing is for execution only.
+
+
+## Abu Dhabi Deep-dive Pilot 01 — Malaffi-Informed Diagnostic Continuity
+
+A bounded pilot protocol now examines whether relevant prior clinical information is found and considered through Malaffi before outpatient laboratory or radiology requests, and how missing information is handled. The design is anchored in DoH Circular 2026/30 (19 February 2026) and the 2026 HIE standards. It is **design-ready only**: no provider has been selected, no approvals or operational data have been obtained, and no compliance or duplicate-testing finding is claimed.
+
+- [Abu Dhabi pilot protocol](docs/abu-dhabi-deep-dive-pilot-malaffi-diagnostic-continuity.md)
+- [Structured Abu Dhabi pilot data](data/abu_dhabi_malaffi_diagnostic_continuity_pilot.json)
+
+The pilot tests data availability, clinician access and documented consideration, test decisions, missing-data exceptions, result follow-up and patient communication. Clinical appropriateness requires qualified review. No identifiable patient data may be placed in the public repository.
