@@ -1,0 +1,72 @@
+{
+  "pilot_id": "AUH-MALAFFI-DIAGNOSTIC-CONTINUITY-01",
+  "review_date": "2026-12-11",
+  "status": "desk_screen_only_no_provider_selected",
+  "official_discovery_sources": [
+    {
+      "id": "DOH-PRIMARY-CARE-LIST",
+      "url": "https://www.doh.gov.ae/en/programs-initiatives/Primary-Care",
+      "role": "Named primary-care discovery list",
+      "limitation": "List appearance does not prove current branch licence or services."
+    },
+    {
+      "id": "DOH-PUBLIC-FACILITY-MAP",
+      "url": "https://stem.doh.gov.ae/publicmap/",
+      "role": "Facility and service discovery",
+      "limitation": "Confirm exact legal entity, active licence and branch services."
+    },
+    {
+      "id": "MALAFFI-FACILITIES-REQUIRED",
+      "url": "https://www.malaffi.ae/providers/facilities-required-to-connect/",
+      "role": "Facility categories required to connect",
+      "limitation": "General requirement with exemptions; not a branch-specific connection certificate."
+    },
+    {
+      "id": "MALAFFI-FAQ-END-USER",
+      "url": "https://www.malaffi.ae/faq-end-users/general/",
+      "role": "Data categories and phased dataset availability",
+      "limitation": "Operator FAQ; not an independent completeness audit."
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "AUH-ALLCARE-DELMAROAD",
+      "official_name": "All Care Medical Center",
+      "business_listing_name": "All Care Medical Center LLC",
+      "address_lead": "726 Delma Street, Al Nahyan, Zone 1, Abu Dhabi, UAE",
+      "official_list_match": true,
+      "match_type": "name_match_discovery_only",
+      "verification_status": "not_verified",
+      "required_evidence": [
+        "exact legal name and current DoH licence",
+        "exact branch address match",
+        "licensed primary-care scope",
+        "lab/radiology service and referral pathway",
+        "branch-specific active Malaffi status and transmitted data categories",
+        "approved audit event access",
+        "provider permission and governance approvals"
+      ]
+    },
+    {
+      "candidate_id": "AUH-ALKAMAL-KHALIDIYA",
+      "official_name": "Al Kamal Medical Poly Clinics",
+      "business_listing_name": "Al Kamal Medical Centre",
+      "address_lead": "Jernain Mall, Zayed The First Street, Khalidiya, Abu Dhabi, UAE",
+      "official_list_match": true,
+      "match_type": "name_match_discovery_only",
+      "verification_status": "not_verified",
+      "required_evidence": [
+        "exact legal name and current DoH licence",
+        "exact branch address match",
+        "licensed primary-care scope",
+        "lab/radiology service and referral pathway",
+        "branch-specific active Malaffi status and transmitted data categories",
+        "approved audit event access",
+        "provider permission and governance approvals"
+      ]
+    }
+  ],
+  "contact_status": "not_contacted",
+  "selected_provider": null,
+  "decision_rule": "Do not select until licence, branch, service, Malaffi participation, data feasibility and written permission are verified."
+}
