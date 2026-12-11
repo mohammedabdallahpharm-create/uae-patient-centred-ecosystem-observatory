@@ -1,0 +1,231 @@
+{
+  "project": "UAE Patient-Centred Ecosystem Observatory",
+  "title": "Synthetic Case — Ajman Outpatient Claim Denial to Appeal",
+  "last_reviewed": "2026-12-11",
+  "case_type": "fully_synthetic_process_simulation",
+  "geography": "Ajman, Northern Emirates, United Arab Emirates",
+  "status": "scenario_only_no_real_claim_or_coverage_determination",
+  "patient_question": "Was this exact service eligible under my exact policy, was pre-authorisation required, was the request correctly submitted, and has the payer explained the decision in writing?",
+  "scenario": {
+    "patient": "fictional_adult_employee_resident_in_ajman",
+    "policy": "assumed_active_basic_health_insurance",
+    "provider": "fictional_clinic_branch",
+    "service": "non_emergency_outpatient_consultation_and_clinician_ordered_diagnostic_service",
+    "payer": "unnamed_fictional_insurer; TPA may be delegated administrator",
+    "denial_reason": "pre-authorisation not found in payer record",
+    "amount": null,
+    "actual_coverage": null
+  },
+  "steps": [
+    {
+      "order": 1,
+      "id": "confirm_member_and_policy",
+      "patient_goal": "Confirm active cover on the date of service",
+      "actors": [
+        "patient",
+        "employer_or_sponsor",
+        "insurer"
+      ],
+      "evidence_required": [
+        "member_certificate",
+        "policy_dates",
+        "member_category",
+        "exact_plan"
+      ],
+      "status": "assumption_only"
+    },
+    {
+      "order": 2,
+      "id": "match_branch_and_service",
+      "patient_goal": "Know whether this exact branch and service are eligible",
+      "actors": [
+        "patient",
+        "provider",
+        "insurer_or_network_administrator"
+      ],
+      "evidence_required": [
+        "dated_provider_directory",
+        "exact_branch",
+        "service_category_or_code",
+        "table_of_benefits"
+      ],
+      "status": "unknown"
+    },
+    {
+      "order": 3,
+      "id": "reconstruct_authorisation",
+      "patient_goal": "Understand whether approval was required and whether it was received",
+      "actors": [
+        "clinician",
+        "provider_billing",
+        "insurer_or_tpa"
+      ],
+      "evidence_required": [
+        "clinical_order",
+        "applicable_policy_rule",
+        "submission_timestamp",
+        "channel",
+        "reference_number",
+        "payer_receipt",
+        "decision"
+      ],
+      "status": "unknown"
+    },
+    {
+      "order": 4,
+      "id": "obtain_written_denial",
+      "patient_goal": "Receive a clear explanation of the claim decision",
+      "actors": [
+        "insurer",
+        "delegated_tpa",
+        "provider",
+        "patient"
+      ],
+      "evidence_required": [
+        "claim_reference",
+        "written_decision",
+        "affected_service_lines",
+        "policy_clause",
+        "decision_date"
+      ],
+      "status": "scenario_denial_reason_only"
+    },
+    {
+      "order": 5,
+      "id": "internal_complaint",
+      "patient_goal": "Request a documented review and correct any record mismatch",
+      "actors": [
+        "patient",
+        "insurer_complaints_team",
+        "provider_if_authorised"
+      ],
+      "evidence_required": [
+        "complaint_copy",
+        "proof_of_delivery",
+        "case_reference",
+        "supporting_documents",
+        "written_response"
+      ],
+      "status": "not_submitted_synthetic"
+    },
+    {
+      "order": 6,
+      "id": "external_eligibility_check",
+      "patient_goal": "Identify the correct independent route without missing eligibility conditions",
+      "actors": [
+        "patient",
+        "Sanadak",
+        "licensed_insurer"
+      ],
+      "evidence_required": [
+        "legal_insurer_name",
+        "licence_status",
+        "internal_complaint_date",
+        "written_response",
+        "current_eligibility_result"
+      ],
+      "status": "not_assessed"
+    },
+    {
+      "order": 7,
+      "id": "continuity_and_billing",
+      "patient_goal": "Understand what is payable and how care can continue during review",
+      "actors": [
+        "patient",
+        "provider",
+        "insurer"
+      ],
+      "evidence_required": [
+        "itemised_bill",
+        "written_patient_liability",
+        "payment_arrangement",
+        "care_plan"
+      ],
+      "status": "unknown"
+    }
+  ],
+  "denial_investigation_outcomes": [
+    {
+      "id": "no_authorisation_required",
+      "evidence": [
+        "policy_wording_or_tob_written_confirmation"
+      ],
+      "interpretation": "Potential challenge to denial reason; not established"
+    },
+    {
+      "id": "not_submitted",
+      "evidence": [
+        "provider_workflow_and_submission_logs",
+        "policy_rule"
+      ],
+      "interpretation": "Potential provider-side process issue; not established"
+    },
+    {
+      "id": "submitted_not_received",
+      "evidence": [
+        "provider_transmission_log",
+        "payer_intake_record"
+      ],
+      "interpretation": "Submission-receipt reconciliation required"
+    },
+    {
+      "id": "incomplete_request",
+      "evidence": [
+        "payer_query",
+        "missing_document_list",
+        "provider_response"
+      ],
+      "interpretation": "Documentation remediation may be required"
+    },
+    {
+      "id": "approved_but_denied",
+      "evidence": [
+        "approval_reference",
+        "scope_dates_branch_service",
+        "claim_record"
+      ],
+      "interpretation": "Reconcile authorisation scope and adjudication"
+    },
+    {
+      "id": "clinical_denial",
+      "evidence": [
+        "clinical_rationale",
+        "policy_rule",
+        "review_record"
+      ],
+      "interpretation": "Clinical reconsideration may be relevant"
+    },
+    {
+      "id": "insufficient_evidence",
+      "evidence": [
+        "missing_or_conflicting_records"
+      ],
+      "interpretation": "Keep outcome unknown; do not assign blame"
+    }
+  ],
+  "sanadak_guidance": {
+    "current_public_pages": [
+      "Complaint Eligibility page: 15 calendar days",
+      "FAQ page: 30 calendar days in section for complaints against licensed financial institutions and insurance companies"
+    ],
+    "status": "official_public_guidance_conflict_requires_route_specific_clarification",
+    "operational_instruction": "Do not calculate an escalation date from either number until the current insurance complaint eligibility flow or Sanadak confirms the applicable requirement for the exact complaint type.",
+    "sources": [
+      "SANADAK-ELIGIBILITY",
+      "SANADAK-FAQ"
+    ]
+  },
+  "legal_anchor": {
+    "law": "Federal Decree-Law No. 48 of 2023 Regulating Insurance Activities",
+    "article": "101",
+    "rule": "Insurer must state in writing reasons for whole or partial rejection; dispute complaint route is through the Banking and Insurance Dispute Settlement Unit under approved procedures.",
+    "source_id": "CBUAE-FDL-48-2023-ARTICLE-101"
+  },
+  "limitations": [
+    "No real patient, insurer, provider, claim or clinical record is represented.",
+    "The scenario does not establish WHI Basic network identity, exact service eligibility or pre-authorisation requirements.",
+    "The denial reason is a fictional scenario input, not an actual payer decision.",
+    "No amount, tariff, co-payment, patient liability or appeal outcome is estimated.",
+    "Sanadak public waiting-period guidance is inconsistent across its eligibility page and FAQ; route-specific clarification is required."
+  ]
+}
