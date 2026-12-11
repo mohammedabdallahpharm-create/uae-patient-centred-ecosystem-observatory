@@ -131,7 +131,7 @@ Operational workflow statuses such as `not_checked`, `not_provided` and `not_fou
 
 ## Current implementation boundary
 
-The repository already has industry, relationship, patient-journey, signal and source-register structures, plus many case-specific datasets. A unified canonical entity registry, claim-level evidence ledger and impact register are proposed next steps. Existing files should be migrated incrementally, not rewritten wholesale before their content and provenance are reviewed.
+The repository now includes an initial curated canonical entity registry at `data/entity_registry.json`, documented in `docs/canonical-entity-registry.md`. It contains 21 named organisations, authorities, platforms, programmes and facility candidates. This is a seed, not an exhaustive directory. A claim-level evidence ledger and unified impact register remain future extensions. Existing files should be migrated incrementally, not rewritten wholesale before their content and provenance are reviewed.
 
 ## Minimum quality checks for future records
 
